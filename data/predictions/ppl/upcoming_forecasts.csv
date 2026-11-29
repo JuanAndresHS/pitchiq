@@ -47,7 +47,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 567401,ppl,2027-01-10,17,Sporting Clube de Braga,FC Porto,1.01,1.44,0.2705,0.253,0.4765,0-1,A,0.4765
 567405,ppl,2027-01-10,17,Rio Ave FC,Moreirense FC,1.2,1.24,0.3591,0.2611,0.3798,1-1,A,0.3798
 567407,ppl,2027-01-10,17,FC Alverca,CS Marítimo,1.83,0.95,0.5845,0.2162,0.1993,1-0,H,0.5845
-567403,ppl,2027-01-11,17,FC Famalicão,Vitória SC,1.28,0.9,0.4597,0.2726,0.2677,1-0,H,0.4597
+567403,ppl,2027-01-11,17,FC Famalicão,Vitória SC,1.28,0.9,0.4596,0.2726,0.2677,1-0,H,0.4596
 567402,ppl,2027-01-11,17,CF Estrela da Amadora,GD Estoril Praia,1.52,1.45,0.3999,0.2324,0.3677,1-1,H,0.3999
 567416,ppl,2027-01-15,18,FC Alverca,FC Porto,0.73,1.77,0.1549,0.2169,0.6282,0-1,A,0.6282
 567412,ppl,2027-01-16,18,Sporting Clube de Braga,Moreirense FC,1.88,0.84,0.6242,0.2086,0.1672,1-0,H,0.6242
@@ -123,7 +123,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 567480,ppl,2027-03-07,25,CD Nacional,Rio Ave FC,1.44,1.01,0.4757,0.2532,0.2711,1-0,H,0.4757
 567489,ppl,2027-03-14,26,FC Famalicão,Rio Ave FC,1.67,0.77,0.5944,0.2292,0.1763,1-0,H,0.5944
 567487,ppl,2027-03-14,26,Casa Pia AC,CF Estrela da Amadora,1.26,1.17,0.3891,0.2611,0.3497,1-1,H,0.3891
-567485,ppl,2027-03-14,26,Académico de Viseu FC,Sporting Clube de Portugal,0.97,1.94,0.1889,0.2066,0.6046,0-1,A,0.6046
+567485,ppl,2027-03-14,26,Académico de Viseu FC,Sporting Clube de Portugal,0.97,1.94,0.1889,0.2065,0.6046,0-1,A,0.6046
 567490,ppl,2027-03-14,26,Moreirense FC,GD Estoril Praia,1.49,1.26,0.4318,0.2409,0.3273,1-1,H,0.4318
 567488,ppl,2027-03-14,26,Sporting Clube de Braga,CD Nacional,1.89,0.81,0.6345,0.206,0.1595,1-0,H,0.6345
 567486,ppl,2027-03-14,26,FC Porto,Gil Vicente FC,1.8,0.6,0.6678,0.209,0.1233,1-0,H,0.6678
