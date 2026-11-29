@@ -1,17 +1,17 @@
 {
   "league": "fl1",
   "league_name": "Ligue 1",
-  "home_advantage": 1.3101,
-  "home_advantage_log": 0.2701,
-  "rho": -0.0314,
+  "home_advantage": 1.3124,
+  "home_advantage_log": 0.2719,
+  "rho": -0.0318,
   "xi": 0.002,
   "alpha": 5.0,
   "teams": 24,
-  "matches_fitted": 1016,
+  "matches_fitted": 1021,
   "seasons": 4,
-  "goals_per_match": 2.845,
-  "home_win_rate": 0.4419,
-  "draw_rate": 0.2362,
-  "away_win_rate": 0.3219,
-  "fitted_at": "2026-11-28T12:22:19+00:00"
+  "goals_per_match": 2.852,
+  "home_win_rate": 0.4427,
+  "draw_rate": 0.2351,
+  "away_win_rate": 0.3222,
+  "fitted_at": "2026-11-29T03:59:36+00:00"
 }
