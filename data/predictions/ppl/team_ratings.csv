@@ -1,26 +1,26 @@
 team,attack,defense,overall,matches
-Sporting Clube de Portugal,0.6795,0.2705,0.95,113
-FC Porto,0.4597,0.4743,0.934,113
-Sport Lisboa e Benfica,0.6367,0.2833,0.92,113
-Sporting Clube de Braga,0.3007,0.0964,0.3971,113
-FC Famalicão,0.0397,0.1082,0.148,113
-CD Santa Clara,-0.0515,0.1624,0.1108,80
-Académico de Viseu FC,0.0585,0.0193,0.0778,12
-Gil Vicente FC,-0.0332,0.0534,0.0202,113
-Vitória SC,0.0013,-0.0277,-0.0264,114
-FC Arouca,0.0464,-0.1289,-0.0825,114
-FC Alverca,-0.0207,-0.1116,-0.1323,46
-GD Estoril Praia,0.0857,-0.3016,-0.2158,112
-Moreirense FC,-0.0805,-0.1488,-0.2293,114
-CD Nacional,-0.1127,-0.1579,-0.2706,80
-SC Farense,-0.1815,-0.1006,-0.2821,68
-CF Estrela da Amadora,-0.0601,-0.2869,-0.347,114
-FC Vizela,-0.1107,-0.2658,-0.3764,34
-Portimonense SC,-0.0671,-0.3109,-0.378,34
-Rio Ave FC,-0.1507,-0.2941,-0.4448,114
-Casa Pia AC,-0.2394,-0.2205,-0.4599,113
-GD Chaves,-0.1812,-0.2865,-0.4677,34
-CD Tondela,-0.2778,-0.2228,-0.5006,34
-Boavista FC,-0.2548,-0.3026,-0.5575,68
-CS Marítimo,-0.159,-0.4434,-0.6024,11
-AVS,-0.3273,-0.364,-0.6913,68
+FC Porto,0.4622,0.5112,0.9734,114
+Sporting Clube de Portugal,0.6662,0.2612,0.9273,114
+Sport Lisboa e Benfica,0.634,0.2867,0.9207,113
+Sporting Clube de Braga,0.2976,0.0995,0.3971,113
+FC Famalicão,0.0371,0.1113,0.1483,113
+CD Santa Clara,-0.0529,0.1656,0.1126,80
+Académico de Viseu FC,0.0565,0.0221,0.0785,12
+Gil Vicente FC,0.0087,0.0554,0.0641,114
+Vitória SC,-0.0005,-0.0244,-0.0248,114
+FC Arouca,0.0439,-0.1258,-0.0819,114
+FC Alverca,-0.0222,-0.1093,-0.1315,46
+Moreirense FC,-0.0831,-0.1456,-0.2287,114
+GD Estoril Praia,0.0852,-0.3305,-0.2453,113
+CD Nacional,-0.1153,-0.1555,-0.2708,80
+SC Farense,-0.1826,-0.0979,-0.2805,68
+CF Estrela da Amadora,-0.0617,-0.2847,-0.3464,114
+FC Vizela,-0.1104,-0.2638,-0.3742,34
+Portimonense SC,-0.0669,-0.3092,-0.3761,34
+Rio Ave FC,-0.1529,-0.2908,-0.4437,114
+Casa Pia AC,-0.2414,-0.2171,-0.4585,113
+GD Chaves,-0.1813,-0.2846,-0.4659,34
+CD Tondela,-0.2788,-0.22,-0.4988,34
+Boavista FC,-0.2555,-0.2999,-0.5553,68
+CS Marítimo,-0.1572,-0.4391,-0.5963,11
+AVS,-0.3286,-0.3611,-0.6898,68
