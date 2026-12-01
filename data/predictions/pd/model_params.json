@@ -1,17 +1,17 @@
 {
   "league": "pd",
   "league_name": "LaLiga",
-  "home_advantage": 1.3448,
-  "home_advantage_log": 0.2963,
-  "rho": -0.0341,
+  "home_advantage": 1.3442,
+  "home_advantage_log": 0.2958,
+  "rho": -0.0375,
   "xi": 0.002,
   "alpha": 5.0,
   "teams": 29,
-  "matches_fitted": 1278,
+  "matches_fitted": 1279,
   "seasons": 4,
-  "goals_per_match": 2.685,
-  "home_win_rate": 0.4531,
-  "draw_rate": 0.259,
-  "away_win_rate": 0.2879,
-  "fitted_at": "2026-11-30T14:28:04+00:00"
+  "goals_per_match": 2.683,
+  "home_win_rate": 0.4527,
+  "draw_rate": 0.2596,
+  "away_win_rate": 0.2877,
+  "fitted_at": "2026-12-01T12:20:21+00:00"
 }
