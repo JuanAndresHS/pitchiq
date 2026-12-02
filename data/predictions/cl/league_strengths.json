@@ -3,8 +3,8 @@
   "reference": "pl",
   "reference_name": "Premier League",
   "matches_fitted": 559,
-  "home_advantage": 1.627,
-  "home_advantage_log": 0.4868,
+  "home_advantage": 1.6264,
+  "home_advantage_log": 0.4864,
   "rho": 0.0864,
   "bootstrap_draws": 300,
   "strengths": [
@@ -20,66 +20,66 @@
     {
       "league": "fl1",
       "name": "Ligue 1",
-      "strength": -0.1746,
-      "goal_ratio": 0.8398,
+      "strength": -0.1748,
+      "goal_ratio": 0.8397,
       "ci_low": -0.3178,
-      "ci_high": -0.0335,
+      "ci_high": -0.0336,
       "pooled": false
     },
     {
       "league": "pd",
       "name": "LaLiga",
-      "strength": -0.1852,
-      "goal_ratio": 0.831,
+      "strength": -0.1853,
+      "goal_ratio": 0.8309,
       "ci_low": -0.3044,
-      "ci_high": -0.0804,
+      "ci_high": -0.0805,
       "pooled": false
     },
     {
       "league": "bl1",
       "name": "Bundesliga",
-      "strength": -0.2647,
+      "strength": -0.2648,
       "goal_ratio": 0.7674,
       "ci_low": -0.3919,
-      "ci_high": -0.1556,
+      "ci_high": -0.1557,
       "pooled": false
     },
     {
       "league": "sa",
       "name": "Serie A",
-      "strength": -0.3124,
-      "goal_ratio": 0.7317,
+      "strength": -0.3125,
+      "goal_ratio": 0.7316,
       "ci_low": -0.4327,
-      "ci_high": -0.2016,
+      "ci_high": -0.2017,
       "pooled": false
     },
     {
       "league": "rest",
       "name": "Rest of Europe",
-      "strength": -0.3746,
-      "goal_ratio": 0.6876,
+      "strength": -0.3747,
+      "goal_ratio": 0.6875,
       "ci_low": -0.4824,
-      "ci_high": -0.2696,
+      "ci_high": -0.2698,
       "pooled": true
     },
     {
       "league": "ppl",
       "name": "Primeira Liga",
-      "strength": -0.5193,
+      "strength": -0.5194,
       "goal_ratio": 0.5949,
-      "ci_low": -0.6864,
-      "ci_high": -0.383,
+      "ci_low": -0.6865,
+      "ci_high": -0.3832,
       "pooled": false
     },
     {
       "league": "ded",
       "name": "Eredivisie",
-      "strength": -0.6075,
+      "strength": -0.6076,
       "goal_ratio": 0.5447,
       "ci_low": -0.7944,
-      "ci_high": -0.4202,
+      "ci_high": -0.4203,
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-01T21:58:17+00:00"
+  "fitted_at": "2026-12-02T18:35:34+00:00"
 }

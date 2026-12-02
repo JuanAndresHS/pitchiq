@@ -1,17 +1,17 @@
 {
   "league": "pl",
   "league_name": "Premier League",
-  "home_advantage": 1.2636,
-  "home_advantage_log": 0.2339,
-  "rho": -0.0679,
+  "home_advantage": 1.2658,
+  "home_advantage_log": 0.2357,
+  "rho": -0.0685,
   "xi": 0.002,
   "alpha": 3.0,
   "teams": 27,
-  "matches_fitted": 1260,
+  "matches_fitted": 1261,
   "seasons": 4,
-  "goals_per_match": 2.97,
-  "home_win_rate": 0.4302,
-  "draw_rate": 0.2476,
-  "away_win_rate": 0.3222,
-  "fitted_at": "2026-12-01T21:58:05+00:00"
+  "goals_per_match": 2.969,
+  "home_win_rate": 0.4306,
+  "draw_rate": 0.2474,
+  "away_win_rate": 0.322,
+  "fitted_at": "2026-12-02T18:35:22+00:00"
 }
