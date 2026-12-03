@@ -31,8 +31,8 @@
       "name": "LaLiga",
       "strength": -0.1873,
       "goal_ratio": 0.8292,
-      "ci_low": -0.3068,
-      "ci_high": -0.0819,
+      "ci_low": -0.3069,
+      "ci_high": -0.082,
       "pooled": false
     },
     {
@@ -41,7 +41,7 @@
       "strength": -0.2626,
       "goal_ratio": 0.769,
       "ci_low": -0.3902,
-      "ci_high": -0.1538,
+      "ci_high": -0.1537,
       "pooled": false
     },
     {
@@ -59,7 +59,7 @@
       "strength": -0.3734,
       "goal_ratio": 0.6884,
       "ci_low": -0.4812,
-      "ci_high": -0.2684,
+      "ci_high": -0.2685,
       "pooled": true
     },
     {
@@ -67,7 +67,7 @@
       "name": "Primeira Liga",
       "strength": -0.518,
       "goal_ratio": 0.5957,
-      "ci_low": -0.6853,
+      "ci_low": -0.6854,
       "ci_high": -0.3819,
       "pooled": false
     },
@@ -75,11 +75,11 @@
       "league": "ded",
       "name": "Eredivisie",
       "strength": -0.6065,
-      "goal_ratio": 0.5452,
+      "goal_ratio": 0.5453,
       "ci_low": -0.7924,
-      "ci_high": -0.4188,
+      "ci_high": -0.4187,
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-03T03:08:45+00:00"
+  "fitted_at": "2026-12-03T22:21:23+00:00"
 }
