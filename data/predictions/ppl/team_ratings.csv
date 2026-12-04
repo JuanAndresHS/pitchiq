@@ -1,26 +1,26 @@
 team,attack,defense,overall,matches
-FC Porto,0.4622,0.5149,0.9771,114
-Sport Lisboa e Benfica,0.6522,0.3071,0.9592,114
-Sporting Clube de Portugal,0.6653,0.2643,0.9296,114
+FC Porto,0.4622,0.515,0.9772,114
+Sport Lisboa e Benfica,0.6521,0.3071,0.9592,114
+Sporting Clube de Portugal,0.6653,0.2643,0.9295,114
 Sporting Clube de Braga,0.2876,0.1008,0.3884,114
-CD Santa Clara,-0.0533,0.169,0.1157,80
-FC Famalicão,0.0247,0.0778,0.1024,114
-Académico de Viseu FC,0.0573,0.0262,0.0835,12
-Gil Vicente FC,0.0082,0.0585,0.0667,114
-Vitória SC,-0.0006,-0.0206,-0.0212,114
+CD Santa Clara,-0.0534,0.169,0.1156,80
+FC Famalicão,0.0247,0.0777,0.1024,114
+Académico de Viseu FC,0.0571,0.0264,0.0836,12
+Gil Vicente FC,0.0082,0.0584,0.0666,114
+Vitória SC,-0.0003,-0.0207,-0.021,114
 FC Arouca,0.0434,-0.1225,-0.0791,114
-FC Alverca,-0.0232,-0.1056,-0.1288,46
+FC Alverca,-0.0233,-0.1056,-0.1289,46
 Moreirense FC,-0.0832,-0.1416,-0.2248,114
-GD Estoril Praia,0.0848,-0.3268,-0.242,113
-CD Nacional,-0.1167,-0.1523,-0.269,80
+GD Estoril Praia,0.0848,-0.3269,-0.2421,113
+CD Nacional,-0.1168,-0.1523,-0.269,80
 SC Farense,-0.1826,-0.0951,-0.2777,68
-CF Estrela da Amadora,-0.062,-0.2818,-0.3438,114
-FC Vizela,-0.1091,-0.2619,-0.371,34
-Portimonense SC,-0.0656,-0.3072,-0.3728,34
-Rio Ave FC,-0.1535,-0.2883,-0.4418,114
-Casa Pia AC,-0.2381,-0.2045,-0.4426,114
-GD Chaves,-0.1804,-0.2824,-0.4628,34
-CD Tondela,-0.2783,-0.217,-0.4953,34
-Boavista FC,-0.2549,-0.2971,-0.552,68
-CS Marítimo,-0.1562,-0.4355,-0.5917,11
-AVS,-0.3278,-0.3582,-0.686,68
+CF Estrela da Amadora,-0.0621,-0.2818,-0.3439,114
+FC Vizela,-0.109,-0.2619,-0.3709,34
+Portimonense SC,-0.0657,-0.3071,-0.3728,34
+Rio Ave FC,-0.1535,-0.2884,-0.4419,114
+Casa Pia AC,-0.2381,-0.2045,-0.4427,114
+GD Chaves,-0.18,-0.2824,-0.4624,34
+CD Tondela,-0.2783,-0.217,-0.4954,34
+Boavista FC,-0.255,-0.297,-0.552,68
+CS Marítimo,-0.1563,-0.4354,-0.5916,11
+AVS,-0.3277,-0.3581,-0.6859,68

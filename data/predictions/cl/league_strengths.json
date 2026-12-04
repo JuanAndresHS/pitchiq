@@ -23,7 +23,7 @@
       "strength": -0.1738,
       "goal_ratio": 0.8405,
       "ci_low": -0.3171,
-      "ci_high": -0.0324,
+      "ci_high": -0.0325,
       "pooled": false
     },
     {
@@ -38,7 +38,7 @@
     {
       "league": "bl1",
       "name": "Bundesliga",
-      "strength": -0.2626,
+      "strength": -0.2627,
       "goal_ratio": 0.769,
       "ci_low": -0.3902,
       "ci_high": -0.1537,
@@ -81,5 +81,5 @@
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-04T04:50:05+00:00"
+  "fitted_at": "2026-12-04T11:43:04+00:00"
 }
