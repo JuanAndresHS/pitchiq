@@ -129,7 +129,7 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 560666,pl,Premier League,2026,13,2026-12-02 20:15:00+00:00,FINISHED,REGULAR_SEASON,Aston Villa FC,58,Everton FC,62,2.0,1.0,0.0,1.0,HOME_TEAM,,2026-12-02,H,3.0,1.0
 560667,pl,Premier League,2026,13,2026-12-02 20:15:00+00:00,FINISHED,REGULAR_SEASON,Brentford FC,402,Arsenal FC,57,1.0,1.0,0.0,1.0,DRAW,,2026-12-02,D,2.0,0.0
 560662,pl,Premier League,2026,13,2026-12-03 20:00:00+00:00,FINISHED,REGULAR_SEASON,Tottenham Hotspur FC,73,Fulham FC,63,1.0,1.0,0.0,1.0,DRAW,,2026-12-03,D,2.0,0.0
-560676,pl,Premier League,2026,14,2026-12-05 12:30:00+00:00,TIMED,REGULAR_SEASON,Chelsea FC,61,Liverpool FC,64,,,,,,,2026-12-05,,,
+560676,pl,Premier League,2026,14,2026-12-05 12:30:00+00:00,IN_PLAY,REGULAR_SEASON,Chelsea FC,61,Liverpool FC,64,0.0,0.0,,,DRAW,,2026-12-05,D,0.0,0.0
 560673,pl,Premier League,2026,14,2026-12-05 15:00:00+00:00,TIMED,REGULAR_SEASON,Manchester United FC,66,Coventry City FC,1076,,,,,,,2026-12-05,,,
 560674,pl,Premier League,2026,14,2026-12-05 15:00:00+00:00,TIMED,REGULAR_SEASON,Leeds United FC,341,Ipswich Town FC,349,,,,,,,2026-12-05,,,
 560678,pl,Premier League,2026,14,2026-12-05 15:00:00+00:00,TIMED,REGULAR_SEASON,AFC Bournemouth,1044,Hull City AFC,322,,,,,,,2026-12-05,,,
