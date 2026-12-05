@@ -140,7 +140,7 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 564763,pd,LaLiga,2026,14,2026-11-30 20:00:00+00:00,FINISHED,REGULAR_SEASON,RCD Espanyol de Barcelona,80,Getafe CF,82,0.0,0.0,0.0,0.0,DRAW,,2026-11-30,D,0.0,0.0
 564855,pd,LaLiga,2026,23,2026-12-02 18:00:00+00:00,FINISHED,REGULAR_SEASON,Real Sociedad de Fútbol,92,Real Madrid CF,86,0.0,4.0,0.0,0.0,AWAY_TEAM,,2026-12-02,A,4.0,-4.0
 564857,pd,LaLiga,2026,23,2026-12-02 20:30:00+00:00,FINISHED,REGULAR_SEASON,FC Barcelona,81,Club Atlético de Madrid,78,2.0,1.0,1.0,0.0,HOME_TEAM,,2026-12-02,H,3.0,1.0
-564770,pd,LaLiga,2026,15,2026-12-04 20:00:00+00:00,TIMED,REGULAR_SEASON,Deportivo Alavés,263,RCD Espanyol de Barcelona,80,,,,,,,2026-12-04,,,
+564770,pd,LaLiga,2026,15,2026-12-04 20:00:00+00:00,FINISHED,REGULAR_SEASON,Deportivo Alavés,263,RCD Espanyol de Barcelona,80,2.0,2.0,1.0,1.0,DRAW,,2026-12-04,D,4.0,0.0
 564772,pd,LaLiga,2026,15,2026-12-05 13:00:00+00:00,TIMED,REGULAR_SEASON,Real Racing Club de Santander,5335,RC Deportivo La Coruña,560,,,,,,,2026-12-05,,,
 564777,pd,LaLiga,2026,15,2026-12-05 15:15:00+00:00,TIMED,REGULAR_SEASON,Rayo Vallecano de Madrid,87,Levante UD,88,,,,,,,2026-12-05,,,
 564776,pd,LaLiga,2026,15,2026-12-05 17:30:00+00:00,TIMED,REGULAR_SEASON,Villarreal CF,94,Real Sociedad de Fútbol,92,,,,,,,2026-12-05,,,
@@ -165,9 +165,9 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 564791,pd,LaLiga,2026,17,2026-12-19 15:15:00+00:00,TIMED,REGULAR_SEASON,Valencia CF,95,RCD Espanyol de Barcelona,80,,,,,,,2026-12-19,,,
 564792,pd,LaLiga,2026,17,2026-12-19 17:30:00+00:00,TIMED,REGULAR_SEASON,CA Osasuna,79,Villarreal CF,94,,,,,,,2026-12-19,,,
 564793,pd,LaLiga,2026,17,2026-12-19 20:00:00+00:00,TIMED,REGULAR_SEASON,FC Barcelona,81,Real Sociedad de Fútbol,92,,,,,,,2026-12-19,,,
-564789,pd,LaLiga,2026,17,2026-12-20 00:00:00+00:00,SCHEDULED,REGULAR_SEASON,Getafe CF,82,Levante UD,88,,,,,,,2026-12-20,,,
 564795,pd,LaLiga,2026,17,2026-12-20 13:00:00+00:00,TIMED,REGULAR_SEASON,Rayo Vallecano de Madrid,87,Málaga CF,84,,,,,,,2026-12-20,,,
 564794,pd,LaLiga,2026,17,2026-12-20 15:15:00+00:00,TIMED,REGULAR_SEASON,RC Celta de Vigo,558,Club Atlético de Madrid,78,,,,,,,2026-12-20,,,
+564789,pd,LaLiga,2026,17,2026-12-20 17:30:00+00:00,TIMED,REGULAR_SEASON,Getafe CF,82,Levante UD,88,,,,,,,2026-12-20,,,
 564790,pd,LaLiga,2026,17,2026-12-20 17:30:00+00:00,TIMED,REGULAR_SEASON,Deportivo Alavés,263,Elche CF,285,,,,,,,2026-12-20,,,
 564796,pd,LaLiga,2026,17,2026-12-20 20:00:00+00:00,TIMED,REGULAR_SEASON,RC Deportivo La Coruña,560,Real Madrid CF,86,,,,,,,2026-12-20,,,
 564788,pd,LaLiga,2026,17,2026-12-21 20:00:00+00:00,TIMED,REGULAR_SEASON,Athletic Club,77,Real Betis Balompié,90,,,,,,,2026-12-21,,,

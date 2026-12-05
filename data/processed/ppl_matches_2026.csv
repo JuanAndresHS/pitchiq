@@ -106,7 +106,7 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 567358,ppl,Primeira Liga,2026,12,2026-11-29 20:30:00+00:00,FINISHED,REGULAR_SEASON,FC Porto,503,Sporting Clube de Portugal,498,2.0,0.0,2.0,0.0,HOME_TEAM,,2026-11-29,H,2.0,2.0
 567359,ppl,Primeira Liga,2026,12,2026-11-30 20:15:00+00:00,FINISHED,REGULAR_SEASON,Casa Pia AC,6618,Sporting Clube de Braga,5613,1.0,1.0,1.0,0.0,DRAW,,2026-11-30,D,2.0,0.0
 567360,ppl,Primeira Liga,2026,12,2026-11-30 20:15:00+00:00,FINISHED,REGULAR_SEASON,Sport Lisboa e Benfica,1903,FC Famalicão,5531,4.0,0.0,1.0,0.0,HOME_TEAM,,2026-11-30,H,4.0,4.0
-567365,ppl,Primeira Liga,2026,13,2026-12-04 20:15:00+00:00,TIMED,REGULAR_SEASON,Sporting Clube de Portugal,498,CS Marítimo,5575,,,,,,,2026-12-04,,,
+567365,ppl,Primeira Liga,2026,13,2026-12-04 20:15:00+00:00,FINISHED,REGULAR_SEASON,Sporting Clube de Portugal,498,CS Marítimo,5575,3.0,2.0,1.0,2.0,HOME_TEAM,,2026-12-04,H,5.0,1.0
 567369,ppl,Primeira Liga,2026,13,2026-12-05 15:30:00+00:00,TIMED,REGULAR_SEASON,CD Nacional,5529,Sport Lisboa e Benfica,1903,,,,,,,2026-12-05,,,
 567368,ppl,Primeira Liga,2026,13,2026-12-05 18:00:00+00:00,TIMED,REGULAR_SEASON,CD Santa Clara,5530,FC Porto,503,,,,,,,2026-12-05,,,
 567372,ppl,Primeira Liga,2026,13,2026-12-05 20:30:00+00:00,TIMED,REGULAR_SEASON,Sporting Clube de Braga,5613,FC Arouca,712,,,,,,,2026-12-05,,,
