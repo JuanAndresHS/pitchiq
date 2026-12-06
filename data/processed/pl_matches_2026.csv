@@ -134,8 +134,8 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 560678,pl,Premier League,2026,14,2026-12-05 15:00:00+00:00,FINISHED,REGULAR_SEASON,AFC Bournemouth,1044,Hull City AFC,322,0.0,2.0,0.0,1.0,AWAY_TEAM,,2026-12-05,A,2.0,-2.0
 560679,pl,Premier League,2026,14,2026-12-05 15:00:00+00:00,FINISHED,REGULAR_SEASON,Aston Villa FC,58,Crystal Palace FC,354,3.0,3.0,0.0,3.0,DRAW,,2026-12-05,D,6.0,0.0
 560673,pl,Premier League,2026,14,2026-12-05 16:35:00+00:00,FINISHED,REGULAR_SEASON,Manchester United FC,66,Coventry City FC,1076,3.0,1.0,3.0,0.0,HOME_TEAM,,2026-12-05,H,4.0,2.0
-560680,pl,Premier League,2026,14,2026-12-05 17:30:00+00:00,IN_PLAY,REGULAR_SEASON,Nottingham Forest FC,351,Brighton & Hove Albion FC,397,0.0,0.0,0.0,0.0,DRAW,,2026-12-05,D,0.0,0.0
-560677,pl,Premier League,2026,14,2026-12-05 20:00:00+00:00,TIMED,REGULAR_SEASON,Brentford FC,402,Manchester City FC,65,,,,,,,2026-12-05,,,
+560680,pl,Premier League,2026,14,2026-12-05 17:30:00+00:00,FINISHED,REGULAR_SEASON,Nottingham Forest FC,351,Brighton & Hove Albion FC,397,0.0,0.0,0.0,0.0,DRAW,,2026-12-05,D,0.0,0.0
+560677,pl,Premier League,2026,14,2026-12-05 20:00:00+00:00,FINISHED,REGULAR_SEASON,Brentford FC,402,Manchester City FC,65,1.0,1.0,0.0,1.0,DRAW,,2026-12-05,D,2.0,0.0
 560675,pl,Premier League,2026,14,2026-12-06 14:00:00+00:00,TIMED,REGULAR_SEASON,Newcastle United FC,67,Sunderland AFC,71,,,,,,,2026-12-06,,,
 560681,pl,Premier League,2026,14,2026-12-06 14:00:00+00:00,TIMED,REGULAR_SEASON,Everton FC,62,Fulham FC,63,,,,,,,2026-12-06,,,
 560672,pl,Premier League,2026,14,2026-12-06 16:30:00+00:00,TIMED,REGULAR_SEASON,Tottenham Hotspur FC,73,Arsenal FC,57,,,,,,,2026-12-06,,,

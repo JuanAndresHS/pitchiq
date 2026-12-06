@@ -104,7 +104,7 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 565881,bl1,Bundesliga,2026,12,2026-12-05 14:30:00+00:00,FINISHED,REGULAR_SEASON,SC Freiburg,17,TSG 1899 Hoffenheim,2,1.0,1.0,1.0,1.0,DRAW,,2026-12-05,D,2.0,0.0
 565877,bl1,Bundesliga,2026,12,2026-12-05 14:30:00+00:00,FINISHED,REGULAR_SEASON,Bayer 04 Leverkusen,3,Borussia Mönchengladbach,18,3.0,1.0,0.0,1.0,HOME_TEAM,,2026-12-05,H,4.0,2.0
 565875,bl1,Bundesliga,2026,12,2026-12-05 14:30:00+00:00,FINISHED,REGULAR_SEASON,1. FC Union Berlin,28,Hamburger SV,7,1.0,2.0,1.0,1.0,AWAY_TEAM,,2026-12-05,A,3.0,-1.0
-565878,bl1,Bundesliga,2026,12,2026-12-05 17:30:00+00:00,IN_PLAY,REGULAR_SEASON,Eintracht Frankfurt,19,SV Werder Bremen,12,2.0,1.0,1.0,1.0,HOME_TEAM,,2026-12-05,H,3.0,1.0
+565878,bl1,Bundesliga,2026,12,2026-12-05 17:30:00+00:00,FINISHED,REGULAR_SEASON,Eintracht Frankfurt,19,SV Werder Bremen,12,2.0,1.0,1.0,1.0,HOME_TEAM,,2026-12-05,H,3.0,1.0
 565876,bl1,Bundesliga,2026,12,2026-12-06 14:30:00+00:00,TIMED,REGULAR_SEASON,FC Schalke 04,6,Borussia Dortmund,4,,,,,,,2026-12-06,,,
 565880,bl1,Bundesliga,2026,12,2026-12-06 16:30:00+00:00,TIMED,REGULAR_SEASON,SV 07 Elversberg,719,VfB Stuttgart,10,,,,,,,2026-12-06,,,
 565888,bl1,Bundesliga,2026,13,2026-12-11 19:30:00+00:00,TIMED,REGULAR_SEASON,Hamburger SV,7,FC Schalke 04,6,,,,,,,2026-12-11,,,
