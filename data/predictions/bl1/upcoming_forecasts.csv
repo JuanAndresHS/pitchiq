@@ -3,7 +3,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 565880,bl1,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,1.51,1.95,0.2936,0.2313,0.4752,1-1,A,0.4752
 565888,bl1,2026-12-11,13,Hamburger SV,FC Schalke 04,1.38,0.72,0.5178,0.2947,0.1875,1-0,H,0.5178
 565890,bl1,2026-12-12,13,1. FC Köln,RB Leipzig,1.36,1.81,0.2828,0.2433,0.4739,1-1,A,0.4739
-565884,bl1,2026-12-12,13,SC Paderborn 07,SV 07 Elversberg,1.88,1.04,0.562,0.2383,0.1997,1-1,H,0.562
+565884,bl1,2026-12-12,13,SC Paderborn 07,SV 07 Elversberg,1.88,1.04,0.5621,0.2383,0.1997,1-1,H,0.5621
 565887,bl1,2026-12-12,13,Borussia Dortmund,FC Augsburg,2.23,0.9,0.6698,0.1983,0.1318,2-0,H,0.6698
 565886,bl1,2026-12-12,13,VfB Stuttgart,1. FC Union Berlin,2.43,0.86,0.7142,0.1769,0.1089,2-0,H,0.7142
 565892,bl1,2026-12-12,13,Borussia Mönchengladbach,Eintracht Frankfurt,1.72,1.66,0.3919,0.2401,0.368,1-1,H,0.3919
@@ -40,17 +40,17 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 565925,bl1,2027-01-15,17,VfB Stuttgart,1. FSV Mainz 05,2.15,1.17,0.592,0.2152,0.1928,2-1,H,0.592
 565926,bl1,2027-01-16,17,Hamburger SV,FC Augsburg,1.41,1.35,0.377,0.2714,0.3517,1-1,H,0.377
 565927,bl1,2027-01-16,17,Borussia Mönchengladbach,1. FC Union Berlin,1.8,1.1,0.5311,0.246,0.2229,1-1,H,0.5311
-565922,bl1,2027-01-16,17,SC Paderborn 07,1. FC Köln,1.6,0.92,0.5243,0.2662,0.2095,1-1,H,0.5243
+565922,bl1,2027-01-16,17,SC Paderborn 07,1. FC Köln,1.6,0.92,0.5243,0.2661,0.2095,1-1,H,0.5243
 565923,bl1,2027-01-16,17,TSG 1899 Hoffenheim,RB Leipzig,1.71,1.94,0.339,0.2279,0.4331,1-1,A,0.4331
 565928,bl1,2027-01-16,17,Borussia Dortmund,SC Freiburg,1.99,0.91,0.6189,0.2232,0.1578,2-0,H,0.6189
 565921,bl1,2027-01-16,17,Eintracht Frankfurt,FC Bayern München,1.38,2.67,0.1755,0.1804,0.644,1-2,A,0.644
-565920,bl1,2027-01-17,17,SV Werder Bremen,SV 07 Elversberg,2.01,1.28,0.5379,0.2281,0.234,1-1,H,0.5379
-565924,bl1,2027-01-17,17,Bayer 04 Leverkusen,FC Schalke 04,2.46,0.59,0.7803,0.1548,0.065,2-0,H,0.7803
+565920,bl1,2027-01-17,17,SV Werder Bremen,SV 07 Elversberg,2.01,1.28,0.538,0.2281,0.2339,1-1,H,0.538
+565924,bl1,2027-01-17,17,Bayer 04 Leverkusen,FC Schalke 04,2.46,0.59,0.7803,0.1548,0.0649,2-0,H,0.7803
 565929,bl1,2027-01-22,18,SV Werder Bremen,SC Freiburg,1.55,1.35,0.4128,0.2619,0.3253,1-1,H,0.4128
 565931,bl1,2027-01-23,18,SC Paderborn 07,1. FSV Mainz 05,1.53,1.08,0.4688,0.2715,0.2597,1-1,H,0.4688
-565932,bl1,2027-01-23,18,FC Schalke 04,FC Augsburg,0.97,1.32,0.2654,0.2957,0.4388,1-1,A,0.4388
+565932,bl1,2027-01-23,18,FC Schalke 04,FC Augsburg,0.97,1.32,0.2654,0.2957,0.4389,1-1,A,0.4389
 565934,bl1,2027-01-23,18,VfB Stuttgart,FC Bayern München,1.53,2.25,0.2549,0.212,0.5331,1-2,A,0.5331
-565935,bl1,2027-01-23,18,Borussia Mönchengladbach,RB Leipzig,1.47,2.01,0.2767,0.2282,0.495,1-1,A,0.495
+565935,bl1,2027-01-23,18,Borussia Mönchengladbach,RB Leipzig,1.47,2.01,0.2768,0.2282,0.495,1-1,A,0.495
 565930,bl1,2027-01-23,18,Hamburger SV,Borussia Dortmund,0.93,1.65,0.2045,0.2603,0.5353,1-1,A,0.5353
 565936,bl1,2027-01-24,18,Eintracht Frankfurt,1. FC Union Berlin,2.19,1.02,0.6324,0.2076,0.16,2-1,H,0.6324
 565937,bl1,2027-01-24,18,Bayer 04 Leverkusen,SV 07 Elversberg,2.91,1.06,0.7478,0.1483,0.1039,2-1,H,0.7478
@@ -61,7 +61,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 565943,bl1,2027-01-30,19,1. FC Union Berlin,Bayer 04 Leverkusen,1.1,2.0,0.1971,0.2271,0.5758,1-1,A,0.5758
 565940,bl1,2027-01-30,19,1. FSV Mainz 05,Hamburger SV,1.81,0.99,0.5593,0.244,0.1968,1-1,H,0.5593
 565941,bl1,2027-01-30,19,RB Leipzig,SV Werder Bremen,2.43,1.13,0.6543,0.1902,0.1555,2-1,H,0.6543
-565938,bl1,2027-01-30,19,SV 07 Elversberg,Borussia Mönchengladbach,1.92,1.45,0.4804,0.2346,0.285,1-1,H,0.4804
+565938,bl1,2027-01-30,19,SV 07 Elversberg,Borussia Mönchengladbach,1.92,1.45,0.4803,0.2346,0.285,1-1,H,0.4803
 565942,bl1,2027-01-30,19,1. FC Köln,VfB Stuttgart,1.34,1.67,0.302,0.2539,0.444,1-1,A,0.444
 565946,bl1,2027-01-30,19,FC Bayern München,FC Schalke 04,3.43,0.49,0.9024,0.0747,0.0229,3-0,H,0.9024
 565952,bl1,2027-02-06,20,SV Werder Bremen,1. FC Köln,1.72,1.14,0.5023,0.2534,0.2443,1-1,H,0.5023
@@ -83,7 +83,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 565959,bl1,2027-02-13,21,SV 07 Elversberg,FC Schalke 04,1.71,0.84,0.5729,0.2527,0.1743,1-0,H,0.5729
 565958,bl1,2027-02-13,21,1. FC Union Berlin,FC Bayern München,0.91,2.79,0.091,0.149,0.7599,0-2,A,0.7599
 565972,bl1,2027-02-20,22,FC Bayern München,FC Augsburg,3.5,0.91,0.8431,0.1009,0.056,3-0,H,0.8431
-565966,bl1,2027-02-20,22,VfB Stuttgart,SC Paderborn 07,1.82,1.04,0.5492,0.2438,0.2069,1-1,H,0.5492
+565966,bl1,2027-02-20,22,VfB Stuttgart,SC Paderborn 07,1.82,1.04,0.5492,0.2439,0.207,1-1,H,0.5492
 565973,bl1,2027-02-20,22,SV 07 Elversberg,1. FC Union Berlin,1.87,1.16,0.5335,0.2395,0.227,1-1,H,0.5335
 565970,bl1,2027-02-20,22,Bayer 04 Leverkusen,1. FSV Mainz 05,2.38,1.1,0.6516,0.1932,0.1552,2-1,H,0.6516
 565971,bl1,2027-02-20,22,Eintracht Frankfurt,RB Leipzig,1.79,1.87,0.3684,0.2287,0.4029,1-1,A,0.4029
@@ -116,38 +116,38 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 565996,bl1,2027-03-06,25,VfB Stuttgart,Bayer 04 Leverkusen,1.86,1.61,0.4322,0.2349,0.3329,1-1,H,0.4322
 565993,bl1,2027-03-06,25,SC Freiburg,FC Augsburg,1.84,1.21,0.5158,0.2422,0.2421,1-1,H,0.5158
 565995,bl1,2027-03-06,25,Hamburger SV,Eintracht Frankfurt,1.44,1.51,0.3546,0.2604,0.385,1-1,A,0.385
-565994,bl1,2027-03-06,25,1. FSV Mainz 05,SV 07 Elversberg,2.11,1.23,0.569,0.22,0.211,1-1,H,0.569
-565992,bl1,2027-03-06,25,Borussia Dortmund,FC Bayern München,1.51,1.73,0.3316,0.2453,0.4232,1-1,A,0.4232
+565994,bl1,2027-03-06,25,1. FSV Mainz 05,SV 07 Elversberg,2.11,1.23,0.569,0.22,0.2109,1-1,H,0.569
+565992,bl1,2027-03-06,25,Borussia Dortmund,FC Bayern München,1.51,1.73,0.3316,0.2452,0.4232,1-1,A,0.4232
 566007,bl1,2027-03-13,26,FC Schalke 04,TSG 1899 Hoffenheim,1.03,1.42,0.2666,0.2841,0.4493,1-1,A,0.4493
 566005,bl1,2027-03-13,26,Borussia Mönchengladbach,Hamburger SV,1.67,1.15,0.489,0.2574,0.2535,1-1,H,0.489
 566009,bl1,2027-03-13,26,Bayer 04 Leverkusen,1. FC Köln,2.49,0.94,0.7058,0.1765,0.1177,2-0,H,0.7058
 566008,bl1,2027-03-13,26,FC Bayern München,1. FSV Mainz 05,3.32,0.91,0.8254,0.1115,0.0631,3-0,H,0.8254
 566006,bl1,2027-03-13,26,SV Werder Bremen,VfB Stuttgart,1.5,1.66,0.3411,0.2492,0.4097,1-1,A,0.4097
-566002,bl1,2027-03-13,26,SV 07 Elversberg,Borussia Dortmund,1.16,1.92,0.22,0.235,0.5449,1-1,A,0.5449
+566002,bl1,2027-03-13,26,SV 07 Elversberg,Borussia Dortmund,1.16,1.92,0.22,0.235,0.545,1-1,A,0.545
 566001,bl1,2027-03-13,26,1. FC Union Berlin,SC Freiburg,1.2,1.47,0.3008,0.2735,0.4257,1-1,A,0.4257
 566003,bl1,2027-03-13,26,Eintracht Frankfurt,SC Paderborn 07,1.64,1.23,0.4606,0.2592,0.2802,1-1,H,0.4606
-566004,bl1,2027-03-13,26,FC Augsburg,RB Leipzig,1.6,1.83,0.3343,0.237,0.4288,1-1,A,0.4288
-566014,bl1,2027-03-20,27,Hamburger SV,SV Werder Bremen,1.39,1.29,0.3856,0.2758,0.3385,1-1,H,0.3856
+566004,bl1,2027-03-13,26,FC Augsburg,RB Leipzig,1.6,1.83,0.3343,0.237,0.4287,1-1,A,0.4287
+566014,bl1,2027-03-20,27,Hamburger SV,SV Werder Bremen,1.39,1.29,0.3857,0.2758,0.3385,1-1,H,0.3857
 566013,bl1,2027-03-20,27,SC Freiburg,SV 07 Elversberg,2.14,1.16,0.5924,0.2158,0.1917,2-1,H,0.5924
 566012,bl1,2027-03-20,27,RB Leipzig,1. FC Union Berlin,2.64,0.88,0.7451,0.1591,0.0958,2-0,H,0.7451
 566011,bl1,2027-03-20,27,VfB Stuttgart,FC Schalke 04,2.22,0.63,0.7337,0.1823,0.0841,2-0,H,0.7337
-566015,bl1,2027-03-20,27,SC Paderborn 07,Bayer 04 Leverkusen,1.32,1.5,0.3275,0.2667,0.4059,1-1,A,0.4059
+566015,bl1,2027-03-20,27,SC Paderborn 07,Bayer 04 Leverkusen,1.32,1.5,0.3275,0.2667,0.4058,1-1,A,0.4058
 566018,bl1,2027-03-20,27,Borussia Dortmund,Borussia Mönchengladbach,2.45,0.83,0.7256,0.173,0.1014,2-0,H,0.7256
-566017,bl1,2027-03-20,27,TSG 1899 Hoffenheim,Eintracht Frankfurt,2.0,1.61,0.4645,0.227,0.3084,1-1,H,0.4645
+566017,bl1,2027-03-20,27,TSG 1899 Hoffenheim,Eintracht Frankfurt,2.0,1.61,0.4646,0.227,0.3084,1-1,H,0.4646
 566016,bl1,2027-03-20,27,1. FC Köln,FC Bayern München,1.05,2.57,0.1283,0.1746,0.6971,1-2,A,0.6971
 566010,bl1,2027-03-20,27,1. FSV Mainz 05,FC Augsburg,1.81,1.28,0.492,0.244,0.264,1-1,H,0.492
 566024,bl1,2027-04-03,28,Eintracht Frankfurt,VfB Stuttgart,1.76,1.73,0.3899,0.2356,0.3745,1-1,H,0.3899
 566027,bl1,2027-04-03,28,FC Schalke 04,SC Paderborn 07,0.78,1.18,0.2355,0.3216,0.4429,0-1,A,0.4429
 566026,bl1,2027-04-03,28,Bayer 04 Leverkusen,Borussia Dortmund,1.67,1.36,0.4413,0.2535,0.3052,1-1,H,0.4413
-566025,bl1,2027-04-03,28,1. FC Union Berlin,1. FSV Mainz 05,1.28,1.45,0.3245,0.2721,0.4033,1-1,A,0.4033
+566025,bl1,2027-04-03,28,1. FC Union Berlin,1. FSV Mainz 05,1.28,1.45,0.3246,0.2721,0.4033,1-1,A,0.4033
 566023,bl1,2027-04-03,28,Borussia Mönchengladbach,SV Werder Bremen,1.66,1.42,0.4258,0.2526,0.3216,1-1,H,0.4258
 566021,bl1,2027-04-03,28,FC Bayern München,Hamburger SV,3.49,0.71,0.875,0.0873,0.0377,3-0,H,0.875
 566020,bl1,2027-04-03,28,SV 07 Elversberg,1. FC Köln,1.73,1.34,0.4598,0.2497,0.2905,1-1,H,0.4598
 566019,bl1,2027-04-03,28,RB Leipzig,SC Freiburg,2.2,1.2,0.5934,0.2121,0.1945,2-1,H,0.5934
 566022,bl1,2027-04-03,28,FC Augsburg,TSG 1899 Hoffenheim,1.94,1.44,0.4848,0.2333,0.2819,1-1,H,0.4848
-566029,bl1,2027-04-10,29,SC Paderborn 07,FC Bayern München,1.09,2.08,0.1855,0.2194,0.5951,1-1,A,0.5951
+566029,bl1,2027-04-10,29,SC Paderborn 07,FC Bayern München,1.09,2.08,0.1855,0.2194,0.595,1-1,A,0.595
 566030,bl1,2027-04-10,29,TSG 1899 Hoffenheim,SC Freiburg,1.74,1.46,0.4368,0.2462,0.317,1-1,H,0.4368
-566031,bl1,2027-04-10,29,1. FSV Mainz 05,RB Leipzig,1.59,1.73,0.3495,0.2421,0.4085,1-1,A,0.4085
+566031,bl1,2027-04-10,29,1. FSV Mainz 05,RB Leipzig,1.59,1.73,0.3495,0.2421,0.4084,1-1,A,0.4084
 566032,bl1,2027-04-10,29,SV Werder Bremen,Eintracht Frankfurt,1.78,1.5,0.439,0.2424,0.3186,1-1,H,0.439
 566035,bl1,2027-04-10,29,Borussia Mönchengladbach,Bayer 04 Leverkusen,1.37,2.05,0.2493,0.2257,0.525,1-1,A,0.525
 566034,bl1,2027-04-10,29,Hamburger SV,1. FC Union Berlin,1.51,1.0,0.483,0.2755,0.2416,1-1,H,0.483
@@ -156,8 +156,8 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 566033,bl1,2027-04-10,29,Borussia Dortmund,FC Schalke 04,2.19,0.48,0.764,0.1737,0.0623,2-0,H,0.764
 566045,bl1,2027-04-17,30,RB Leipzig,1. FC Köln,2.44,1.01,0.6821,0.1844,0.1335,2-1,H,0.6821
 566044,bl1,2027-04-17,30,SC Freiburg,1. FSV Mainz 05,1.75,1.2,0.4946,0.2502,0.2552,1-1,H,0.4946
-566042,bl1,2027-04-17,30,SV 07 Elversberg,SC Paderborn 07,1.4,1.39,0.3669,0.2693,0.3637,1-1,H,0.3669
-566041,bl1,2027-04-17,30,FC Schalke 04,Hamburger SV,0.97,1.02,0.3227,0.3272,0.35,0-0,A,0.35
+566042,bl1,2027-04-17,30,SV 07 Elversberg,SC Paderborn 07,1.4,1.39,0.3669,0.2693,0.3638,1-1,H,0.3669
+566041,bl1,2027-04-17,30,FC Schalke 04,Hamburger SV,0.97,1.02,0.3227,0.3272,0.3501,0-0,A,0.3501
 566043,bl1,2027-04-17,30,FC Augsburg,Borussia Dortmund,1.21,1.66,0.2716,0.2579,0.4705,1-1,A,0.4705
 566037,bl1,2027-04-17,30,Bayer 04 Leverkusen,SV Werder Bremen,2.48,1.06,0.6799,0.1828,0.1373,2-1,H,0.6799
 566040,bl1,2027-04-17,30,FC Bayern München,TSG 1899 Hoffenheim,3.72,0.98,0.8542,0.0925,0.0533,3-0,H,0.8542
@@ -177,7 +177,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 566063,bl1,2027-05-08,32,FC Bayern München,Borussia Mönchengladbach,3.84,0.84,0.8835,0.0782,0.0383,3-0,H,0.8835
 566060,bl1,2027-05-08,32,1. FC Union Berlin,SV Werder Bremen,1.33,1.38,0.3502,0.2738,0.3759,1-1,A,0.3759
 566058,bl1,2027-05-08,32,1. FSV Mainz 05,Borussia Dortmund,1.21,1.57,0.2846,0.265,0.4504,1-1,A,0.4504
-566055,bl1,2027-05-08,32,FC Schalke 04,Eintracht Frankfurt,1.0,1.48,0.246,0.2783,0.4757,1-1,A,0.4757
+566055,bl1,2027-05-08,32,FC Schalke 04,Eintracht Frankfurt,1.0,1.48,0.246,0.2782,0.4758,1-1,A,0.4758
 566059,bl1,2027-05-08,32,FC Augsburg,VfB Stuttgart,1.58,1.68,0.3549,0.2453,0.3998,1-1,A,0.3998
 566056,bl1,2027-05-08,32,RB Leipzig,SC Paderborn 07,1.97,1.05,0.5809,0.2289,0.1902,1-1,H,0.5809
 566057,bl1,2027-05-08,32,SC Freiburg,1. FC Köln,1.83,1.03,0.5537,0.2429,0.2034,1-1,H,0.5537

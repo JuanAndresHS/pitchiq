@@ -31,14 +31,14 @@
       "name": "LaLiga",
       "strength": -0.1919,
       "goal_ratio": 0.8254,
-      "ci_low": -0.3112,
+      "ci_low": -0.3111,
       "ci_high": -0.086,
       "pooled": false
     },
     {
       "league": "bl1",
       "name": "Bundesliga",
-      "strength": -0.2613,
+      "strength": -0.2612,
       "goal_ratio": 0.7701,
       "ci_low": -0.3907,
       "ci_high": -0.1522,
@@ -56,7 +56,7 @@
     {
       "league": "rest",
       "name": "Rest of Europe",
-      "strength": -0.3778,
+      "strength": -0.3777,
       "goal_ratio": 0.6854,
       "ci_low": -0.4852,
       "ci_high": -0.2733,
@@ -81,5 +81,5 @@
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-06T04:21:18+00:00"
+  "fitted_at": "2026-12-06T12:38:37+00:00"
 }

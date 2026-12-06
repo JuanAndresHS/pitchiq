@@ -18,7 +18,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 560692,pl,2026-12-19,16,Leeds United FC,Fulham FC,1.37,0.91,0.4637,0.3003,0.2361,1-1,H,0.4637
 560700,pl,2026-12-19,16,Liverpool FC,Tottenham Hotspur FC,2.0,1.02,0.5905,0.2315,0.178,1-1,H,0.5905
 560693,pl,2026-12-20,16,Brighton & Hove Albion FC,Ipswich Town FC,2.4,0.84,0.7117,0.183,0.1053,2-0,H,0.7117
-560694,pl,2026-12-20,16,Nottingham Forest FC,Everton FC,1.26,0.94,0.4233,0.3118,0.2649,1-1,H,0.4233
+560694,pl,2026-12-20,16,Nottingham Forest FC,Everton FC,1.26,0.94,0.4234,0.3118,0.2649,1-1,H,0.4234
 560697,pl,2026-12-20,16,Sunderland AFC,Crystal Palace FC,1.34,1.07,0.4146,0.2978,0.2875,1-1,H,0.4146
 560699,pl,2026-12-20,16,Arsenal FC,Manchester United FC,2.17,0.76,0.6884,0.2023,0.1093,2-0,H,0.6884
 560701,pl,2026-12-21,16,Chelsea FC,Aston Villa FC,1.9,1.41,0.4809,0.2417,0.2774,1-1,H,0.4809
@@ -31,7 +31,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 560708,pl,2026-12-26,17,Fulham FC,Brighton & Hove Albion FC,1.13,1.27,0.3162,0.3011,0.3827,1-1,A,0.3827
 560706,pl,2026-12-27,17,Coventry City FC,Chelsea FC,1.36,1.86,0.2724,0.2456,0.482,1-1,A,0.482
 560703,pl,2026-12-27,17,Manchester United FC,Nottingham Forest FC,1.54,1.22,0.4375,0.2739,0.2886,1-1,H,0.4375
-560704,pl,2026-12-27,17,Crystal Palace FC,Arsenal FC,0.83,1.83,0.1548,0.2442,0.6011,0-1,A,0.6011
+560704,pl,2026-12-27,17,Crystal Palace FC,Arsenal FC,0.83,1.83,0.1548,0.2442,0.601,0-1,A,0.601
 560716,pl,2026-12-29,18,Hull City AFC,Leeds United FC,1.23,0.87,0.4323,0.3179,0.2498,1-1,H,0.4323
 560719,pl,2026-12-29,18,Tottenham Hotspur FC,Brighton & Hove Albion FC,1.24,1.38,0.3242,0.2863,0.3895,1-1,A,0.3895
 560720,pl,2026-12-29,18,Everton FC,Manchester City FC,0.98,1.52,0.2308,0.2815,0.4877,1-1,A,0.4877
@@ -154,7 +154,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 560825,pl,2027-03-13,29,Liverpool FC,Ipswich Town FC,2.75,0.89,0.7574,0.1544,0.0882,2-0,H,0.7574
 560832,pl,2027-03-20,30,Brentford FC,AFC Bournemouth,1.71,1.19,0.4826,0.2606,0.2568,1-1,H,0.4826
 560833,pl,2027-03-20,30,Brighton & Hove Albion FC,Coventry City FC,2.18,0.87,0.6649,0.2072,0.1279,2-0,H,0.6649
-560834,pl,2027-03-20,30,Manchester City FC,Manchester United FC,2.37,0.99,0.6718,0.1943,0.1339,2-0,H,0.6718
+560834,pl,2027-03-20,30,Manchester City FC,Manchester United FC,2.37,0.99,0.6718,0.1943,0.134,2-0,H,0.6718
 560837,pl,2027-03-20,30,Fulham FC,Liverpool FC,1.19,1.45,0.2976,0.2828,0.4196,1-1,A,0.4196
 560836,pl,2027-03-20,30,Arsenal FC,Sunderland AFC,1.89,0.52,0.695,0.2199,0.0851,1-0,H,0.695
 560839,pl,2027-03-20,30,Nottingham Forest FC,Aston Villa FC,1.43,1.26,0.3987,0.2807,0.3206,1-1,H,0.3987

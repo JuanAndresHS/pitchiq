@@ -3,7 +3,7 @@
   "league_name": "LaLiga",
   "home_advantage": 1.339,
   "home_advantage_log": 0.2919,
-  "rho": -0.0377,
+  "rho": -0.0378,
   "xi": 0.002,
   "alpha": 5.0,
   "teams": 29,
@@ -13,5 +13,5 @@
   "home_win_rate": 0.4533,
   "draw_rate": 0.2589,
   "away_win_rate": 0.2877,
-  "fitted_at": "2026-12-06T04:21:00+00:00"
+  "fitted_at": "2026-12-06T12:38:28+00:00"
 }

@@ -1,30 +1,30 @@
 team,attack,defense,overall,matches
 FC Barcelona,0.785,0.1487,0.9337,130
 Real Madrid CF,0.5046,0.2873,0.7919,129
-Club Atlético de Madrid,0.3281,0.1914,0.5195,129
-Villarreal CF,0.3318,-0.0197,0.3121,129
-Real Betis Balompié,0.1719,0.0124,0.1844,128
-Athletic Club,0.0528,0.0287,0.0814,127
-RC Celta de Vigo,0.0164,-0.0151,0.0012,129
+Club Atlético de Madrid,0.3282,0.1914,0.5196,129
+Villarreal CF,0.3316,-0.0197,0.3119,129
+Real Betis Balompié,0.172,0.0124,0.1844,128
+Athletic Club,0.0528,0.0287,0.0815,127
+RC Celta de Vigo,0.0164,-0.0151,0.0013,129
 Deportivo Alavés,-0.024,-0.0583,-0.0823,129
-Real Sociedad de Fútbol,0.1398,-0.2259,-0.0861,130
+Real Sociedad de Fútbol,0.1399,-0.2259,-0.0861,130
 Girona FC,-0.0108,-0.082,-0.0928,114
-Rayo Vallecano de Madrid,-0.107,0.0092,-0.0978,128
-Sevilla FC,0.0406,-0.1465,-0.1058,128
+Rayo Vallecano de Madrid,-0.107,0.0093,-0.0977,128
+Sevilla FC,0.0407,-0.1465,-0.1058,128
 RCD Espanyol de Barcelona,-0.1197,-0.0087,-0.1284,91
 RCD Mallorca,-0.091,-0.0385,-0.1295,114
-Elche CF,0.0202,-0.1552,-0.135,52
-RC Deportivo La Coruña,-0.0442,-0.1181,-0.1623,15
+Elche CF,0.0202,-0.1552,-0.1351,52
+RC Deportivo La Coruña,-0.0441,-0.1181,-0.1622,15
 Valencia CF,-0.1224,-0.0648,-0.1872,128
-CD Leganés,-0.1124,-0.0783,-0.1907,38
+CD Leganés,-0.1125,-0.0783,-0.1907,38
 CA Osasuna,-0.0699,-0.1244,-0.1943,128
 Levante UD,0.0024,-0.2153,-0.2129,53
 UD Almería,-0.063,-0.1762,-0.2392,38
-Getafe CF,-0.36,0.0906,-0.2693,128
-Cádiz CF,-0.2206,-0.0515,-0.2721,38
+Getafe CF,-0.3599,0.0906,-0.2693,128
+Cádiz CF,-0.2206,-0.0514,-0.2721,38
 UD Las Palmas,-0.1739,-0.1026,-0.2765,76
-Real Racing Club de Santander,0.1332,-0.4461,-0.3129,15
-Granada CF,-0.13,-0.2198,-0.3498,38
-Real Oviedo,-0.3596,-0.1416,-0.5012,38
-Málaga CF,-0.232,-0.3174,-0.5494,14
-Real Valladolid CF,-0.2862,-0.4242,-0.7105,38
+Real Racing Club de Santander,0.1332,-0.446,-0.3128,15
+Granada CF,-0.13,-0.2198,-0.3499,38
+Real Oviedo,-0.3595,-0.1416,-0.5011,38
+Málaga CF,-0.232,-0.3173,-0.5493,14
+Real Valladolid CF,-0.2864,-0.4241,-0.7105,38

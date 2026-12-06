@@ -26,7 +26,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 559579,fl1,2027-01-16,16,Stade Rennais FC 1901,Racing Club de Lens,1.68,1.59,0.4002,0.2379,0.3618,1-1,H,0.4002
 559584,fl1,2027-01-16,16,Angers SCO,Paris Saint-Germain FC,0.75,2.23,0.108,0.1844,0.7076,0-2,A,0.7076
 559581,fl1,2027-01-16,16,AJ Auxerre,ES Troyes AC,1.47,0.98,0.4825,0.2708,0.2467,1-1,H,0.4825
-559578,fl1,2027-01-17,16,Paris FC,Toulouse FC,1.52,1.02,0.4847,0.2655,0.2498,1-1,H,0.4847
+559578,fl1,2027-01-17,16,Paris FC,Toulouse FC,1.52,1.02,0.4847,0.2655,0.2497,1-1,H,0.4847
 559583,fl1,2027-01-17,16,AS Monaco FC,Stade Brestois 29,1.87,1.17,0.5333,0.2328,0.2339,1-1,H,0.5333
 559577,fl1,2027-01-17,16,Olympique Lyonnais,FC Lorient,1.55,0.94,0.5134,0.263,0.2237,1-0,H,0.5134
 559572,fl1,2027-01-22,17,ES Troyes AC,AS Monaco FC,1.12,1.63,0.2573,0.2534,0.4893,1-1,A,0.4893
@@ -68,8 +68,8 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 559539,fl1,2027-02-20,21,Racing Club de Lens,ES Troyes AC,2.04,0.8,0.6573,0.2074,0.1353,2-0,H,0.6573
 559538,fl1,2027-02-20,21,Lille OSC,FC Lorient,1.37,0.79,0.5035,0.286,0.2105,1-0,H,0.5035
 559537,fl1,2027-02-20,21,AS Monaco FC,Le Mans FC,1.91,1.06,0.5686,0.2276,0.2038,1-1,H,0.5686
-559535,fl1,2027-02-20,21,OGC Nice,AJ Auxerre,1.69,1.04,0.5229,0.2488,0.2284,1-1,H,0.5229
-559536,fl1,2027-02-20,21,Le Havre AC,Olympique Lyonnais,1.04,1.54,0.2505,0.2629,0.4867,1-1,A,0.4867
+559535,fl1,2027-02-20,21,OGC Nice,AJ Auxerre,1.69,1.04,0.5229,0.2487,0.2284,1-1,H,0.5229
+559536,fl1,2027-02-20,21,Le Havre AC,Olympique Lyonnais,1.04,1.54,0.2505,0.2629,0.4866,1-1,A,0.4866
 559532,fl1,2027-02-20,21,Stade Rennais FC 1901,Toulouse FC,1.84,1.34,0.4881,0.2342,0.2777,1-1,H,0.4881
 559531,fl1,2027-02-20,21,Angers SCO,Paris FC,0.91,1.45,0.2323,0.275,0.4927,0-1,A,0.4927
 559534,fl1,2027-02-20,21,RC Strasbourg Alsace,Olympique de Marseille,1.71,1.71,0.3854,0.2319,0.3828,1-1,H,0.3854
@@ -123,7 +123,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 559483,fl1,2027-04-10,27,Le Mans FC,AJ Auxerre,1.54,1.04,0.4842,0.2629,0.2529,1-1,H,0.4842
 559482,fl1,2027-04-10,27,Olympique Lyonnais,RC Strasbourg Alsace,1.84,1.2,0.5211,0.2348,0.2441,1-1,H,0.5211
 559481,fl1,2027-04-10,27,Paris Saint-Germain FC,Le Havre AC,2.8,0.64,0.8172,0.1249,0.0579,2-0,H,0.8172
-559485,fl1,2027-04-10,27,OGC Nice,Paris FC,1.35,1.25,0.3891,0.2717,0.3392,1-1,H,0.3891
+559485,fl1,2027-04-10,27,OGC Nice,Paris FC,1.35,1.25,0.3891,0.2716,0.3392,1-1,H,0.3891
 559479,fl1,2027-04-10,27,AS Monaco FC,Stade Rennais FC 1901,2.11,1.41,0.5335,0.2151,0.2513,2-1,H,0.5335
 559478,fl1,2027-04-10,27,Olympique de Marseille,Stade Brestois 29,2.05,1.2,0.5656,0.2179,0.2165,1-1,H,0.5656
 559477,fl1,2027-04-10,27,FC Lorient,Racing Club de Lens,1.2,1.27,0.3442,0.2799,0.3759,1-1,A,0.3759
