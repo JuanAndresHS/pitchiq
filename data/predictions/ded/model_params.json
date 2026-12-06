@@ -1,17 +1,17 @@
 {
   "league": "ded",
   "league_name": "Eredivisie",
-  "home_advantage": 1.2304,
-  "home_advantage_log": 0.2073,
-  "rho": -0.0763,
+  "home_advantage": 1.2302,
+  "home_advantage_log": 0.2072,
+  "rho": -0.0678,
   "xi": 0.002,
   "alpha": 3.0,
   "teams": 24,
-  "matches_fitted": 1045,
+  "matches_fitted": 1049,
   "seasons": 4,
-  "goals_per_match": 3.216,
-  "home_win_rate": 0.4287,
-  "draw_rate": 0.2565,
-  "away_win_rate": 0.3148,
-  "fitted_at": "2026-12-05T12:37:57+00:00"
+  "goals_per_match": 3.211,
+  "home_win_rate": 0.428,
+  "draw_rate": 0.2564,
+  "away_win_rate": 0.3155,
+  "fitted_at": "2026-12-06T04:21:03+00:00"
 }
