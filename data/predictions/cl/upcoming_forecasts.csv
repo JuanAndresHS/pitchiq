@@ -32,7 +32,7 @@ match_id,league,date,matchday,stage,home_team,away_team,home_league,away_league,
 575312,cl,2027-01-20,7.0,LEAGUE_STAGE,Viking FK,PSV,rest,ded,1.52,1.63,0.3691,0.2173,0.4136,1-1,A,0.4136,True
 575300,cl,2027-01-20,7.0,LEAGUE_STAGE,Manchester United FC,FC Bayern München,pl,bl1,1.68,1.68,0.395,0.2108,0.3942,1-1,H,0.395,False
 575294,cl,2027-01-20,7.0,LEAGUE_STAGE,Como 1907,Paris Saint-Germain FC,sa,fl1,1.3,1.31,0.3758,0.2415,0.3827,1-1,A,0.3827,False
-575320,cl,2027-01-20,7.0,LEAGUE_STAGE,Sabah FK,SSC Napoli,rest,sa,1.09,1.28,0.3263,0.2542,0.4196,0-1,A,0.4196,True
+575320,cl,2027-01-20,7.0,LEAGUE_STAGE,Sabah FK,SSC Napoli,rest,sa,1.09,1.28,0.3262,0.2542,0.4196,0-1,A,0.4196,True
 575314,cl,2027-01-20,7.0,LEAGUE_STAGE,Fenerbahçe SK,Villarreal CF,rest,pd,1.25,1.68,0.2959,0.2205,0.4835,1-1,A,0.4835,True
 575284,cl,2027-01-20,7.0,LEAGUE_STAGE,Racing Club de Lens,Manchester City FC,fl1,pl,1.24,1.55,0.3157,0.2293,0.455,1-1,A,0.455,False
 575301,cl,2027-01-27,8.0,LEAGUE_STAGE,Club Brugge KV,FK Bodø/Glimt,rest,rest,1.62,1.0,0.5291,0.2271,0.2438,1-0,H,0.5291,True

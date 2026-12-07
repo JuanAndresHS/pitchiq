@@ -59,7 +59,7 @@
       "strength": -0.3805,
       "goal_ratio": 0.6835,
       "ci_low": -0.4879,
-      "ci_high": -0.2758,
+      "ci_high": -0.2757,
       "pooled": true
     },
     {
@@ -81,5 +81,5 @@
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-07T04:43:03+00:00"
+  "fitted_at": "2026-12-07T14:14:41+00:00"
 }
