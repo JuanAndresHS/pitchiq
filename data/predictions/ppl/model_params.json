@@ -1,17 +1,17 @@
 {
   "league": "ppl",
   "league_name": "Primeira Liga",
-  "home_advantage": 1.2141,
-  "home_advantage_log": 0.194,
-  "rho": 0.0416,
+  "home_advantage": 1.2175,
+  "home_advantage_log": 0.1968,
+  "rho": 0.0435,
   "xi": 0.002,
   "alpha": 3.0,
   "teams": 25,
-  "matches_fitted": 1033,
+  "matches_fitted": 1034,
   "seasons": 4,
-  "goals_per_match": 2.703,
-  "home_win_rate": 0.423,
-  "draw_rate": 0.2546,
-  "away_win_rate": 0.3224,
-  "fitted_at": "2026-12-07T14:14:26+00:00"
+  "goals_per_match": 2.706,
+  "home_win_rate": 0.4236,
+  "draw_rate": 0.2544,
+  "away_win_rate": 0.3221,
+  "fitted_at": "2026-12-08T08:40:10+00:00"
 }
