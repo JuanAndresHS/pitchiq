@@ -1,30 +1,30 @@
 team,attack,defense,overall,matches
-FC Barcelona,0.7981,0.1643,0.9624,131
-Real Madrid CF,0.4936,0.2893,0.7829,130
-Club Atlético de Madrid,0.3589,0.1132,0.472,130
-Villarreal CF,0.326,-0.0078,0.3183,130
-Real Betis Balompié,0.2109,-0.0313,0.1796,130
-Athletic Club,0.0995,0.052,0.1514,129
-RC Celta de Vigo,0.0126,-0.0163,-0.0037,129
-Sevilla FC,0.072,-0.1294,-0.0574,130
-Deportivo Alavés,-0.0027,-0.079,-0.0817,130
-Real Sociedad de Fútbol,0.1338,-0.2258,-0.0921,130
-Girona FC,-0.0143,-0.0807,-0.095,114
-RCD Mallorca,-0.0939,-0.0381,-0.132,114
-RCD Espanyol de Barcelona,-0.1248,-0.0096,-0.1344,91
-Valencia CF,-0.0883,-0.0528,-0.1411,129
-RC Deportivo La Coruña,-0.0546,-0.1189,-0.1735,15
-CA Osasuna,-0.069,-0.1079,-0.1769,129
-Elche CF,-0.0343,-0.1435,-0.1778,54
-Rayo Vallecano de Madrid,-0.1385,-0.0446,-0.1831,130
-CD Leganés,-0.1163,-0.0766,-0.1929,38
-Levante UD,0.0297,-0.2458,-0.2161,54
-UD Almería,-0.0691,-0.1745,-0.2436,38
-Cádiz CF,-0.225,-0.0511,-0.2761,38
-UD Las Palmas,-0.1785,-0.1009,-0.2794,76
-Real Racing Club de Santander,0.1151,-0.4098,-0.2947,16
-Getafe CF,-0.3848,0.0603,-0.3245,129
-Granada CF,-0.1364,-0.2177,-0.3541,38
-Real Oviedo,-0.3625,-0.1407,-0.5032,38
-Real Valladolid CF,-0.2907,-0.4206,-0.7113,38
-Málaga CF,-0.2663,-0.4945,-0.7608,16
+FC Barcelona,0.7976,0.1641,0.9617,131
+Real Madrid CF,0.4934,0.2891,0.7825,130
+Club Atlético de Madrid,0.3595,0.0952,0.4547,131
+Villarreal CF,0.3258,-0.0081,0.3177,130
+Real Betis Balompié,0.2108,-0.0315,0.1793,130
+Athletic Club,0.0957,0.0545,0.1502,130
+RC Celta de Vigo,0.0128,-0.0167,-0.004,129
+Sevilla FC,0.0716,-0.1298,-0.0582,130
+Deportivo Alavés,-0.003,-0.0794,-0.0824,130
+Real Sociedad de Fútbol,0.1333,-0.2262,-0.0929,130
+Girona FC,-0.0149,-0.0808,-0.0957,114
+Valencia CF,-0.0701,-0.0538,-0.1239,130
+RCD Mallorca,-0.0945,-0.0384,-0.1329,114
+RCD Espanyol de Barcelona,-0.125,-0.0101,-0.1351,91
+RC Deportivo La Coruña,-0.0622,-0.1111,-0.1733,16
+CA Osasuna,-0.0692,-0.1083,-0.1775,129
+Elche CF,-0.0344,-0.1442,-0.1786,54
+Rayo Vallecano de Madrid,-0.1386,-0.045,-0.1836,130
+CD Leganés,-0.1168,-0.0765,-0.1933,38
+Levante UD,0.0297,-0.2468,-0.2171,54
+UD Almería,-0.0695,-0.1747,-0.2442,38
+Cádiz CF,-0.2256,-0.0513,-0.2768,38
+UD Las Palmas,-0.1791,-0.1011,-0.2802,76
+Real Racing Club de Santander,0.1155,-0.4102,-0.2947,16
+Getafe CF,-0.3854,0.06,-0.3255,129
+Granada CF,-0.1371,-0.2179,-0.355,38
+Real Oviedo,-0.3629,-0.1409,-0.5038,38
+Real Valladolid CF,-0.2911,-0.4207,-0.7119,38
+Málaga CF,-0.2664,-0.4955,-0.7619,16

@@ -1,224 +1,222 @@
 match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_draw,p_away_win,most_likely_score,prediction,confidence
-564787,pd,2026-12-13,16,Club Atlético de Madrid,Valencia CF,2.0,0.82,0.6449,0.2155,0.1396,2-0,H,0.6449
-564781,pd,2026-12-13,16,RC Deportivo La Coruña,Athletic Club,1.19,1.24,0.3434,0.2875,0.3692,1-1,A,0.3692
-564786,pd,2026-12-13,16,Real Sociedad de Fútbol,Getafe CF,1.43,0.85,0.4982,0.2831,0.2186,1-0,H,0.4982
-564780,pd,2026-12-13,16,Real Madrid CF,CA Osasuna,2.42,0.7,0.7501,0.1652,0.0847,2-0,H,0.7501
-564778,pd,2026-12-14,16,RCD Espanyol de Barcelona,RC Celta de Vigo,1.19,1.02,0.3902,0.3028,0.307,1-1,H,0.3902
-564797,pd,2026-12-19,17,Sevilla FC,Real Racing Club de Santander,2.14,1.28,0.5676,0.2147,0.2177,2-1,H,0.5676
-564791,pd,2026-12-19,17,Valencia CF,RCD Espanyol de Barcelona,1.22,0.93,0.4221,0.3043,0.2736,1-1,H,0.4221
-564792,pd,2026-12-19,17,CA Osasuna,Villarreal CF,1.25,1.54,0.3015,0.2623,0.4362,1-1,A,0.4362
-564793,pd,2026-12-19,17,FC Barcelona,Real Sociedad de Fútbol,3.69,0.97,0.8531,0.0926,0.0543,3-0,H,0.8531
-564796,pd,2026-12-20,17,RC Deportivo La Coruña,Real Madrid CF,0.94,1.85,0.1827,0.2361,0.5812,1-1,A,0.5812
-564790,pd,2026-12-20,17,Deportivo Alavés,Elche CF,1.52,1.05,0.4771,0.2691,0.2538,1-1,H,0.4771
-564789,pd,2026-12-20,17,Getafe CF,Levante UD,1.15,0.97,0.3918,0.3097,0.2986,1-1,H,0.3918
-564794,pd,2026-12-20,17,RC Celta de Vigo,Club Atlético de Madrid,1.2,1.46,0.3049,0.2709,0.4242,1-1,A,0.4242
-564795,pd,2026-12-20,17,Rayo Vallecano de Madrid,Málaga CF,1.89,0.8,0.6259,0.227,0.1472,1-0,H,0.6259
-564788,pd,2026-12-21,17,Athletic Club,Real Betis Balompié,1.51,1.17,0.4439,0.2673,0.2888,1-1,H,0.4439
-564807,pd,2027-01-02,18,Rayo Vallecano de Madrid,Club Atlético de Madrid,1.03,1.5,0.2541,0.2722,0.4737,1-1,A,0.4737
-564800,pd,2027-01-02,18,Levante UD,Valencia CF,1.44,1.17,0.4258,0.2733,0.3009,1-1,H,0.4258
-564799,pd,2027-01-02,18,Real Sociedad de Fútbol,CA Osasuna,1.69,1.17,0.4887,0.2523,0.259,1-1,H,0.4887
-564805,pd,2027-01-02,18,RCD Espanyol de Barcelona,FC Barcelona,0.99,2.24,0.1497,0.1985,0.6518,0-2,A,0.6518
-564806,pd,2027-01-03,18,Villarreal CF,Sevilla FC,2.09,1.08,0.5998,0.2157,0.1845,1-1,H,0.5998
-564798,pd,2027-01-03,18,Real Madrid CF,Getafe CF,2.04,0.51,0.7322,0.191,0.0768,2-0,H,0.7322
-564801,pd,2027-01-03,18,Real Racing Club de Santander,Athletic Club,1.41,1.66,0.3207,0.2487,0.4306,1-1,A,0.4306
-564802,pd,2027-01-03,18,Málaga CF,Elche CF,1.17,1.58,0.2758,0.261,0.4632,1-1,A,0.4632
-564804,pd,2027-01-03,18,RC Celta de Vigo,RC Deportivo La Coruña,1.51,0.96,0.4936,0.2719,0.2345,1-1,H,0.4936
-564803,pd,2027-01-04,18,Real Betis Balompié,Deportivo Alavés,1.77,1.03,0.5418,0.245,0.2131,1-1,H,0.5418
-564810,pd,2027-01-10,19,Real Madrid CF,Levante UD,2.77,0.77,0.7869,0.139,0.0741,2-0,H,0.7869
-564812,pd,2027-01-10,19,RC Deportivo La Coruña,Rayo Vallecano de Madrid,1.31,0.98,0.4351,0.2926,0.2723,1-1,H,0.4351
-564808,pd,2027-01-10,19,Athletic Club,Villarreal CF,1.47,1.32,0.4038,0.2646,0.3316,1-1,H,0.4038
-564811,pd,2027-01-10,19,CA Osasuna,FC Barcelona,1.05,2.47,0.138,0.1805,0.6815,1-2,A,0.6815
-564809,pd,2027-01-10,19,Elche CF,Getafe CF,1.2,0.79,0.4525,0.3132,0.2343,1-0,H,0.4525
-564813,pd,2027-01-10,19,Club Atlético de Madrid,Real Racing Club de Santander,2.86,1.0,0.752,0.1474,0.1006,2-1,H,0.752
-564817,pd,2027-01-10,19,Valencia CF,Málaga CF,1.99,0.81,0.645,0.2163,0.1387,2-0,H,0.645
-564816,pd,2027-01-10,19,RCD Espanyol de Barcelona,Real Betis Balompié,1.21,1.25,0.3471,0.2863,0.3666,1-1,A,0.3666
-564815,pd,2027-01-10,19,Sevilla FC,RC Celta de Vigo,1.45,1.15,0.432,0.2732,0.2947,1-1,H,0.432
-564814,pd,2027-01-10,19,Deportivo Alavés,Real Sociedad de Fútbol,1.66,1.24,0.466,0.2538,0.2803,1-1,H,0.466
-564827,pd,2027-01-17,20,Club Atlético de Madrid,Real Sociedad de Fútbol,2.38,1.02,0.6702,0.1877,0.1421,2-1,H,0.6702
-564826,pd,2027-01-17,20,Real Betis Balompié,RC Deportivo La Coruña,1.84,0.98,0.5711,0.2372,0.1917,1-1,H,0.5711
-564825,pd,2027-01-17,20,Rayo Vallecano de Madrid,Sevilla FC,1.31,1.12,0.4025,0.2859,0.3116,1-1,H,0.4025
-564824,pd,2027-01-17,20,Getafe CF,Athletic Club,0.86,1.04,0.2856,0.3304,0.384,0-0,A,0.384
-564823,pd,2027-01-17,20,RC Celta de Vigo,Valencia CF,1.41,0.93,0.4757,0.2831,0.2413,1-1,H,0.4757
-564819,pd,2027-01-17,20,FC Barcelona,Elche CF,3.4,0.82,0.8492,0.0993,0.0515,3-0,H,0.8492
-564821,pd,2027-01-17,20,Real Racing Club de Santander,CA Osasuna,1.66,1.41,0.4295,0.2494,0.3211,1-1,H,0.4295
-564820,pd,2027-01-17,20,Villarreal CF,Deportivo Alavés,1.99,1.01,0.5963,0.2234,0.1802,1-1,H,0.5963
-564818,pd,2027-01-17,20,Málaga CF,Real Madrid CF,0.76,2.69,0.0775,0.1454,0.7772,0-2,A,0.7772
-564822,pd,2027-01-17,20,Levante UD,RCD Espanyol de Barcelona,1.38,1.13,0.419,0.2801,0.3009,1-1,H,0.419
-564834,pd,2027-01-24,21,Real Racing Club de Santander,RC Celta de Vigo,1.51,1.53,0.3703,0.2527,0.377,1-1,A,0.377
-564836,pd,2027-01-24,21,RCD Espanyol de Barcelona,Villarreal CF,1.18,1.4,0.3101,0.2762,0.4137,1-1,A,0.4137
-564835,pd,2027-01-24,21,Athletic Club,Levante UD,1.87,0.98,0.5774,0.2343,0.1883,1-1,H,0.5774
-564833,pd,2027-01-24,21,Real Sociedad de Fútbol,Málaga CF,2.48,0.96,0.7023,0.1755,0.1223,2-0,H,0.7023
-564837,pd,2027-01-24,21,RC Deportivo La Coruña,Club Atlético de Madrid,1.12,1.61,0.2584,0.2596,0.482,1-1,A,0.482
-564831,pd,2027-01-24,21,Elche CF,Rayo Vallecano de Madrid,1.34,1.0,0.4368,0.2889,0.2743,1-1,H,0.4368
-564832,pd,2027-01-24,21,Deportivo Alavés,FC Barcelona,1.12,2.4,0.1575,0.1894,0.6531,1-2,A,0.6531
-564828,pd,2027-01-24,21,Real Madrid CF,Real Betis Balompié,2.24,0.92,0.6666,0.196,0.1374,2-0,H,0.6666
-564830,pd,2027-01-24,21,Valencia CF,Sevilla FC,1.38,1.13,0.4187,0.2797,0.3016,1-1,H,0.4187
-564829,pd,2027-01-24,21,Getafe CF,CA Osasuna,1.0,0.88,0.3672,0.3328,0.3,0-0,H,0.3672
-564845,pd,2027-01-31,22,Sevilla FC,Athletic Club,1.35,1.26,0.384,0.2759,0.3401,1-1,H,0.384
-564847,pd,2027-01-31,22,Málaga CF,Deportivo Alavés,1.1,1.64,0.2495,0.2578,0.4927,1-1,A,0.4927
-564846,pd,2027-01-31,22,CA Osasuna,RC Deportivo La Coruña,1.39,1.05,0.4399,0.2817,0.2784,1-1,H,0.4399
-564843,pd,2027-01-31,22,Levante UD,Real Sociedad de Fútbol,1.71,1.46,0.431,0.2443,0.3247,1-1,H,0.431
-564844,pd,2027-01-31,22,FC Barcelona,Valencia CF,3.1,0.78,0.826,0.1151,0.0589,3-0,H,0.826
-564841,pd,2027-01-31,22,RC Celta de Vigo,Getafe CF,1.26,0.69,0.4946,0.3078,0.1976,1-0,H,0.4946
-564842,pd,2027-01-31,22,Villarreal CF,Real Racing Club de Santander,2.76,1.13,0.7122,0.1612,0.1266,2-1,H,0.7122
-564838,pd,2027-01-31,22,Real Betis Balompié,Elche CF,1.89,1.0,0.5767,0.2329,0.1904,1-1,H,0.5767
-564839,pd,2027-01-31,22,Rayo Vallecano de Madrid,Real Madrid CF,0.86,1.71,0.1817,0.2491,0.5692,0-1,A,0.5692
-564840,pd,2027-01-31,22,Club Atlético de Madrid,RCD Espanyol de Barcelona,1.91,0.79,0.6343,0.2237,0.142,1-0,H,0.6343
-564852,pd,2027-02-07,23,RCD Espanyol de Barcelona,Rayo Vallecano de Madrid,1.22,0.88,0.4341,0.3069,0.2589,1-0,H,0.4341
-564851,pd,2027-02-07,23,Elche CF,Levante UD,1.64,1.19,0.4721,0.2563,0.2717,1-1,H,0.4721
-564856,pd,2027-02-07,23,Valencia CF,Real Racing Club de Santander,1.83,1.18,0.519,0.2402,0.2408,1-1,H,0.519
-564854,pd,2027-02-07,23,RC Deportivo La Coruña,Málaga CF,2.06,0.86,0.6455,0.2114,0.1431,2-0,H,0.6455
-564853,pd,2027-02-07,23,Getafe CF,Villarreal CF,0.91,1.3,0.2532,0.2961,0.4506,1-1,A,0.4506
-564849,pd,2027-02-07,23,Deportivo Alavés,RC Celta de Vigo,1.34,1.1,0.4169,0.2846,0.2985,1-1,H,0.4169
-564848,pd,2027-02-07,23,Athletic Club,CA Osasuna,1.63,0.89,0.543,0.259,0.198,1-0,H,0.543
-564850,pd,2027-02-07,23,Real Betis Balompié,Sevilla FC,1.86,1.11,0.5441,0.2369,0.219,1-1,H,0.5441
-564866,pd,2027-02-14,24,Real Racing Club de Santander,Getafe CF,1.4,1.03,0.4487,0.282,0.2693,1-1,H,0.4487
-564867,pd,2027-02-14,24,Real Madrid CF,Athletic Club,2.06,0.83,0.655,0.2094,0.1356,2-0,H,0.655
-564864,pd,2027-02-14,24,Valencia CF,Deportivo Alavés,1.31,1.05,0.4188,0.2894,0.2918,1-1,H,0.4188
-564863,pd,2027-02-14,24,Elche CF,RC Deportivo La Coruña,1.44,1.09,0.4442,0.2758,0.28,1-1,H,0.4442
-564865,pd,2027-02-14,24,Levante UD,Málaga CF,2.24,0.98,0.6535,0.1985,0.1479,2-0,H,0.6535
-564859,pd,2027-02-14,24,CA Osasuna,Club Atlético de Madrid,1.1,1.59,0.2572,0.2614,0.4813,1-1,A,0.4813
-564858,pd,2027-02-14,24,Sevilla FC,RCD Espanyol de Barcelona,1.44,1.0,0.4638,0.2788,0.2573,1-1,H,0.4638
-564860,pd,2027-02-14,24,RC Celta de Vigo,Rayo Vallecano de Madrid,1.4,0.88,0.4839,0.2854,0.2308,1-0,H,0.4839
-564862,pd,2027-02-14,24,Real Sociedad de Fútbol,Real Betis Balompié,1.56,1.55,0.3785,0.2491,0.3723,1-1,H,0.3785
-564861,pd,2027-02-14,24,Villarreal CF,FC Barcelona,1.56,2.24,0.2623,0.2101,0.5276,1-2,A,0.5276
-564876,pd,2027-02-21,25,RC Deportivo La Coruña,Real Sociedad de Fútbol,1.57,1.29,0.4343,0.2588,0.3069,1-1,H,0.4343
-564875,pd,2027-02-21,25,Club Atlético de Madrid,Elche CF,2.19,0.86,0.6717,0.1979,0.1305,2-0,H,0.6717
-564874,pd,2027-02-21,25,Sevilla FC,Real Madrid CF,1.07,1.86,0.2088,0.2362,0.555,1-1,A,0.555
-564873,pd,2027-02-21,25,RCD Espanyol de Barcelona,CA Osasuna,1.3,0.94,0.4417,0.2951,0.2632,1-1,H,0.4417
-564877,pd,2027-02-21,25,Rayo Vallecano de Madrid,Getafe CF,1.09,0.71,0.4346,0.3339,0.2315,1-0,H,0.4346
-564871,pd,2027-02-21,25,FC Barcelona,Levante UD,3.76,0.87,0.8733,0.0831,0.0437,3-0,H,0.8733
-564870,pd,2027-02-21,25,Villarreal CF,Valencia CF,1.93,0.92,0.6051,0.2263,0.1685,1-1,H,0.6051
-564869,pd,2027-02-21,25,Málaga CF,Real Betis Balompié,1.05,2.02,0.1845,0.2207,0.5947,1-1,A,0.5947
-564868,pd,2027-02-21,25,Deportivo Alavés,Real Racing Club de Santander,1.99,1.21,0.5487,0.2265,0.2248,1-1,H,0.5487
-564872,pd,2027-02-21,25,Athletic Club,RC Celta de Vigo,1.49,0.96,0.4876,0.2745,0.2379,1-1,H,0.4876
-564887,pd,2027-02-28,26,Real Sociedad de Fútbol,Elche CF,1.75,1.21,0.494,0.2467,0.2593,1-1,H,0.494
-564886,pd,2027-02-28,26,Real Betis Balompié,Villarreal CF,1.65,1.43,0.4229,0.2491,0.328,1-1,H,0.4229
-564885,pd,2027-02-28,26,Real Racing Club de Santander,Rayo Vallecano de Madrid,1.55,1.31,0.4246,0.2593,0.3161,1-1,H,0.4246
-564884,pd,2027-02-28,26,Athletic Club,FC Barcelona,1.24,2.11,0.2148,0.2171,0.5681,1-2,A,0.5681
-564883,pd,2027-02-28,26,Getafe CF,Deportivo Alavés,0.98,0.94,0.3445,0.3305,0.325,0-0,H,0.3445
-564882,pd,2027-02-28,26,Real Madrid CF,Valencia CF,2.29,0.69,0.7318,0.1771,0.0911,2-0,H,0.7318
-564880,pd,2027-02-28,26,Málaga CF,Club Atlético de Madrid,0.91,2.35,0.1243,0.1848,0.6909,0-2,A,0.6909
-564879,pd,2027-02-28,26,Levante UD,RC Deportivo La Coruña,1.54,1.21,0.4422,0.2639,0.2938,1-1,H,0.4422
-564878,pd,2027-02-28,26,RC Celta de Vigo,RCD Espanyol de Barcelona,1.35,0.9,0.4675,0.2907,0.2418,1-0,H,0.4675
-564881,pd,2027-02-28,26,CA Osasuna,Sevilla FC,1.41,1.2,0.4117,0.2747,0.3136,1-1,H,0.4117
-564894,pd,2027-03-07,27,Villarreal CF,Real Madrid CF,1.37,1.65,0.3142,0.2507,0.4352,1-1,A,0.4352
-564897,pd,2027-03-07,27,RCD Espanyol de Barcelona,Real Racing Club de Santander,1.76,1.13,0.5152,0.246,0.2388,1-1,H,0.5152
-564895,pd,2027-03-07,27,Valencia CF,Levante UD,1.55,1.09,0.4742,0.2659,0.2599,1-1,H,0.4742
-564893,pd,2027-03-07,27,Club Atlético de Madrid,RC Celta de Vigo,1.93,0.9,0.6081,0.2265,0.1654,2-0,H,0.6081
-564896,pd,2027-03-07,27,RC Deportivo La Coruña,Getafe CF,1.18,0.77,0.45,0.3173,0.2326,1-0,H,0.45
-564891,pd,2027-03-07,27,Rayo Vallecano de Madrid,CA Osasuna,1.28,0.98,0.4286,0.2956,0.2758,1-1,H,0.4286
-564890,pd,2027-03-07,27,Deportivo Alavés,Athletic Club,1.25,1.2,0.3709,0.2864,0.3427,1-1,H,0.3709
-564889,pd,2027-03-07,27,Elche CF,Málaga CF,2.1,0.88,0.6488,0.208,0.1432,2-0,H,0.6488
-564892,pd,2027-03-07,27,Sevilla FC,Real Sociedad de Fútbol,1.78,1.3,0.4826,0.2427,0.2747,1-1,H,0.4826
-564888,pd,2027-03-07,27,FC Barcelona,Real Betis Balompié,3.04,1.05,0.7678,0.1371,0.0951,3-1,H,0.7678
-564907,pd,2027-03-14,28,Real Madrid CF,RCD Espanyol de Barcelona,2.19,0.66,0.7208,0.1855,0.0936,2-0,H,0.7208
-564906,pd,2027-03-14,28,FC Barcelona,RC Deportivo La Coruña,3.31,0.8,0.8438,0.1032,0.053,3-0,H,0.8438
-564905,pd,2027-03-14,28,Getafe CF,Real Sociedad de Fútbol,1.13,1.08,0.3613,0.3044,0.3343,1-1,H,0.3613
-564903,pd,2027-03-14,28,Real Racing Club de Santander,Club Atlético de Madrid,1.33,2.16,0.2263,0.2144,0.5593,1-2,A,0.5593
-564904,pd,2027-03-14,28,Málaga CF,Rayo Vallecano de Madrid,1.06,1.43,0.2739,0.2781,0.448,1-1,A,0.448
-564900,pd,2027-03-14,28,Deportivo Alavés,Sevilla FC,1.5,1.16,0.4444,0.2681,0.2875,1-1,H,0.4444
-564899,pd,2027-03-14,28,Elche CF,Villarreal CF,1.29,1.6,0.3027,0.2568,0.4406,1-1,A,0.4406
-564898,pd,2027-03-14,28,CA Osasuna,RC Celta de Vigo,1.26,1.13,0.386,0.2903,0.3236,1-1,H,0.386
-564901,pd,2027-03-14,28,Athletic Club,Valencia CF,1.54,0.87,0.5252,0.269,0.2058,1-0,H,0.5252
-564902,pd,2027-03-14,28,Real Betis Balompié,Levante UD,2.09,1.06,0.605,0.215,0.18,1-1,H,0.605
-564913,pd,2027-03-21,29,Real Sociedad de Fútbol,Deportivo Alavés,1.64,1.25,0.4589,0.2548,0.2862,1-1,H,0.4589
-564917,pd,2027-03-21,29,Club Atlético de Madrid,Getafe CF,1.79,0.61,0.6534,0.231,0.1156,1-0,H,0.6534
-564916,pd,2027-03-21,29,Valencia CF,RC Deportivo La Coruña,1.37,1.0,0.446,0.2863,0.2677,1-1,H,0.446
-564915,pd,2027-03-21,29,Real Racing Club de Santander,Real Betis Balompié,1.53,1.86,0.3155,0.2335,0.451,1-1,A,0.451
-564914,pd,2027-03-21,29,RCD Espanyol de Barcelona,Athletic Club,1.11,1.12,0.3471,0.303,0.3498,1-1,A,0.3498
-564911,pd,2027-03-21,29,RC Celta de Vigo,Real Madrid CF,1.0,1.67,0.222,0.2555,0.5225,1-1,A,0.5225
-564909,pd,2027-03-21,29,Sevilla FC,Elche CF,1.64,1.1,0.4943,0.2571,0.2487,1-1,H,0.4943
-564908,pd,2027-03-21,29,Villarreal CF,Málaga CF,3.01,0.77,0.8163,0.1212,0.0625,3-0,H,0.8163
-564912,pd,2027-03-21,29,Rayo Vallecano de Madrid,FC Barcelona,0.98,2.32,0.1395,0.1906,0.6699,0-2,A,0.6699
-564910,pd,2027-03-21,29,Levante UD,CA Osasuna,1.52,1.19,0.4418,0.2658,0.2924,1-1,H,0.4418
-564925,pd,2027-04-04,30,Real Madrid CF,Club Atlético de Madrid,1.94,1.07,0.5699,0.2294,0.2007,1-1,H,0.5699
-564923,pd,2027-04-04,30,Real Sociedad de Fútbol,Valencia CF,1.6,1.15,0.4715,0.2605,0.2679,1-1,H,0.4715
-564927,pd,2027-04-04,30,Real Betis Balompié,RC Celta de Vigo,1.66,1.04,0.512,0.2557,0.2323,1-1,H,0.512
-564926,pd,2027-04-04,30,Getafe CF,RCD Espanyol de Barcelona,0.91,0.83,0.3475,0.3488,0.3037,0-0,D,0.3488
-564924,pd,2027-04-04,30,Elche CF,Deportivo Alavés,1.38,1.15,0.416,0.2785,0.3055,1-1,H,0.416
-564921,pd,2027-04-04,30,Athletic Club,Real Racing Club de Santander,2.2,1.07,0.6274,0.2048,0.1678,2-1,H,0.6274
-564920,pd,2027-04-04,30,Málaga CF,CA Osasuna,1.13,1.53,0.2745,0.2667,0.4588,1-1,A,0.4588
-564919,pd,2027-04-04,30,FC Barcelona,Sevilla FC,3.35,0.91,0.8293,0.1082,0.0625,3-0,H,0.8293
-564918,pd,2027-04-04,30,Levante UD,Rayo Vallecano de Madrid,1.43,1.11,0.4356,0.2764,0.2879,1-1,H,0.4356
-564922,pd,2027-04-04,30,RC Deportivo La Coruña,Villarreal CF,1.26,1.56,0.303,0.2604,0.4366,1-1,A,0.4366
-564933,pd,2027-04-11,31,Sevilla FC,RC Deportivo La Coruña,1.6,1.08,0.4895,0.2611,0.2494,1-1,H,0.4895
-564937,pd,2027-04-11,31,Club Atlético de Madrid,Levante UD,2.42,0.92,0.7013,0.1784,0.1202,2-0,H,0.7013
-564936,pd,2027-04-11,31,CA Osasuna,Real Madrid CF,0.93,1.82,0.1822,0.238,0.5799,1-1,A,0.5799
-564935,pd,2027-04-11,31,Real Racing Club de Santander,FC Barcelona,1.26,3.35,0.1025,0.1283,0.7692,1-3,A,0.7692
-564934,pd,2027-04-11,31,RC Celta de Vigo,Elche CF,1.55,0.98,0.4985,0.2677,0.2338,1-1,H,0.4985
-564930,pd,2027-04-11,31,Villarreal CF,Athletic Club,1.74,1.11,0.5152,0.2478,0.2369,1-1,H,0.5152
-564929,pd,2027-04-11,31,RCD Espanyol de Barcelona,Málaga CF,1.92,0.77,0.6385,0.2228,0.1386,1-0,H,0.6385
-564932,pd,2027-04-11,31,Valencia CF,Getafe CF,1.14,0.72,0.4508,0.3252,0.2241,1-0,H,0.4508
-564931,pd,2027-04-11,31,Deportivo Alavés,Real Betis Balompié,1.36,1.34,0.3707,0.2707,0.3585,1-1,H,0.3707
-564928,pd,2027-04-11,31,Rayo Vallecano de Madrid,Real Sociedad de Fútbol,1.45,1.2,0.4221,0.2718,0.3061,1-1,H,0.4221
-564945,pd,2027-04-18,32,Deportivo Alavés,Rayo Vallecano de Madrid,1.38,0.94,0.4638,0.2864,0.2498,1-1,H,0.4638
-564943,pd,2027-04-18,32,RC Deportivo La Coruña,RC Celta de Vigo,1.27,1.14,0.3883,0.2881,0.3235,1-1,H,0.3883
-564947,pd,2027-04-18,32,Getafe CF,Real Madrid CF,0.67,1.54,0.1563,0.267,0.5766,0-1,A,0.5766
-564946,pd,2027-04-18,32,Real Betis Balompié,Athletic Club,1.55,1.14,0.4623,0.2645,0.2732,1-1,H,0.4623
-564944,pd,2027-04-18,32,Elche CF,CA Osasuna,1.43,1.08,0.4436,0.2778,0.2786,1-1,H,0.4436
-564941,pd,2027-04-18,32,Real Sociedad de Fútbol,Real Racing Club de Santander,2.28,1.41,0.5676,0.2062,0.2262,2-1,H,0.5676
-564940,pd,2027-04-18,32,Levante UD,Villarreal CF,1.37,1.77,0.2939,0.2424,0.4636,1-1,A,0.4636
-564939,pd,2027-04-18,32,FC Barcelona,RCD Espanyol de Barcelona,2.97,0.75,0.8161,0.1223,0.0616,2-0,H,0.8161
-564942,pd,2027-04-18,32,Málaga CF,Valencia CF,1.07,1.5,0.2638,0.2709,0.4653,1-1,A,0.4653
-564938,pd,2027-04-18,32,Club Atlético de Madrid,Sevilla FC,2.16,0.96,0.6428,0.2052,0.152,2-0,H,0.6428
-564955,pd,2027-04-21,33,Villarreal CF,Club Atlético de Madrid,1.64,1.44,0.4178,0.2492,0.3329,1-1,H,0.4178
-564957,pd,2027-04-21,33,RCD Espanyol de Barcelona,Real Sociedad de Fútbol,1.47,1.15,0.4365,0.2716,0.2918,1-1,H,0.4365
-564956,pd,2027-04-21,33,Sevilla FC,Levante UD,1.82,1.17,0.5198,0.2408,0.2394,1-1,H,0.5198
-564953,pd,2027-04-21,33,Athletic Club,RC Deportivo La Coruña,1.65,0.9,0.5443,0.257,0.1987,1-0,H,0.5443
-564954,pd,2027-04-21,33,Real Racing Club de Santander,Málaga CF,2.44,1.15,0.6517,0.188,0.1603,2-1,H,0.6517
-564949,pd,2027-04-21,33,Valencia CF,Rayo Vallecano de Madrid,1.27,0.92,0.4378,0.2999,0.2622,1-1,H,0.4378
-564950,pd,2027-04-21,33,RC Celta de Vigo,FC Barcelona,1.14,2.26,0.1761,0.2024,0.6215,1-2,A,0.6215
-564948,pd,2027-04-21,33,Getafe CF,Real Betis Balompié,0.93,1.16,0.2848,0.3111,0.4041,1-1,A,0.4041
-564952,pd,2027-04-21,33,Real Madrid CF,Elche CF,2.5,0.72,0.7583,0.1587,0.083,2-0,H,0.7583
-564951,pd,2027-04-21,33,CA Osasuna,Deportivo Alavés,1.34,1.11,0.4123,0.2843,0.3034,1-1,H,0.4123
-564963,pd,2027-05-02,34,Málaga CF,Getafe CF,0.96,1.12,0.3014,0.3145,0.3842,1-1,A,0.3842
-564964,pd,2027-05-02,34,Real Betis Balompié,Valencia CF,1.72,0.94,0.5515,0.249,0.1995,1-1,H,0.5515
-564966,pd,2027-05-02,34,Levante UD,Real Madrid CF,1.02,2.09,0.1712,0.2134,0.6154,1-1,A,0.6154
-564967,pd,2027-05-02,34,Club Atlético de Madrid,Deportivo Alavés,2.05,0.89,0.6379,0.213,0.1491,2-0,H,0.6379
-564965,pd,2027-05-02,34,Elche CF,RCD Espanyol de Barcelona,1.29,1.02,0.4207,0.2929,0.2864,1-1,H,0.4207
-564962,pd,2027-05-02,34,Rayo Vallecano de Madrid,Villarreal CF,1.16,1.45,0.2968,0.2727,0.4304,1-1,A,0.4304
-564959,pd,2027-05-02,34,RC Celta de Vigo,Sevilla FC,1.53,1.09,0.4666,0.268,0.2654,1-1,H,0.4666
-564958,pd,2027-05-02,34,RC Deportivo La Coruña,Real Racing Club de Santander,1.89,1.26,0.5151,0.2349,0.25,1-1,H,0.5151
-564961,pd,2027-05-02,34,FC Barcelona,CA Osasuna,3.28,0.79,0.8421,0.1047,0.0533,3-0,H,0.8421
-564960,pd,2027-05-02,34,Real Sociedad de Fútbol,Athletic Club,1.44,1.38,0.3801,0.2637,0.3562,1-1,H,0.3801
-564974,pd,2027-05-09,35,Real Betis Balompié,RCD Espanyol de Barcelona,1.65,0.91,0.5422,0.2567,0.2011,1-1,H,0.5422
-564977,pd,2027-05-09,35,Villarreal CF,RC Celta de Vigo,1.87,1.02,0.5659,0.2356,0.1985,1-1,H,0.5659
-564976,pd,2027-05-09,35,Getafe CF,Elche CF,1.04,0.91,0.3715,0.3261,0.3024,0-0,H,0.3715
-564975,pd,2027-05-09,35,Real Madrid CF,FC Barcelona,1.84,1.66,0.4208,0.2312,0.348,1-1,H,0.4208
-564973,pd,2027-05-09,35,Rayo Vallecano de Madrid,RC Deportivo La Coruña,1.3,0.99,0.4293,0.2935,0.2772,1-1,H,0.4293
-564968,pd,2027-05-09,35,Valencia CF,Club Atlético de Madrid,1.08,1.51,0.2658,0.2698,0.4644,1-1,A,0.4644
-564971,pd,2027-05-09,35,Athletic Club,Málaga CF,2.4,0.73,0.7407,0.169,0.0904,2-0,H,0.7407
-564970,pd,2027-05-09,35,Deportivo Alavés,Levante UD,1.69,1.11,0.502,0.2527,0.2453,1-1,H,0.502
-564969,pd,2027-05-09,35,CA Osasuna,Real Sociedad de Fútbol,1.55,1.27,0.4317,0.2609,0.3074,1-1,H,0.4317
-564972,pd,2027-05-09,35,Real Racing Club de Santander,Sevilla FC,1.69,1.62,0.3952,0.2399,0.3648,1-1,H,0.3952
-564984,pd,2027-05-16,36,Levante UD,Getafe CF,1.28,0.87,0.4544,0.2998,0.2457,1-0,H,0.4544
-564986,pd,2027-05-16,36,Real Madrid CF,Real Racing Club de Santander,3.27,0.84,0.833,0.1085,0.0585,3-0,H,0.833
-564987,pd,2027-05-16,36,CA Osasuna,Real Betis Balompié,1.28,1.38,0.3401,0.2732,0.3866,1-1,A,0.3866
-564985,pd,2027-05-16,36,RCD Espanyol de Barcelona,Valencia CF,1.23,0.92,0.426,0.3036,0.2703,1-1,H,0.426
-564983,pd,2027-05-16,36,RC Deportivo La Coruña,Deportivo Alavés,1.36,1.12,0.4148,0.2821,0.3032,1-1,H,0.4148
-564980,pd,2027-05-16,36,Real Sociedad de Fútbol,FC Barcelona,1.28,2.78,0.1492,0.1666,0.6842,1-2,A,0.6842
-564981,pd,2027-05-16,36,Elche CF,Athletic Club,1.21,1.28,0.3438,0.2837,0.3725,1-1,A,0.3725
-564982,pd,2027-05-16,36,Málaga CF,RC Celta de Vigo,1.03,1.66,0.2293,0.2559,0.5148,1-1,A,0.5148
-564978,pd,2027-05-16,36,Club Atlético de Madrid,Rayo Vallecano de Madrid,1.98,0.78,0.6515,0.2155,0.133,2-0,H,0.6515
-564979,pd,2027-05-16,36,Sevilla FC,Villarreal CF,1.43,1.58,0.3421,0.2532,0.4047,1-1,A,0.4047
-564989,pd,2027-05-23,37,FC Barcelona,Málaga CF,4.82,0.65,0.9541,0.0338,0.0121,4-0,H,0.9541
-564991,pd,2027-05-23,37,RC Celta de Vigo,Real Sociedad de Fútbol,1.68,1.16,0.4892,0.2529,0.2579,1-1,H,0.4892
-564988,pd,2027-05-23,37,Rayo Vallecano de Madrid,Real Betis Balompié,1.19,1.29,0.3338,0.284,0.3822,1-1,A,0.3822
-564997,pd,2027-05-23,37,RC Deportivo La Coruña,RCD Espanyol de Barcelona,1.27,0.99,0.4191,0.2967,0.2842,1-1,H,0.4191
-564990,pd,2027-05-23,37,Valencia CF,Elche CF,1.4,1.02,0.4504,0.2822,0.2674,1-1,H,0.4504
-564995,pd,2027-05-23,37,Villarreal CF,CA Osasuna,2.04,0.94,0.6241,0.2157,0.1602,2-0,H,0.6241
-564994,pd,2027-05-23,37,Sevilla FC,Getafe CF,1.34,0.77,0.4949,0.2953,0.2099,1-0,H,0.4949
-564992,pd,2027-05-23,37,Club Atlético de Madrid,Athletic Club,1.8,0.99,0.5592,0.2416,0.1992,1-1,H,0.5592
-564996,pd,2027-05-23,37,Real Racing Club de Santander,Levante UD,1.9,1.55,0.4561,0.2308,0.3131,1-1,H,0.4561
-564993,pd,2027-05-23,37,Deportivo Alavés,Real Madrid CF,0.99,1.77,0.2034,0.2444,0.5522,1-1,A,0.5522
-565004,pd,2027-05-30,38,Athletic Club,Rayo Vallecano de Madrid,1.53,0.83,0.5329,0.2705,0.1966,1-0,H,0.5329
-565005,pd,2027-05-30,38,RCD Espanyol de Barcelona,Deportivo Alavés,1.27,1.01,0.4158,0.2961,0.288,1-1,H,0.4158
-565006,pd,2027-05-30,38,Getafe CF,FC Barcelona,0.76,2.09,0.1205,0.2029,0.6766,0-2,A,0.6766
-564998,pd,2027-05-30,38,Levante UD,RC Celta de Vigo,1.39,1.29,0.3855,0.2715,0.343,1-1,H,0.3855
-564999,pd,2027-05-30,38,Real Madrid CF,RC Deportivo La Coruña,2.44,0.71,0.7521,0.1633,0.0846,2-0,H,0.7521
-565000,pd,2027-05-30,38,Real Betis Balompié,Club Atlético de Madrid,1.46,1.48,0.3674,0.2576,0.3749,1-1,A,0.3749
-565001,pd,2027-05-30,38,Real Sociedad de Fútbol,Villarreal CF,1.53,1.74,0.335,0.2408,0.4242,1-1,A,0.4242
-565002,pd,2027-05-30,38,Málaga CF,Sevilla FC,1.15,1.76,0.2438,0.2459,0.5103,1-1,A,0.5103
-565003,pd,2027-05-30,38,Elche CF,Real Racing Club de Santander,1.93,1.3,0.5169,0.2318,0.2514,1-1,H,0.5169
-565007,pd,2027-05-30,38,CA Osasuna,Valencia CF,1.3,1.02,0.4236,0.2917,0.2847,1-1,H,0.4236
+564786,pd,2026-12-13,16,Real Sociedad de Fútbol,Getafe CF,1.42,0.85,0.4973,0.2842,0.2185,1-0,H,0.4973
+564780,pd,2026-12-13,16,Real Madrid CF,CA Osasuna,2.41,0.7,0.7494,0.166,0.0847,2-0,H,0.7494
+564778,pd,2026-12-14,16,RCD Espanyol de Barcelona,RC Celta de Vigo,1.19,1.02,0.3892,0.3037,0.3071,1-1,H,0.3892
+564797,pd,2026-12-19,17,Sevilla FC,Real Racing Club de Santander,2.14,1.28,0.5664,0.2156,0.218,2-1,H,0.5664
+564791,pd,2026-12-19,17,Valencia CF,RCD Espanyol de Barcelona,1.25,0.93,0.4277,0.3027,0.2696,1-1,H,0.4277
+564792,pd,2026-12-19,17,CA Osasuna,Villarreal CF,1.24,1.54,0.3006,0.2631,0.4363,1-1,A,0.4363
+564793,pd,2026-12-19,17,FC Barcelona,Real Sociedad de Fútbol,3.68,0.97,0.8525,0.0931,0.0544,3-0,H,0.8525
+564795,pd,2026-12-20,17,Rayo Vallecano de Madrid,Málaga CF,1.89,0.8,0.6252,0.2278,0.147,1-0,H,0.6252
+564794,pd,2026-12-20,17,RC Celta de Vigo,Club Atlético de Madrid,1.22,1.46,0.3094,0.2707,0.4198,1-1,A,0.4198
+564789,pd,2026-12-20,17,Getafe CF,Levante UD,1.15,0.97,0.3908,0.3107,0.2985,1-1,H,0.3908
+564790,pd,2026-12-20,17,Deportivo Alavés,Elche CF,1.52,1.05,0.4762,0.2701,0.2537,1-1,H,0.4762
+564796,pd,2026-12-20,17,RC Deportivo La Coruña,Real Madrid CF,0.93,1.83,0.1823,0.2382,0.5795,1-1,A,0.5795
+564788,pd,2026-12-21,17,Athletic Club,Real Betis Balompié,1.5,1.17,0.4422,0.2688,0.289,1-1,H,0.4422
+564805,pd,2027-01-02,18,RCD Espanyol de Barcelona,FC Barcelona,0.99,2.24,0.1491,0.199,0.6519,0-2,A,0.6519
+564799,pd,2027-01-02,18,Real Sociedad de Fútbol,CA Osasuna,1.68,1.17,0.4877,0.2533,0.2591,1-1,H,0.4877
+564807,pd,2027-01-02,18,Rayo Vallecano de Madrid,Club Atlético de Madrid,1.05,1.5,0.2579,0.2724,0.4697,1-1,A,0.4697
+564800,pd,2027-01-02,18,Levante UD,Valencia CF,1.44,1.19,0.4202,0.2732,0.3066,1-1,H,0.4202
+564806,pd,2027-01-03,18,Villarreal CF,Sevilla FC,2.09,1.08,0.5988,0.2166,0.1845,1-1,H,0.5988
+564798,pd,2027-01-03,18,Real Madrid CF,Getafe CF,2.04,0.51,0.7315,0.1919,0.0766,2-0,H,0.7315
+564801,pd,2027-01-03,18,Real Racing Club de Santander,Athletic Club,1.41,1.66,0.3201,0.2499,0.43,1-1,A,0.43
+564802,pd,2027-01-03,18,Málaga CF,Elche CF,1.17,1.59,0.2749,0.2617,0.4634,1-1,A,0.4634
+564804,pd,2027-01-03,18,RC Celta de Vigo,RC Deportivo La Coruña,1.5,0.96,0.4912,0.2743,0.2345,1-1,H,0.4912
+564803,pd,2027-01-04,18,Real Betis Balompié,Deportivo Alavés,1.77,1.03,0.5409,0.246,0.2131,1-1,H,0.5409
+564817,pd,2027-01-10,19,Valencia CF,Málaga CF,2.02,0.81,0.6518,0.2131,0.1351,2-0,H,0.6518
+564814,pd,2027-01-10,19,Deportivo Alavés,Real Sociedad de Fútbol,1.65,1.24,0.465,0.2547,0.2803,1-1,H,0.465
+564815,pd,2027-01-10,19,Sevilla FC,RC Celta de Vigo,1.44,1.15,0.4309,0.2742,0.2949,1-1,H,0.4309
+564816,pd,2027-01-10,19,RCD Espanyol de Barcelona,Real Betis Balompié,1.2,1.25,0.3461,0.2872,0.3668,1-1,A,0.3668
+564813,pd,2027-01-10,19,Club Atlético de Madrid,Real Racing Club de Santander,2.85,1.02,0.7478,0.149,0.1032,2-1,H,0.7478
+564810,pd,2027-01-10,19,Real Madrid CF,Levante UD,2.77,0.77,0.7864,0.1395,0.0741,2-0,H,0.7864
+564811,pd,2027-01-10,19,CA Osasuna,FC Barcelona,1.05,2.47,0.1375,0.1809,0.6816,1-2,A,0.6816
+564808,pd,2027-01-10,19,Athletic Club,Villarreal CF,1.47,1.31,0.4023,0.266,0.3317,1-1,H,0.4023
+564812,pd,2027-01-10,19,RC Deportivo La Coruña,Rayo Vallecano de Madrid,1.3,0.97,0.4333,0.295,0.2718,1-1,H,0.4333
+564809,pd,2027-01-10,19,Elche CF,Getafe CF,1.2,0.79,0.4515,0.3143,0.2342,1-0,H,0.4515
+564827,pd,2027-01-17,20,Club Atlético de Madrid,Real Sociedad de Fútbol,2.38,1.04,0.6657,0.1891,0.1452,2-1,H,0.6657
+564826,pd,2027-01-17,20,Real Betis Balompié,RC Deportivo La Coruña,1.82,0.97,0.5686,0.2395,0.1919,1-1,H,0.5686
+564825,pd,2027-01-17,20,Rayo Vallecano de Madrid,Sevilla FC,1.31,1.12,0.4016,0.2868,0.3116,1-1,H,0.4016
+564824,pd,2027-01-17,20,Getafe CF,Athletic Club,0.85,1.04,0.2846,0.332,0.3834,0-0,A,0.3834
+564823,pd,2027-01-17,20,RC Celta de Vigo,Valencia CF,1.41,0.95,0.4708,0.2835,0.2457,1-1,H,0.4708
+564822,pd,2027-01-17,20,Levante UD,RCD Espanyol de Barcelona,1.38,1.13,0.418,0.281,0.301,1-1,H,0.418
+564820,pd,2027-01-17,20,Villarreal CF,Deportivo Alavés,1.98,1.01,0.5954,0.2243,0.1803,1-1,H,0.5954
+564819,pd,2027-01-17,20,FC Barcelona,Elche CF,3.39,0.82,0.8486,0.0999,0.0515,3-0,H,0.8486
+564818,pd,2027-01-17,20,Málaga CF,Real Madrid CF,0.76,2.69,0.077,0.1455,0.7775,0-2,A,0.7775
+564821,pd,2027-01-17,20,Real Racing Club de Santander,CA Osasuna,1.65,1.41,0.4288,0.2502,0.3211,1-1,H,0.4288
+564834,pd,2027-01-24,21,Real Racing Club de Santander,RC Celta de Vigo,1.51,1.53,0.3696,0.2534,0.3771,1-1,A,0.3771
+564837,pd,2027-01-24,21,RC Deportivo La Coruña,Club Atlético de Madrid,1.13,1.6,0.2624,0.2612,0.4765,1-1,A,0.4765
+564835,pd,2027-01-24,21,Athletic Club,Levante UD,1.86,0.98,0.5758,0.2357,0.1884,1-1,H,0.5758
+564833,pd,2027-01-24,21,Real Sociedad de Fútbol,Málaga CF,2.48,0.96,0.7015,0.1762,0.1223,2-0,H,0.7015
+564836,pd,2027-01-24,21,RCD Espanyol de Barcelona,Villarreal CF,1.18,1.4,0.3092,0.277,0.4138,1-1,A,0.4138
+564831,pd,2027-01-24,21,Elche CF,Rayo Vallecano de Madrid,1.34,1.01,0.4357,0.2898,0.2744,1-1,H,0.4357
+564832,pd,2027-01-24,21,Deportivo Alavés,FC Barcelona,1.12,2.4,0.1569,0.1899,0.6532,1-2,A,0.6532
+564828,pd,2027-01-24,21,Real Madrid CF,Real Betis Balompié,2.24,0.92,0.6656,0.1969,0.1375,2-0,H,0.6656
+564830,pd,2027-01-24,21,Valencia CF,Sevilla FC,1.4,1.13,0.4245,0.2784,0.2971,1-1,H,0.4245
+564829,pd,2027-01-24,21,Getafe CF,CA Osasuna,1.0,0.88,0.3662,0.3339,0.2999,0-0,H,0.3662
+564847,pd,2027-01-31,22,Málaga CF,Deportivo Alavés,1.1,1.64,0.2486,0.2584,0.493,1-1,A,0.493
+564846,pd,2027-01-31,22,CA Osasuna,RC Deportivo La Coruña,1.38,1.05,0.4377,0.284,0.2783,1-1,H,0.4377
+564843,pd,2027-01-31,22,Levante UD,Real Sociedad de Fútbol,1.71,1.46,0.43,0.2451,0.3249,1-1,H,0.43
+564840,pd,2027-01-31,22,Club Atlético de Madrid,RCD Espanyol de Barcelona,1.91,0.8,0.6302,0.225,0.1447,2-0,H,0.6302
+564845,pd,2027-01-31,22,Sevilla FC,Athletic Club,1.35,1.25,0.383,0.2773,0.3397,1-1,H,0.383
+564842,pd,2027-01-31,22,Villarreal CF,Real Racing Club de Santander,2.76,1.13,0.7112,0.162,0.1268,2-1,H,0.7112
+564841,pd,2027-01-31,22,RC Celta de Vigo,Getafe CF,1.26,0.69,0.4938,0.3088,0.1973,1-0,H,0.4938
+564844,pd,2027-01-31,22,FC Barcelona,Valencia CF,3.1,0.79,0.8229,0.1166,0.0605,3-0,H,0.8229
+564838,pd,2027-01-31,22,Real Betis Balompié,Elche CF,1.89,1.0,0.5759,0.2338,0.1903,1-1,H,0.5759
+564839,pd,2027-01-31,22,Rayo Vallecano de Madrid,Real Madrid CF,0.86,1.71,0.181,0.2498,0.5692,0-1,A,0.5692
+564848,pd,2027-02-07,23,Athletic Club,CA Osasuna,1.62,0.88,0.5413,0.2606,0.1981,1-0,H,0.5413
+564849,pd,2027-02-07,23,Deportivo Alavés,RC Celta de Vigo,1.34,1.1,0.4159,0.2856,0.2986,1-1,H,0.4159
+564850,pd,2027-02-07,23,Real Betis Balompié,Sevilla FC,1.86,1.11,0.5433,0.2378,0.2189,1-1,H,0.5433
+564854,pd,2027-02-07,23,RC Deportivo La Coruña,Málaga CF,2.04,0.86,0.6434,0.2135,0.1431,2-0,H,0.6434
+564856,pd,2027-02-07,23,Valencia CF,Real Racing Club de Santander,1.86,1.18,0.5255,0.2382,0.2363,1-1,H,0.5255
+564851,pd,2027-02-07,23,Elche CF,Levante UD,1.64,1.19,0.4712,0.2571,0.2717,1-1,H,0.4712
+564852,pd,2027-02-07,23,RCD Espanyol de Barcelona,Rayo Vallecano de Madrid,1.22,0.88,0.4331,0.3079,0.2589,1-0,H,0.4331
+564853,pd,2027-02-07,23,Getafe CF,Villarreal CF,0.91,1.3,0.2523,0.297,0.4507,1-1,A,0.4507
+564866,pd,2027-02-14,24,Real Racing Club de Santander,Getafe CF,1.4,1.03,0.448,0.283,0.269,1-1,H,0.448
+564863,pd,2027-02-14,24,Elche CF,RC Deportivo La Coruña,1.43,1.09,0.4419,0.2781,0.28,1-1,H,0.4419
+564867,pd,2027-02-14,24,Real Madrid CF,Athletic Club,2.05,0.82,0.6536,0.2108,0.1356,2-0,H,0.6536
+564864,pd,2027-02-14,24,Valencia CF,Deportivo Alavés,1.33,1.05,0.4244,0.2881,0.2875,1-1,H,0.4244
+564865,pd,2027-02-14,24,Levante UD,Málaga CF,2.24,0.98,0.6528,0.1993,0.148,2-0,H,0.6528
+564859,pd,2027-02-14,24,CA Osasuna,Club Atlético de Madrid,1.12,1.6,0.2611,0.2617,0.4772,1-1,A,0.4772
+564858,pd,2027-02-14,24,Sevilla FC,RCD Espanyol de Barcelona,1.43,1.0,0.4629,0.2798,0.2573,1-1,H,0.4629
+564860,pd,2027-02-14,24,RC Celta de Vigo,Rayo Vallecano de Madrid,1.4,0.89,0.483,0.2863,0.2307,1-0,H,0.483
+564862,pd,2027-02-14,24,Real Sociedad de Fútbol,Real Betis Balompié,1.56,1.55,0.3774,0.2499,0.3726,1-1,H,0.3774
+564861,pd,2027-02-14,24,Villarreal CF,FC Barcelona,1.55,2.24,0.2616,0.2106,0.5278,1-2,A,0.5278
+564876,pd,2027-02-21,25,RC Deportivo La Coruña,Real Sociedad de Fútbol,1.56,1.28,0.4327,0.2609,0.3063,1-1,H,0.4327
+564875,pd,2027-02-21,25,Club Atlético de Madrid,Elche CF,2.19,0.88,0.6676,0.1993,0.1332,2-0,H,0.6676
+564874,pd,2027-02-21,25,Sevilla FC,Real Madrid CF,1.06,1.86,0.208,0.2368,0.5552,1-1,A,0.5552
+564873,pd,2027-02-21,25,RCD Espanyol de Barcelona,CA Osasuna,1.3,0.94,0.4407,0.2961,0.2631,1-1,H,0.4407
+564877,pd,2027-02-21,25,Rayo Vallecano de Madrid,Getafe CF,1.08,0.71,0.4338,0.3349,0.2313,1-0,H,0.4338
+564871,pd,2027-02-21,25,FC Barcelona,Levante UD,3.76,0.87,0.8728,0.0835,0.0437,3-0,H,0.8728
+564870,pd,2027-02-21,25,Villarreal CF,Valencia CF,1.93,0.94,0.6002,0.2277,0.1721,1-1,H,0.6002
+564869,pd,2027-02-21,25,Málaga CF,Real Betis Balompié,1.05,2.03,0.1837,0.2211,0.5952,1-1,A,0.5952
+564868,pd,2027-02-21,25,Deportivo Alavés,Real Racing Club de Santander,1.99,1.22,0.5475,0.2274,0.2251,1-1,H,0.5475
+564872,pd,2027-02-21,25,Athletic Club,RC Celta de Vigo,1.48,0.96,0.4858,0.2761,0.2381,1-1,H,0.4858
+564887,pd,2027-02-28,26,Real Sociedad de Fútbol,Elche CF,1.75,1.21,0.4931,0.2476,0.2594,1-1,H,0.4931
+564886,pd,2027-02-28,26,Real Betis Balompié,Villarreal CF,1.65,1.43,0.4221,0.2499,0.328,1-1,H,0.4221
+564885,pd,2027-02-28,26,Real Racing Club de Santander,Rayo Vallecano de Madrid,1.55,1.31,0.4238,0.2601,0.3161,1-1,H,0.4238
+564884,pd,2027-02-28,26,Athletic Club,FC Barcelona,1.23,2.1,0.214,0.2181,0.5679,1-1,A,0.5679
+564883,pd,2027-02-28,26,Getafe CF,Deportivo Alavés,0.97,0.94,0.3435,0.3316,0.325,0-0,H,0.3435
+564882,pd,2027-02-28,26,Real Madrid CF,Valencia CF,2.29,0.7,0.7282,0.1787,0.0931,2-0,H,0.7282
+564880,pd,2027-02-28,26,Málaga CF,Club Atlético de Madrid,0.92,2.35,0.1264,0.1857,0.6879,0-2,A,0.6879
+564879,pd,2027-02-28,26,Levante UD,RC Deportivo La Coruña,1.52,1.2,0.44,0.2661,0.2939,1-1,H,0.44
+564878,pd,2027-02-28,26,RC Celta de Vigo,RCD Espanyol de Barcelona,1.35,0.9,0.4666,0.2917,0.2417,1-0,H,0.4666
+564881,pd,2027-02-28,26,CA Osasuna,Sevilla FC,1.4,1.2,0.4107,0.2757,0.3136,1-1,H,0.4107
+564894,pd,2027-03-07,27,Villarreal CF,Real Madrid CF,1.37,1.65,0.3132,0.2514,0.4354,1-1,A,0.4354
+564896,pd,2027-03-07,27,RC Deportivo La Coruña,Getafe CF,1.17,0.76,0.4481,0.3199,0.232,1-0,H,0.4481
+564895,pd,2027-03-07,27,Valencia CF,Levante UD,1.58,1.09,0.4806,0.264,0.2554,1-1,H,0.4806
+564893,pd,2027-03-07,27,Club Atlético de Madrid,RC Celta de Vigo,1.93,0.92,0.6034,0.2278,0.1688,1-1,H,0.6034
+564897,pd,2027-03-07,27,RCD Espanyol de Barcelona,Real Racing Club de Santander,1.76,1.13,0.514,0.247,0.239,1-1,H,0.514
+564891,pd,2027-03-07,27,Rayo Vallecano de Madrid,CA Osasuna,1.28,0.98,0.4277,0.2966,0.2757,1-1,H,0.4277
+564890,pd,2027-03-07,27,Deportivo Alavés,Athletic Club,1.25,1.19,0.3698,0.2879,0.3423,1-1,H,0.3698
+564889,pd,2027-03-07,27,Elche CF,Málaga CF,2.1,0.89,0.6481,0.2088,0.1432,2-0,H,0.6481
+564888,pd,2027-03-07,27,FC Barcelona,Real Betis Balompié,3.03,1.05,0.7668,0.1378,0.0953,3-1,H,0.7668
+564892,pd,2027-03-07,27,Sevilla FC,Real Sociedad de Fútbol,1.78,1.3,0.4816,0.2436,0.2748,1-1,H,0.4816
+564907,pd,2027-03-14,28,Real Madrid CF,RCD Espanyol de Barcelona,2.19,0.66,0.7201,0.1864,0.0936,2-0,H,0.7201
+564906,pd,2027-03-14,28,FC Barcelona,RC Deportivo La Coruña,3.28,0.8,0.8414,0.1051,0.0535,3-0,H,0.8414
+564905,pd,2027-03-14,28,Getafe CF,Real Sociedad de Fútbol,1.13,1.08,0.3602,0.3054,0.3343,1-1,H,0.3602
+564903,pd,2027-03-14,28,Real Racing Club de Santander,Club Atlético de Madrid,1.35,2.16,0.2304,0.215,0.5546,1-2,A,0.5546
+564904,pd,2027-03-14,28,Málaga CF,Rayo Vallecano de Madrid,1.06,1.43,0.273,0.2788,0.4482,1-1,A,0.4482
+564900,pd,2027-03-14,28,Deportivo Alavés,Sevilla FC,1.5,1.16,0.4434,0.2691,0.2875,1-1,H,0.4434
+564899,pd,2027-03-14,28,Elche CF,Villarreal CF,1.29,1.6,0.3017,0.2575,0.4408,1-1,A,0.4408
+564898,pd,2027-03-14,28,CA Osasuna,RC Celta de Vigo,1.25,1.13,0.385,0.2913,0.3237,1-1,H,0.385
+564901,pd,2027-03-14,28,Athletic Club,Valencia CF,1.54,0.88,0.5196,0.2706,0.2099,1-0,H,0.5196
+564902,pd,2027-03-14,28,Real Betis Balompié,Levante UD,2.09,1.06,0.6044,0.2157,0.1799,1-1,H,0.6044
+564913,pd,2027-03-21,29,Real Sociedad de Fútbol,Deportivo Alavés,1.64,1.25,0.4579,0.2558,0.2863,1-1,H,0.4579
+564917,pd,2027-03-21,29,Club Atlético de Madrid,Getafe CF,1.78,0.62,0.65,0.2323,0.1177,1-0,H,0.65
+564916,pd,2027-03-21,29,Valencia CF,RC Deportivo La Coruña,1.38,0.99,0.4505,0.2861,0.2634,1-1,H,0.4505
+564915,pd,2027-03-21,29,Real Racing Club de Santander,Real Betis Balompié,1.53,1.86,0.3147,0.2341,0.4511,1-1,A,0.4511
+564914,pd,2027-03-21,29,RCD Espanyol de Barcelona,Athletic Club,1.11,1.11,0.3461,0.3045,0.3494,1-1,A,0.3494
+564911,pd,2027-03-21,29,RC Celta de Vigo,Real Madrid CF,1.0,1.67,0.2213,0.2562,0.5226,1-1,A,0.5226
+564909,pd,2027-03-21,29,Sevilla FC,Elche CF,1.64,1.1,0.4933,0.258,0.2487,1-1,H,0.4933
+564908,pd,2027-03-21,29,Villarreal CF,Málaga CF,3.01,0.77,0.8158,0.1217,0.0625,3-0,H,0.8158
+564912,pd,2027-03-21,29,Rayo Vallecano de Madrid,FC Barcelona,0.98,2.32,0.139,0.1911,0.6699,0-2,A,0.6699
+564910,pd,2027-03-21,29,Levante UD,CA Osasuna,1.52,1.19,0.4408,0.2667,0.2925,1-1,H,0.4408
+564925,pd,2027-04-04,30,Real Madrid CF,Club Atlético de Madrid,1.97,1.07,0.5763,0.2271,0.1965,1-1,H,0.5763
+564923,pd,2027-04-04,30,Real Sociedad de Fútbol,Valencia CF,1.59,1.17,0.4658,0.261,0.2732,1-1,H,0.4658
+564927,pd,2027-04-04,30,Real Betis Balompié,RC Celta de Vigo,1.66,1.05,0.5111,0.2566,0.2323,1-1,H,0.5111
+564926,pd,2027-04-04,30,Getafe CF,RCD Espanyol de Barcelona,0.91,0.83,0.3465,0.3498,0.3037,0-0,D,0.3498
+564924,pd,2027-04-04,30,Elche CF,Deportivo Alavés,1.38,1.15,0.415,0.2794,0.3056,1-1,H,0.415
+564921,pd,2027-04-04,30,Athletic Club,Real Racing Club de Santander,2.19,1.06,0.6254,0.2063,0.1683,2-1,H,0.6254
+564920,pd,2027-04-04,30,Málaga CF,CA Osasuna,1.13,1.53,0.2736,0.2674,0.4591,1-1,A,0.4591
+564919,pd,2027-04-04,30,FC Barcelona,Sevilla FC,3.34,0.91,0.8286,0.1088,0.0626,3-0,H,0.8286
+564918,pd,2027-04-04,30,Levante UD,Rayo Vallecano de Madrid,1.42,1.11,0.4345,0.2773,0.2881,1-1,H,0.4345
+564922,pd,2027-04-04,30,RC Deportivo La Coruña,Villarreal CF,1.25,1.55,0.3021,0.2625,0.4355,1-1,A,0.4355
+564933,pd,2027-04-11,31,Sevilla FC,RC Deportivo La Coruña,1.59,1.07,0.487,0.2634,0.2496,1-1,H,0.487
+564937,pd,2027-04-11,31,Club Atlético de Madrid,Levante UD,2.42,0.94,0.6973,0.1798,0.1228,2-0,H,0.6973
+564936,pd,2027-04-11,31,CA Osasuna,Real Madrid CF,0.92,1.83,0.1814,0.2386,0.58,1-1,A,0.58
+564935,pd,2027-04-11,31,Real Racing Club de Santander,FC Barcelona,1.26,3.35,0.1023,0.1285,0.7693,1-3,A,0.7693
+564934,pd,2027-04-11,31,RC Celta de Vigo,Elche CF,1.55,0.98,0.4977,0.2686,0.2337,1-1,H,0.4977
+564930,pd,2027-04-11,31,Villarreal CF,Athletic Club,1.73,1.11,0.514,0.2492,0.2368,1-1,H,0.514
+564929,pd,2027-04-11,31,RCD Espanyol de Barcelona,Málaga CF,1.92,0.77,0.6378,0.2236,0.1385,1-0,H,0.6378
+564932,pd,2027-04-11,31,Valencia CF,Getafe CF,1.16,0.72,0.4564,0.323,0.2206,1-0,H,0.4564
+564931,pd,2027-04-11,31,Deportivo Alavés,Real Betis Balompié,1.36,1.34,0.3697,0.2716,0.3587,1-1,H,0.3697
+564928,pd,2027-04-11,31,Rayo Vallecano de Madrid,Real Sociedad de Fútbol,1.44,1.2,0.4213,0.2727,0.306,1-1,H,0.4213
+564945,pd,2027-04-18,32,Deportivo Alavés,Rayo Vallecano de Madrid,1.38,0.94,0.4627,0.2875,0.2498,1-1,H,0.4627
+564943,pd,2027-04-18,32,RC Deportivo La Coruña,RC Celta de Vigo,1.26,1.13,0.3868,0.2903,0.3229,1-1,H,0.3868
+564947,pd,2027-04-18,32,Getafe CF,Real Madrid CF,0.67,1.54,0.1556,0.2677,0.5767,0-1,A,0.5767
+564946,pd,2027-04-18,32,Real Betis Balompié,Athletic Club,1.55,1.14,0.4612,0.2659,0.2728,1-1,H,0.4612
+564944,pd,2027-04-18,32,Elche CF,CA Osasuna,1.42,1.08,0.4426,0.2787,0.2787,1-1,H,0.4426
+564941,pd,2027-04-18,32,Real Sociedad de Fútbol,Real Racing Club de Santander,2.28,1.41,0.5663,0.207,0.2267,2-1,H,0.5663
+564940,pd,2027-04-18,32,Levante UD,Villarreal CF,1.37,1.77,0.293,0.243,0.464,1-1,A,0.464
+564939,pd,2027-04-18,32,FC Barcelona,RCD Espanyol de Barcelona,2.97,0.75,0.8154,0.123,0.0616,2-0,H,0.8154
+564942,pd,2027-04-18,32,Málaga CF,Valencia CF,1.07,1.53,0.2585,0.2689,0.4726,1-1,A,0.4726
+564938,pd,2027-04-18,32,Club Atlético de Madrid,Sevilla FC,2.16,0.98,0.6382,0.2066,0.1552,2-0,H,0.6382
+564955,pd,2027-04-21,33,Villarreal CF,Club Atlético de Madrid,1.67,1.44,0.4236,0.2482,0.3282,1-1,H,0.4236
+564957,pd,2027-04-21,33,RCD Espanyol de Barcelona,Real Sociedad de Fútbol,1.46,1.15,0.4356,0.2726,0.2918,1-1,H,0.4356
+564956,pd,2027-04-21,33,Sevilla FC,Levante UD,1.82,1.17,0.519,0.2416,0.2394,1-1,H,0.519
+564953,pd,2027-04-21,33,Athletic Club,RC Deportivo La Coruña,1.63,0.89,0.5408,0.2601,0.199,1-0,H,0.5408
+564954,pd,2027-04-21,33,Real Racing Club de Santander,Málaga CF,2.44,1.15,0.6513,0.1885,0.1602,2-1,H,0.6513
+564949,pd,2027-04-21,33,Valencia CF,Rayo Vallecano de Madrid,1.29,0.92,0.4434,0.2983,0.2583,1-1,H,0.4434
+564950,pd,2027-04-21,33,RC Celta de Vigo,FC Barcelona,1.14,2.26,0.1756,0.2029,0.6215,1-2,A,0.6215
+564948,pd,2027-04-21,33,Getafe CF,Real Betis Balompié,0.93,1.16,0.2838,0.312,0.4042,1-1,A,0.4042
+564952,pd,2027-04-21,33,Real Madrid CF,Elche CF,2.5,0.72,0.7576,0.1594,0.0829,2-0,H,0.7576
+564951,pd,2027-04-21,33,CA Osasuna,Deportivo Alavés,1.34,1.11,0.4113,0.2853,0.3034,1-1,H,0.4113
+564963,pd,2027-05-02,34,Málaga CF,Getafe CF,0.95,1.12,0.3005,0.3154,0.3842,1-1,A,0.3842
+564964,pd,2027-05-02,34,Real Betis Balompié,Valencia CF,1.72,0.96,0.5465,0.25,0.2034,1-1,H,0.5465
+564966,pd,2027-05-02,34,Levante UD,Real Madrid CF,1.02,2.1,0.1704,0.2138,0.6158,1-1,A,0.6158
+564967,pd,2027-05-02,34,Club Atlético de Madrid,Deportivo Alavés,2.05,0.91,0.6335,0.2144,0.1522,2-0,H,0.6335
+564965,pd,2027-05-02,34,Elche CF,RCD Espanyol de Barcelona,1.29,1.02,0.4197,0.2938,0.2865,1-1,H,0.4197
+564962,pd,2027-05-02,34,Rayo Vallecano de Madrid,Villarreal CF,1.16,1.45,0.296,0.2736,0.4304,1-1,A,0.4304
+564959,pd,2027-05-02,34,RC Celta de Vigo,Sevilla FC,1.52,1.09,0.4658,0.2689,0.2653,1-1,H,0.4658
+564958,pd,2027-05-02,34,RC Deportivo La Coruña,Real Racing Club de Santander,1.87,1.25,0.5131,0.2369,0.25,1-1,H,0.5131
+564961,pd,2027-05-02,34,FC Barcelona,CA Osasuna,3.27,0.79,0.8414,0.1053,0.0533,3-0,H,0.8414
+564960,pd,2027-05-02,34,Real Sociedad de Fútbol,Athletic Club,1.43,1.38,0.379,0.2651,0.3559,1-1,H,0.379
+564974,pd,2027-05-09,35,Real Betis Balompié,RCD Espanyol de Barcelona,1.65,0.91,0.5414,0.2576,0.201,1-1,H,0.5414
+564977,pd,2027-05-09,35,Villarreal CF,RC Celta de Vigo,1.86,1.02,0.5648,0.2365,0.1987,1-1,H,0.5648
+564976,pd,2027-05-09,35,Getafe CF,Elche CF,1.04,0.91,0.3706,0.3271,0.3023,0-0,H,0.3706
+564975,pd,2027-05-09,35,Real Madrid CF,FC Barcelona,1.84,1.66,0.4199,0.232,0.3481,1-1,H,0.4199
+564973,pd,2027-05-09,35,Rayo Vallecano de Madrid,RC Deportivo La Coruña,1.29,0.98,0.4271,0.2959,0.277,1-1,H,0.4271
+564968,pd,2027-05-09,35,Valencia CF,Club Atlético de Madrid,1.12,1.51,0.2748,0.2694,0.4558,1-1,A,0.4558
+564971,pd,2027-05-09,35,Athletic Club,Málaga CF,2.39,0.73,0.7392,0.1703,0.0905,2-0,H,0.7392
+564970,pd,2027-05-09,35,Deportivo Alavés,Levante UD,1.69,1.12,0.5012,0.2535,0.2453,1-1,H,0.5012
+564969,pd,2027-05-09,35,CA Osasuna,Real Sociedad de Fútbol,1.55,1.27,0.4308,0.2619,0.3074,1-1,H,0.4308
+564972,pd,2027-05-09,35,Real Racing Club de Santander,Sevilla FC,1.69,1.62,0.3946,0.2406,0.3648,1-1,H,0.3946
+564984,pd,2027-05-16,36,Levante UD,Getafe CF,1.28,0.87,0.4535,0.3008,0.2457,1-0,H,0.4535
+564986,pd,2027-05-16,36,Real Madrid CF,Real Racing Club de Santander,3.26,0.84,0.8323,0.1091,0.0586,3-0,H,0.8323
+564987,pd,2027-05-16,36,CA Osasuna,Real Betis Balompié,1.27,1.38,0.3391,0.2741,0.3868,1-1,A,0.3868
+564985,pd,2027-05-16,36,RCD Espanyol de Barcelona,Valencia CF,1.23,0.94,0.4211,0.3037,0.2751,1-1,H,0.4211
+564983,pd,2027-05-16,36,RC Deportivo La Coruña,Deportivo Alavés,1.35,1.11,0.4132,0.2843,0.3025,1-1,H,0.4132
+564980,pd,2027-05-16,36,Real Sociedad de Fútbol,FC Barcelona,1.28,2.78,0.1487,0.1669,0.6844,1-2,A,0.6844
+564981,pd,2027-05-16,36,Elche CF,Athletic Club,1.21,1.27,0.3428,0.2851,0.3721,1-1,A,0.3721
+564982,pd,2027-05-16,36,Málaga CF,RC Celta de Vigo,1.03,1.66,0.2283,0.2564,0.5152,1-1,A,0.5152
+564978,pd,2027-05-16,36,Club Atlético de Madrid,Rayo Vallecano de Madrid,1.98,0.79,0.6474,0.2169,0.1357,2-0,H,0.6474
+564979,pd,2027-05-16,36,Sevilla FC,Villarreal CF,1.43,1.58,0.3412,0.254,0.4048,1-1,A,0.4048
+564989,pd,2027-05-23,37,FC Barcelona,Málaga CF,4.82,0.65,0.9539,0.034,0.0121,4-0,H,0.9539
+564991,pd,2027-05-23,37,RC Celta de Vigo,Real Sociedad de Fútbol,1.68,1.16,0.4884,0.2538,0.2578,1-1,H,0.4884
+564988,pd,2027-05-23,37,Rayo Vallecano de Madrid,Real Betis Balompié,1.19,1.29,0.3328,0.2849,0.3823,1-1,A,0.3823
+564997,pd,2027-05-23,37,RC Deportivo La Coruña,RCD Espanyol de Barcelona,1.26,0.99,0.4175,0.299,0.2836,1-1,H,0.4175
+564990,pd,2027-05-23,37,Valencia CF,Elche CF,1.42,1.02,0.4564,0.2805,0.2631,1-1,H,0.4564
+564995,pd,2027-05-23,37,Villarreal CF,CA Osasuna,2.04,0.94,0.6232,0.2166,0.1602,2-0,H,0.6232
+564994,pd,2027-05-23,37,Sevilla FC,Getafe CF,1.34,0.77,0.4939,0.2964,0.2097,1-0,H,0.4939
+564992,pd,2027-05-23,37,Club Atlético de Madrid,Athletic Club,1.79,1.0,0.554,0.2431,0.2029,1-1,H,0.554
+564996,pd,2027-05-23,37,Real Racing Club de Santander,Levante UD,1.9,1.55,0.4556,0.2314,0.313,1-1,H,0.4556
+564993,pd,2027-05-23,37,Deportivo Alavés,Real Madrid CF,0.99,1.77,0.2026,0.2451,0.5523,1-1,A,0.5523
+565004,pd,2027-05-30,38,Athletic Club,Rayo Vallecano de Madrid,1.52,0.82,0.531,0.2722,0.1968,1-0,H,0.531
+565005,pd,2027-05-30,38,RCD Espanyol de Barcelona,Deportivo Alavés,1.26,1.01,0.4149,0.2971,0.288,1-1,H,0.4149
+565006,pd,2027-05-30,38,Getafe CF,FC Barcelona,0.76,2.09,0.12,0.2034,0.6766,0-2,A,0.6766
+564998,pd,2027-05-30,38,Levante UD,RC Celta de Vigo,1.39,1.3,0.3844,0.2723,0.3433,1-1,H,0.3844
+564999,pd,2027-05-30,38,Real Madrid CF,RC Deportivo La Coruña,2.42,0.7,0.7493,0.1657,0.085,2-0,H,0.7493
+565000,pd,2027-05-30,38,Real Betis Balompié,Club Atlético de Madrid,1.48,1.48,0.3728,0.2571,0.3701,1-1,H,0.3728
+565001,pd,2027-05-30,38,Real Sociedad de Fútbol,Villarreal CF,1.52,1.74,0.3341,0.2415,0.4244,1-1,A,0.4244
+565002,pd,2027-05-30,38,Málaga CF,Sevilla FC,1.15,1.76,0.243,0.2465,0.5106,1-1,A,0.5106
+565003,pd,2027-05-30,38,Elche CF,Real Racing Club de Santander,1.93,1.3,0.5157,0.2326,0.2517,1-1,H,0.5157
+565007,pd,2027-05-30,38,CA Osasuna,Valencia CF,1.3,1.04,0.4184,0.2918,0.2898,1-1,H,0.4184

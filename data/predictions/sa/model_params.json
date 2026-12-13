@@ -1,17 +1,17 @@
 {
   "league": "sa",
   "league_name": "Serie A",
-  "home_advantage": 1.1625,
-  "home_advantage_log": 0.1506,
-  "rho": 0.0082,
+  "home_advantage": 1.1612,
+  "home_advantage_log": 0.1495,
+  "rho": 0.0085,
   "xi": 0.002,
   "alpha": 1.0,
   "teams": 25,
-  "matches_fitted": 1284,
+  "matches_fitted": 1286,
   "seasons": 4,
-  "goals_per_match": 2.593,
-  "home_win_rate": 0.4104,
-  "draw_rate": 0.2695,
-  "away_win_rate": 0.3201,
-  "fitted_at": "2026-12-13T10:20:35+00:00"
+  "goals_per_match": 2.596,
+  "home_win_rate": 0.4106,
+  "draw_rate": 0.2698,
+  "away_win_rate": 0.3196,
+  "fitted_at": "2026-12-13T18:28:10+00:00"
 }
