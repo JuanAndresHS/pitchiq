@@ -47,7 +47,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 560739,pl,2027-01-05,20,Sunderland AFC,Liverpool FC,0.99,1.44,0.2489,0.2909,0.4602,1-1,A,0.4602
 560737,pl,2027-01-06,20,Fulham FC,Tottenham Hotspur FC,1.34,1.12,0.4059,0.2958,0.2983,1-1,H,0.4059
 560740,pl,2027-01-06,20,Crystal Palace FC,Chelsea FC,1.49,1.77,0.3156,0.2495,0.4349,1-1,A,0.4349
-560741,pl,2027-01-06,20,Ipswich Town FC,Coventry City FC,1.75,1.39,0.4503,0.2532,0.2964,1-1,H,0.4503
+560741,pl,2027-01-06,20,Ipswich Town FC,Coventry City FC,1.75,1.39,0.4503,0.2533,0.2964,1-1,H,0.4503
 560733,pl,2027-01-06,20,Leeds United FC,Manchester City FC,1.11,1.41,0.283,0.2894,0.4276,1-1,A,0.4276
 560734,pl,2027-01-07,20,Manchester United FC,Newcastle United FC,1.62,1.49,0.3987,0.2585,0.3427,1-1,H,0.3987
 560750,pl,2027-01-16,21,Hull City AFC,Arsenal FC,0.83,1.2,0.2415,0.3239,0.4346,0-1,A,0.4346
@@ -55,7 +55,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 560749,pl,2027-01-16,21,Liverpool FC,Crystal Palace FC,2.24,0.98,0.6505,0.2063,0.1433,2-0,H,0.6505
 560746,pl,2027-01-16,21,Aston Villa FC,Manchester United FC,1.99,1.31,0.5229,0.2361,0.241,1-1,H,0.5229
 560743,pl,2027-01-16,21,Manchester City FC,Nottingham Forest FC,2.02,0.88,0.6299,0.2246,0.1454,2-0,H,0.6299
-560744,pl,2027-01-16,21,Chelsea FC,Sunderland AFC,1.78,0.96,0.5545,0.254,0.1915,1-1,H,0.5545
+560744,pl,2027-01-16,21,Chelsea FC,Sunderland AFC,1.78,0.96,0.5544,0.254,0.1915,1-1,H,0.5544
 560748,pl,2027-01-16,21,Coventry City FC,Everton FC,1.12,1.5,0.2708,0.2815,0.4477,1-1,A,0.4477
 560742,pl,2027-01-17,21,AFC Bournemouth,Ipswich Town FC,2.35,0.94,0.6793,0.1943,0.1264,2-0,H,0.6793
 560747,pl,2027-01-17,21,Tottenham Hotspur FC,Leeds United FC,1.21,1.14,0.3633,0.3061,0.3306,1-1,H,0.3633
@@ -90,7 +90,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 560772,pl,2027-02-06,24,Arsenal FC,Liverpool FC,1.72,0.9,0.5568,0.2597,0.1835,1-1,H,0.5568
 560776,pl,2027-02-06,24,Ipswich Town FC,Tottenham Hotspur FC,1.22,1.67,0.2674,0.2634,0.4693,1-1,A,0.4693
 560775,pl,2027-02-06,24,Crystal Palace FC,Coventry City FC,2.06,1.14,0.5753,0.2289,0.1959,1-1,H,0.5753
-560791,pl,2027-02-10,25,Ipswich Town FC,Arsenal FC,0.71,2.27,0.0924,0.1882,0.7193,0-2,A,0.7193
+560791,pl,2027-02-10,25,Ipswich Town FC,Arsenal FC,0.71,2.27,0.0924,0.1882,0.7194,0-2,A,0.7194
 560790,pl,2027-02-10,25,Manchester United FC,Brighton & Hove Albion FC,1.37,1.51,0.3326,0.2709,0.3965,1-1,A,0.3965
 560789,pl,2027-02-10,25,Tottenham Hotspur FC,Manchester City FC,1.15,1.73,0.2414,0.2591,0.4995,1-1,A,0.4995
 560788,pl,2027-02-10,25,Fulham FC,Nottingham Forest FC,1.25,1.07,0.3908,0.3061,0.3032,1-1,H,0.3908
@@ -134,7 +134,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 560828,pl,2027-03-13,29,Chelsea FC,Arsenal FC,1.11,1.66,0.2424,0.266,0.4916,1-1,A,0.4916
 560831,pl,2027-03-13,29,Sunderland AFC,Brentford FC,1.04,1.35,0.2744,0.2981,0.4275,1-1,A,0.4275
 560830,pl,2027-03-13,29,Manchester United FC,Everton FC,1.49,1.14,0.4413,0.281,0.2777,1-1,H,0.4413
-560829,pl,2027-03-13,29,Aston Villa FC,Hull City AFC,1.37,1.14,0.4085,0.2927,0.2988,1-1,H,0.4085
+560829,pl,2027-03-13,29,Aston Villa FC,Hull City AFC,1.37,1.13,0.4085,0.2927,0.2988,1-1,H,0.4085
 560826,pl,2027-03-13,29,Coventry City FC,Manchester City FC,0.96,2.49,0.1171,0.1816,0.7013,0-2,A,0.7013
 560823,pl,2027-03-13,29,Tottenham Hotspur FC,Nottingham Forest FC,1.38,1.13,0.4121,0.2918,0.2961,1-1,H,0.4121
 560822,pl,2027-03-13,29,Leeds United FC,Brighton & Hove Albion FC,1.19,1.13,0.3608,0.3085,0.3307,1-1,H,0.3608
