@@ -1,26 +1,26 @@
 team,attack,defense,overall,matches
-Sport Lisboa e Benfica,0.6584,0.3246,0.983,115
-Sporting Clube de Portugal,0.6685,0.2548,0.9234,116
-FC Porto,0.4676,0.4379,0.9055,116
-Sporting Clube de Braga,0.296,0.0796,0.3756,115
-FC Famalicão,0.0593,0.0591,0.1184,116
-CD Santa Clara,-0.0639,0.1361,0.0722,82
-Gil Vicente FC,-0.0384,0.023,-0.0154,116
-Vitória SC,-0.025,0.0038,-0.0212,116
-Académico de Viseu FC,0.0283,-0.0523,-0.024,14
-FC Arouca,0.0514,-0.1327,-0.0813,116
-FC Alverca,0.0305,-0.14,-0.1095,48
-GD Estoril Praia,0.0623,-0.2892,-0.2269,115
-Moreirense FC,-0.0515,-0.1922,-0.2436,116
-SC Farense,-0.189,-0.0961,-0.2851,68
-CD Nacional,-0.1435,-0.161,-0.3045,82
-CF Estrela da Amadora,-0.048,-0.2702,-0.3182,116
-FC Vizela,-0.1171,-0.2586,-0.3757,34
-Portimonense SC,-0.0745,-0.3034,-0.378,34
-Rio Ave FC,-0.1343,-0.2961,-0.4304,116
-Casa Pia AC,-0.2487,-0.2124,-0.461,116
-GD Chaves,-0.1871,-0.2795,-0.4666,34
-CD Tondela,-0.2869,-0.2156,-0.5025,34
-CS Marítimo,-0.1172,-0.4368,-0.5541,13
-Boavista FC,-0.2615,-0.2966,-0.5581,68
-AVS,-0.3356,-0.3568,-0.6924,68
+Sport Lisboa e Benfica,0.666,0.3,0.966,116
+Sporting Clube de Portugal,0.6676,0.2554,0.9231,116
+FC Porto,0.4668,0.4387,0.9055,116
+Sporting Clube de Braga,0.3096,0.0638,0.3735,116
+FC Famalicão,0.0581,0.0601,0.1181,116
+CD Santa Clara,-0.065,0.1369,0.0719,82
+Gil Vicente FC,-0.0394,0.0238,-0.0155,116
+Vitória SC,-0.0259,0.0046,-0.0213,116
+Académico de Viseu FC,0.0279,-0.0524,-0.0245,14
+FC Arouca,0.0506,-0.1319,-0.0813,116
+FC Alverca,0.0293,-0.1392,-0.1099,48
+GD Estoril Praia,0.0611,-0.2881,-0.227,115
+Moreirense FC,-0.0526,-0.1913,-0.2439,116
+SC Farense,-0.19,-0.0955,-0.2854,68
+CD Nacional,-0.1446,-0.1601,-0.3047,82
+CF Estrela da Amadora,-0.049,-0.2693,-0.3184,116
+FC Vizela,-0.1179,-0.258,-0.3758,34
+Portimonense SC,-0.0754,-0.3027,-0.3781,34
+Rio Ave FC,-0.1351,-0.2954,-0.4305,116
+Casa Pia AC,-0.2499,-0.2114,-0.4612,116
+GD Chaves,-0.1876,-0.2789,-0.4665,34
+CD Tondela,-0.2879,-0.2149,-0.5028,34
+CS Marítimo,-0.118,-0.4368,-0.5547,13
+Boavista FC,-0.2624,-0.296,-0.5584,68
+AVS,-0.3366,-0.356,-0.6926,68
