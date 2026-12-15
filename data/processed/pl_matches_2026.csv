@@ -148,7 +148,7 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 560688,pl,Premier League,2026,15,2026-12-13 14:00:00+00:00,FINISHED,REGULAR_SEASON,Arsenal FC,57,AFC Bournemouth,1044,4.0,1.0,1.0,1.0,HOME_TEAM,,2026-12-13,H,5.0,3.0
 560687,pl,Premier League,2026,15,2026-12-13 16:30:00+00:00,FINISHED,REGULAR_SEASON,Coventry City FC,1076,Aston Villa FC,58,0.0,6.0,0.0,2.0,AWAY_TEAM,,2026-12-13,A,6.0,-6.0
 560683,pl,Premier League,2026,15,2026-12-13 19:00:00+00:00,FINISHED,REGULAR_SEASON,Crystal Palace FC,354,Manchester United FC,66,2.0,1.0,1.0,0.0,HOME_TEAM,,2026-12-13,H,3.0,1.0
-560684,pl,Premier League,2026,15,2026-12-14 20:00:00+00:00,TIMED,REGULAR_SEASON,Hull City AFC,322,Tottenham Hotspur FC,73,,,,,,,2026-12-14,,,
+560684,pl,Premier League,2026,15,2026-12-14 20:00:00+00:00,FINISHED,REGULAR_SEASON,Hull City AFC,322,Tottenham Hotspur FC,73,2.0,0.0,2.0,0.0,HOME_TEAM,,2026-12-14,H,2.0,2.0
 560695,pl,Premier League,2026,16,2026-12-19 12:30:00+00:00,TIMED,REGULAR_SEASON,Brentford FC,402,Newcastle United FC,67,,,,,,,2026-12-19,,,
 560696,pl,Premier League,2026,16,2026-12-19 15:00:00+00:00,TIMED,REGULAR_SEASON,Manchester City FC,65,Hull City AFC,322,,,,,,,2026-12-19,,,
 560698,pl,Premier League,2026,16,2026-12-19 15:00:00+00:00,TIMED,REGULAR_SEASON,AFC Bournemouth,1044,Coventry City FC,1076,,,,,,,2026-12-19,,,
