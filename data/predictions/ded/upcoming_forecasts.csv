@@ -19,7 +19,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558779,ded,2027-01-16,19,Fortuna Sittard,PSV,1.08,2.61,0.13,0.1719,0.6982,1-2,A,0.6982
 558778,ded,2027-01-16,19,SC Heerenveen,Sparta Rotterdam,2.13,1.08,0.6084,0.2135,0.1781,2-1,H,0.6084
 558777,ded,2027-01-16,19,SBV Excelsior,Feyenoord Rotterdam,1.3,2.19,0.215,0.213,0.572,1-2,A,0.572
-558776,ded,2027-01-16,19,Telstar 1963,NEC,1.42,1.68,0.3185,0.2496,0.4319,1-1,A,0.4319
+558776,ded,2027-01-16,19,Telstar 1963,NEC,1.42,1.68,0.3185,0.2496,0.432,1-1,A,0.432
 558780,ded,2027-01-16,19,ADO Den Haag,PEC Zwolle,1.54,1.25,0.434,0.2648,0.3011,1-1,H,0.434
 558782,ded,2027-01-17,19,FC Utrecht,FC Twente '65,1.37,1.77,0.2911,0.2445,0.4644,1-1,A,0.4644
 558774,ded,2027-01-17,19,Go Ahead Eagles,AZ,1.42,1.65,0.3244,0.2514,0.4242,1-1,A,0.4242
@@ -53,7 +53,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558750,ded,2027-02-13,22,SC Cambuur-Leeuwarden,FC Utrecht,2.16,1.76,0.4686,0.2149,0.3165,2-1,H,0.4686
 558751,ded,2027-02-13,22,PSV,FC Twente '65,2.48,1.28,0.6315,0.1904,0.1781,2-1,H,0.6315
 558753,ded,2027-02-13,22,Go Ahead Eagles,PEC Zwolle,1.94,1.17,0.547,0.2325,0.2205,1-1,H,0.547
-558755,ded,2027-02-13,22,Willem II Tilburg,Sparta Rotterdam,1.18,1.51,0.2889,0.2698,0.4414,1-1,A,0.4414
+558755,ded,2027-02-13,22,Willem II Tilburg,Sparta Rotterdam,1.18,1.51,0.2889,0.2697,0.4414,1-1,A,0.4414
 558742,ded,2027-02-20,23,SC Heerenveen,Willem II Tilburg,2.38,0.76,0.7293,0.1747,0.0961,2-0,H,0.7293
 558740,ded,2027-02-20,23,FC Utrecht,ADO Den Haag,2.09,1.16,0.5806,0.2192,0.2001,1-1,H,0.5806
 558746,ded,2027-02-20,23,FC Twente '65,SBV Excelsior,2.29,0.91,0.6783,0.192,0.1297,2-0,H,0.6783
@@ -62,10 +62,10 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558738,ded,2027-02-20,23,NEC,Sparta Rotterdam,2.26,1.09,0.6329,0.202,0.165,2-1,H,0.6329
 558741,ded,2027-02-20,23,AZ,Fortuna Sittard,1.87,0.94,0.5859,0.2355,0.1786,1-1,H,0.5859
 558739,ded,2027-02-20,23,Feyenoord Rotterdam,Telstar 1963,2.62,1.07,0.7015,0.1707,0.1278,2-1,H,0.7015
-558744,ded,2027-02-20,23,AFC Ajax,Go Ahead Eagles,2.4,1.02,0.674,0.187,0.1391,2-1,H,0.674
-558737,ded,2027-02-27,24,Telstar 1963,Go Ahead Eagles,1.65,1.47,0.4148,0.2494,0.3358,1-1,H,0.4148
+558744,ded,2027-02-20,23,AFC Ajax,Go Ahead Eagles,2.4,1.02,0.674,0.1869,0.1391,2-1,H,0.674
+558737,ded,2027-02-27,24,Telstar 1963,Go Ahead Eagles,1.65,1.47,0.4148,0.2494,0.3359,1-1,H,0.4148
 558732,ded,2027-02-27,24,SBV Excelsior,SC Heerenveen,1.38,1.64,0.3163,0.253,0.4307,1-1,A,0.4307
-558731,ded,2027-02-27,24,SC Cambuur-Leeuwarden,PEC Zwolle,2.3,1.31,0.5924,0.2046,0.203,2-1,H,0.5924
+558731,ded,2027-02-27,24,SC Cambuur-Leeuwarden,PEC Zwolle,2.3,1.31,0.5923,0.2046,0.203,2-1,H,0.5923
 558729,ded,2027-02-27,24,Sparta Rotterdam,PSV,1.11,3.05,0.1024,0.1409,0.7567,1-3,A,0.7567
 558730,ded,2027-02-27,24,NEC,AZ,1.62,1.41,0.4187,0.2534,0.3279,1-1,H,0.4187
 558733,ded,2027-02-27,24,ADO Den Haag,FC Twente '65,1.03,1.94,0.1911,0.2309,0.578,1-1,A,0.578
@@ -97,7 +97,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558710,ded,2027-03-20,27,FC Twente '65,Go Ahead Eagles,2.25,1.05,0.6394,0.2018,0.1587,2-1,H,0.6394
 558704,ded,2027-03-20,27,AZ,SBV Excelsior,2.09,1.0,0.6181,0.2154,0.1665,1-1,H,0.6181
 558703,ded,2027-03-20,27,Feyenoord Rotterdam,SC Cambuur-Leeuwarden,2.98,1.42,0.6882,0.1593,0.1524,2-1,H,0.6882
-558702,ded,2027-03-20,27,FC Utrecht,Sparta Rotterdam,2.09,1.24,0.5626,0.2207,0.2167,1-1,H,0.5626
+558702,ded,2027-03-20,27,FC Utrecht,Sparta Rotterdam,2.09,1.24,0.5625,0.2207,0.2167,1-1,H,0.5625
 558705,ded,2027-03-20,27,PEC Zwolle,SC Heerenveen,1.23,1.68,0.2741,0.2539,0.472,1-1,A,0.472
 558701,ded,2027-04-03,28,Willem II Tilburg,FC Utrecht,1.08,1.87,0.2094,0.2375,0.5531,1-1,A,0.5531
 558700,ded,2027-04-03,28,Go Ahead Eagles,NEC,1.59,1.71,0.3542,0.2419,0.4039,1-1,A,0.4039
@@ -135,7 +135,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558673,ded,2027-05-01,31,Telstar 1963,AZ,1.26,1.62,0.2916,0.2581,0.4503,1-1,A,0.4503
 558674,ded,2027-05-01,31,Feyenoord Rotterdam,Willem II Tilburg,3.17,0.71,0.8443,0.1067,0.0489,3-0,H,0.8443
 558670,ded,2027-05-01,31,NEC,PEC Zwolle,2.21,1.0,0.6433,0.2033,0.1534,2-0,H,0.6433
-558664,ded,2027-05-08,32,ADO Den Haag,NEC,1.26,1.83,0.2587,0.2419,0.4994,1-1,A,0.4994
+558664,ded,2027-05-08,32,ADO Den Haag,NEC,1.26,1.83,0.2587,0.2419,0.4995,1-1,A,0.4995
 558663,ded,2027-05-08,32,AZ,AFC Ajax,1.4,1.48,0.3498,0.2628,0.3874,1-1,A,0.3874
 558662,ded,2027-05-08,32,SC Cambuur-Leeuwarden,SC Heerenveen,1.88,1.8,0.4019,0.2267,0.3713,1-1,H,0.4019
 558659,ded,2027-05-08,32,FC Twente '65,FC Groningen,2.25,1.13,0.6201,0.2048,0.1751,2-1,H,0.6201
@@ -153,7 +153,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558656,ded,2027-05-16,33,FC Groningen,SC Cambuur-Leeuwarden,2.25,1.78,0.4844,0.2102,0.3054,2-1,H,0.4844
 558648,ded,2027-05-16,33,AZ,PEC Zwolle,2.13,0.89,0.6534,0.2064,0.1402,2-0,H,0.6534
 558653,ded,2027-05-16,33,PSV,NEC,3.04,1.21,0.7372,0.1465,0.1163,3-1,H,0.7372
-558641,ded,2027-05-23,34,Sparta Rotterdam,Fortuna Sittard,1.44,1.31,0.3946,0.2696,0.3358,1-1,H,0.3946
+558641,ded,2027-05-23,34,Sparta Rotterdam,Fortuna Sittard,1.44,1.31,0.3945,0.2696,0.3359,1-1,H,0.3945
 558643,ded,2027-05-23,34,PEC Zwolle,FC Twente '65,1.01,1.89,0.1923,0.2349,0.5727,1-1,A,0.5727
 558644,ded,2027-05-23,34,Feyenoord Rotterdam,FC Groningen,2.67,1.29,0.6617,0.1768,0.1615,2-1,H,0.6617
 558642,ded,2027-05-23,34,SC Cambuur-Leeuwarden,AFC Ajax,1.51,2.17,0.261,0.2162,0.5228,1-2,A,0.5228
