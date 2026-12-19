@@ -4,12 +4,12 @@ Manchester City FC,0.4026,0.1065,0.5091,129
 Liverpool FC,0.2855,0.0075,0.293,129
 Brighton & Hove Albion FC,0.175,0.0388,0.2137,129
 Brentford FC,0.2269,-0.0344,0.1925,129
-Hull City AFC,0.0071,0.1829,0.1901,15
+Hull City AFC,0.0071,0.1829,0.19,15
 Chelsea FC,0.2738,-0.1846,0.0892,129
 Aston Villa FC,0.225,-0.1424,0.0827,129
 Leeds United FC,-0.016,0.0565,0.0405,53
-Newcastle United FC,0.1623,-0.1313,0.031,129
-AFC Bournemouth,0.1316,-0.1099,0.0218,129
+Newcastle United FC,0.1623,-0.1313,0.0309,129
+AFC Bournemouth,0.1316,-0.1099,0.0217,129
 Nottingham Forest FC,-0.0203,-0.0766,-0.0969,129
 Manchester United FC,0.1259,-0.2368,-0.1109,129
 Tottenham Hotspur FC,0.0055,-0.152,-0.1465,129
@@ -25,4 +25,4 @@ Ipswich Town FC,-0.1728,-0.4951,-0.6679,53
 Coventry City FC,-0.1634,-0.5081,-0.6715,15
 Leicester City FC,-0.3389,-0.3968,-0.7357,38
 Sheffield United FC,-0.2387,-0.5144,-0.7532,38
-Southampton FC,-0.4313,-0.4692,-0.9005,38
+Southampton FC,-0.4313,-0.4692,-0.9006,38
