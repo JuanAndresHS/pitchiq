@@ -1,17 +1,17 @@
 {
   "league": "bl1",
   "league_name": "Bundesliga",
-  "home_advantage": 1.3456,
-  "home_advantage_log": 0.2968,
-  "rho": -0.0623,
+  "home_advantage": 1.35,
+  "home_advantage_log": 0.3001,
+  "rho": -0.0674,
   "xi": 0.002,
   "alpha": 3.0,
   "teams": 24,
-  "matches_fitted": 1035,
+  "matches_fitted": 1040,
   "seasons": 4,
-  "goals_per_match": 3.23,
-  "home_win_rate": 0.429,
-  "draw_rate": 0.2493,
-  "away_win_rate": 0.3217,
-  "fitted_at": "2026-12-19T09:39:28+00:00"
+  "goals_per_match": 3.232,
+  "home_win_rate": 0.4298,
+  "draw_rate": 0.25,
+  "away_win_rate": 0.3202,
+  "fitted_at": "2026-12-20T02:27:03+00:00"
 }
