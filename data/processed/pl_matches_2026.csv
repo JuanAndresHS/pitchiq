@@ -157,7 +157,7 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 560693,pl,Premier League,2026,16,2026-12-20 14:00:00+00:00,FINISHED,REGULAR_SEASON,Brighton & Hove Albion FC,397,Ipswich Town FC,349,4.0,0.0,1.0,0.0,HOME_TEAM,,2026-12-20,H,4.0,4.0
 560694,pl,Premier League,2026,16,2026-12-20 14:00:00+00:00,FINISHED,REGULAR_SEASON,Nottingham Forest FC,351,Everton FC,62,2.0,1.0,1.0,0.0,HOME_TEAM,,2026-12-20,H,3.0,1.0
 560697,pl,Premier League,2026,16,2026-12-20 14:00:00+00:00,FINISHED,REGULAR_SEASON,Sunderland AFC,71,Crystal Palace FC,354,2.0,2.0,0.0,2.0,DRAW,,2026-12-20,D,4.0,0.0
-560699,pl,Premier League,2026,16,2026-12-20 16:30:00+00:00,TIMED,REGULAR_SEASON,Arsenal FC,57,Manchester United FC,66,,,,,,,2026-12-20,,,
+560699,pl,Premier League,2026,16,2026-12-20 16:30:00+00:00,FINISHED,REGULAR_SEASON,Arsenal FC,57,Manchester United FC,66,3.0,2.0,2.0,1.0,HOME_TEAM,,2026-12-20,H,5.0,1.0
 560701,pl,Premier League,2026,16,2026-12-21 20:00:00+00:00,TIMED,REGULAR_SEASON,Chelsea FC,61,Aston Villa FC,58,,,,,,,2026-12-21,,,
 560702,pl,Premier League,2026,17,2026-12-26 12:30:00+00:00,TIMED,REGULAR_SEASON,Aston Villa FC,58,Leeds United FC,341,,,,,,,2026-12-26,,,
 560709,pl,Premier League,2026,17,2026-12-26 15:00:00+00:00,TIMED,REGULAR_SEASON,Tottenham Hotspur FC,73,AFC Bournemouth,1044,,,,,,,2026-12-26,,,
