@@ -3,7 +3,7 @@
   "reference": "pl",
   "reference_name": "Premier League",
   "matches_fitted": 574,
-  "home_advantage": 1.6096,
+  "home_advantage": 1.6095,
   "home_advantage_log": 0.476,
   "rho": 0.0666,
   "bootstrap_draws": 300,
@@ -59,7 +59,7 @@
       "strength": -0.3604,
       "goal_ratio": 0.6974,
       "ci_low": -0.4552,
-      "ci_high": -0.2496,
+      "ci_high": -0.2495,
       "pooled": true
     },
     {
@@ -75,11 +75,11 @@
       "league": "ded",
       "name": "Eredivisie",
       "strength": -0.5849,
-      "goal_ratio": 0.5571,
+      "goal_ratio": 0.5572,
       "ci_low": -0.7479,
       "ci_high": -0.3943,
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-20T02:27:11+00:00"
+  "fitted_at": "2026-12-20T09:45:56+00:00"
 }

@@ -3,7 +3,7 @@
   "league_name": "Primeira Liga",
   "home_advantage": 1.2061,
   "home_advantage_log": 0.1874,
-  "rho": 0.0439,
+  "rho": 0.044,
   "xi": 0.002,
   "alpha": 3.0,
   "teams": 25,
@@ -13,5 +13,5 @@
   "home_win_rate": 0.423,
   "draw_rate": 0.2545,
   "away_win_rate": 0.3225,
-  "fitted_at": "2026-12-20T02:27:04+00:00"
+  "fitted_at": "2026-12-20T09:45:40+00:00"
 }

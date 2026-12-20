@@ -3,7 +3,7 @@
   "league_name": "Premier League",
   "home_advantage": 1.2515,
   "home_advantage_log": 0.2243,
-  "rho": -0.1016,
+  "rho": -0.1017,
   "xi": 0.002,
   "alpha": 3.0,
   "teams": 27,
@@ -13,5 +13,5 @@
   "home_win_rate": 0.4309,
   "draw_rate": 0.251,
   "away_win_rate": 0.3181,
-  "fitted_at": "2026-12-20T02:27:02+00:00"
+  "fitted_at": "2026-12-20T09:45:37+00:00"
 }

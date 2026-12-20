@@ -59,7 +59,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558421,sa,2027-01-31,22,Torino FC,Frosinone Calcio,1.88,2.04,0.3665,0.2079,0.4256,1-2,A,0.4256
 558422,sa,2027-01-31,22,Udinese Calcio,Bologna FC 1909,1.05,1.44,0.2764,0.2633,0.4604,1-1,A,0.4604
 558420,sa,2027-01-31,22,AC Monza,AS Roma,0.99,2.28,0.1498,0.1852,0.665,0-2,A,0.665
-558428,sa,2027-01-31,22,SSC Napoli,FC Internazionale Milano,1.32,1.65,0.3068,0.2397,0.4535,1-1,A,0.4535
+558428,sa,2027-01-31,22,SSC Napoli,FC Internazionale Milano,1.32,1.65,0.3068,0.2397,0.4534,1-1,A,0.4534
 558426,sa,2027-01-31,22,Atalanta BC,ACF Fiorentina,1.92,1.11,0.5632,0.2198,0.217,1-1,H,0.5632
 558427,sa,2027-01-31,22,SS Lazio,Venezia FC,1.93,0.6,0.6905,0.2017,0.1078,1-0,H,0.6905
 558425,sa,2027-01-31,22,Cagliari Calcio,Parma Calcio 1913,1.12,0.84,0.4207,0.306,0.2733,1-0,H,0.4207
@@ -95,7 +95,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558389,sa,2027-02-21,25,Como 1907,Torino FC,1.85,0.78,0.6293,0.2186,0.1522,1-0,H,0.6293
 558393,sa,2027-02-21,25,ACF Fiorentina,FC Internazionale Milano,1.2,2.45,0.1715,0.1799,0.6486,1-2,A,0.6486
 558388,sa,2027-02-28,26,Frosinone Calcio,SSC Napoli,1.55,1.96,0.3086,0.2171,0.4743,1-1,A,0.4743
-558387,sa,2027-02-28,26,AC Monza,Juventus FC,0.98,1.92,0.1881,0.2179,0.5941,0-1,A,0.5941
+558387,sa,2027-02-28,26,AC Monza,Juventus FC,0.98,1.92,0.188,0.2179,0.5941,0-1,A,0.5941
 558386,sa,2027-02-28,26,Bologna FC 1909,US Lecce,1.64,0.68,0.6063,0.2417,0.152,1-0,H,0.6063
 558385,sa,2027-02-28,26,Torino FC,ACF Fiorentina,1.38,1.33,0.3837,0.2561,0.3602,1-1,H,0.3837
 558384,sa,2027-02-28,26,Como 1907,AC Milan,1.35,1.07,0.4315,0.2711,0.2974,1-1,H,0.4315
@@ -116,7 +116,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558369,sa,2027-03-07,27,Udinese Calcio,FC Internazionale Milano,1.03,2.63,0.1252,0.1588,0.716,1-2,A,0.716
 558368,sa,2027-03-14,28,Venezia FC,Atalanta BC,0.77,1.74,0.1618,0.231,0.6072,0-1,A,0.6072
 558367,sa,2027-03-14,28,SS Lazio,Juventus FC,1.26,1.2,0.3785,0.2708,0.3507,1-1,H,0.3785
-558366,sa,2027-03-14,28,Como 1907,Udinese Calcio,1.96,0.73,0.6643,0.2051,0.1307,1-0,H,0.6643
+558366,sa,2027-03-14,28,Como 1907,Udinese Calcio,1.96,0.73,0.6642,0.2051,0.1307,1-0,H,0.6642
 558364,sa,2027-03-14,28,Torino FC,FC Internazionale Milano,1.1,2.49,0.1498,0.1729,0.6774,1-2,A,0.6774
 558365,sa,2027-03-14,28,Frosinone Calcio,AC Monza,2.82,1.7,0.6121,0.1706,0.2173,2-1,H,0.6121
 558361,sa,2027-03-14,28,AC Milan,US Sassuolo Calcio,2.21,0.94,0.6622,0.1896,0.1482,2-0,H,0.6622
@@ -127,7 +127,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558355,sa,2027-03-21,29,AC Monza,Bologna FC 1909,1.17,1.64,0.2718,0.2434,0.4848,1-1,A,0.4848
 558358,sa,2027-03-21,29,Atalanta BC,AC Milan,1.42,1.4,0.3797,0.2509,0.3695,1-1,H,0.3797
 558357,sa,2027-03-21,29,AS Roma,US Lecce,2.27,0.57,0.7613,0.1612,0.0775,2-0,H,0.7613
-558356,sa,2027-03-21,29,FC Internazionale Milano,Frosinone Calcio,3.85,1.6,0.7749,0.1133,0.1119,3-1,H,0.7749
+558356,sa,2027-03-21,29,FC Internazionale Milano,Frosinone Calcio,3.85,1.6,0.7748,0.1133,0.1119,3-1,H,0.7748
 558354,sa,2027-03-21,29,US Sassuolo Calcio,Cagliari Calcio,1.44,1.15,0.4369,0.2598,0.3033,1-1,H,0.4369
 558353,sa,2027-03-21,29,Parma Calcio 1913,SS Lazio,0.76,1.59,0.1784,0.2496,0.572,0-1,A,0.572
 558350,sa,2027-03-21,29,Udinese Calcio,Torino FC,1.31,1.29,0.3739,0.2627,0.3634,1-1,H,0.3739
@@ -143,7 +143,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558341,sa,2027-04-04,30,Como 1907,ACF Fiorentina,1.82,0.85,0.6046,0.2241,0.1712,1-0,H,0.6046
 558340,sa,2027-04-04,30,Cagliari Calcio,SSC Napoli,0.77,1.41,0.2041,0.2721,0.5238,0-1,A,0.5238
 558339,sa,2027-04-04,30,US Lecce,SS Lazio,0.73,1.7,0.158,0.2347,0.6073,0-1,A,0.6073
-558343,sa,2027-04-04,30,AS Roma,Bologna FC 1909,1.75,0.92,0.5685,0.2337,0.1979,1-0,H,0.5685
+558343,sa,2027-04-04,30,AS Roma,Bologna FC 1909,1.75,0.92,0.5684,0.2337,0.1979,1-0,H,0.5684
 558331,sa,2027-04-11,31,Parma Calcio 1913,Como 1907,0.64,1.57,0.1515,0.2504,0.5982,0-1,A,0.5982
 558335,sa,2027-04-11,31,Udinese Calcio,AC Monza,1.58,1.33,0.432,0.2441,0.3239,1-1,H,0.432
 558334,sa,2027-04-11,31,FC Internazionale Milano,AS Roma,1.94,1.49,0.4849,0.2186,0.2964,1-1,H,0.4849
@@ -153,7 +153,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558337,sa,2027-04-11,31,SSC Napoli,US Sassuolo Calcio,1.93,0.86,0.6256,0.2134,0.161,1-0,H,0.6256
 558330,sa,2027-04-11,31,Cagliari Calcio,Atalanta BC,0.97,1.64,0.2226,0.2448,0.5326,0-1,A,0.5326
 558329,sa,2027-04-11,31,SS Lazio,Torino FC,1.88,0.92,0.5991,0.2202,0.1807,1-0,H,0.5991
-558336,sa,2027-04-11,31,Juventus FC,US Lecce,1.91,0.57,0.6971,0.2014,0.1014,1-0,H,0.6971
+558336,sa,2027-04-11,31,Juventus FC,US Lecce,1.91,0.57,0.6971,0.2015,0.1014,1-0,H,0.6971
 558326,sa,2027-04-18,32,Venezia FC,Juventus FC,0.62,1.63,0.138,0.2402,0.6218,0-1,A,0.6218
 558324,sa,2027-04-18,32,Bologna FC 1909,Cagliari Calcio,1.52,0.81,0.5414,0.2587,0.1999,1-0,H,0.5414
 558328,sa,2027-04-18,32,Torino FC,Genoa CFC,1.3,1.09,0.4135,0.2741,0.3124,1-1,H,0.4135
@@ -165,7 +165,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558323,sa,2027-04-18,32,US Sassuolo Calcio,US Lecce,1.55,0.97,0.5105,0.2536,0.2359,1-0,H,0.5105
 558319,sa,2027-04-18,32,AC Monza,FC Internazionale Milano,1.14,3.0,0.1133,0.1386,0.7481,1-2,A,0.7481
 558316,sa,2027-04-25,33,US Lecce,AC Milan,0.7,1.74,0.1469,0.229,0.6241,0-1,A,0.6241
-558318,sa,2027-04-25,33,FC Internazionale Milano,Bologna FC 1909,2.3,1.07,0.6497,0.187,0.1634,2-1,H,0.6497
+558318,sa,2027-04-25,33,FC Internazionale Milano,Bologna FC 1909,2.3,1.07,0.6496,0.187,0.1634,2-1,H,0.6496
 558317,sa,2027-04-25,33,Venezia FC,Torino FC,0.92,1.25,0.2727,0.2868,0.4406,0-1,A,0.4406
 558314,sa,2027-04-25,33,Juventus FC,ACF Fiorentina,1.8,0.89,0.5891,0.2274,0.1836,1-0,H,0.5891
 558315,sa,2027-04-25,33,Genoa CFC,US Sassuolo Calcio,1.44,1.2,0.4274,0.2582,0.3145,1-1,H,0.4274
@@ -180,7 +180,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558306,sa,2027-05-02,34,AC Monza,Venezia FC,1.49,0.96,0.496,0.26,0.2439,1-0,H,0.496
 558307,sa,2027-05-02,34,US Lecce,Cagliari Calcio,0.94,1.05,0.3167,0.3078,0.3755,0-1,A,0.3755
 558303,sa,2027-05-02,34,US Sassuolo Calcio,Frosinone Calcio,2.0,2.34,0.3397,0.1952,0.4651,1-2,A,0.4651
-558300,sa,2027-05-02,34,Torino FC,Parma Calcio 1913,1.36,0.87,0.4838,0.2757,0.2405,1-0,H,0.4838
+558300,sa,2027-05-02,34,Torino FC,Parma Calcio 1913,1.36,0.87,0.4838,0.2758,0.2405,1-0,H,0.4838
 558299,sa,2027-05-02,34,Atalanta BC,Juventus FC,1.31,1.33,0.3656,0.2602,0.3742,1-1,A,0.3742
 558302,sa,2027-05-02,34,Udinese Calcio,Genoa CFC,1.21,1.15,0.3761,0.2777,0.3462,1-1,H,0.3761
 558301,sa,2027-05-02,34,AC Milan,SS Lazio,1.45,1.19,0.4333,0.2576,0.3091,1-1,H,0.4333
@@ -198,10 +198,10 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 558287,sa,2027-05-16,36,AC Milan,AS Roma,1.3,1.37,0.3547,0.2579,0.3874,1-1,A,0.3874
 558288,sa,2027-05-16,36,Cagliari Calcio,Torino FC,1.16,1.18,0.3546,0.2797,0.3658,1-1,A,0.3658
 558286,sa,2027-05-16,36,AC Monza,Parma Calcio 1913,1.41,1.05,0.4538,0.2656,0.2806,1-1,H,0.4538
-558284,sa,2027-05-16,36,Juventus FC,FC Internazionale Milano,1.44,1.67,0.3316,0.2353,0.4332,1-1,A,0.4332
+558284,sa,2027-05-16,36,Juventus FC,FC Internazionale Milano,1.44,1.67,0.3316,0.2353,0.4331,1-1,A,0.4331
 558281,sa,2027-05-16,36,SS Lazio,Udinese Calcio,1.98,0.86,0.6365,0.2078,0.1556,1-0,H,0.6365
 558282,sa,2027-05-16,36,Bologna FC 1909,Frosinone Calcio,2.1,1.63,0.489,0.2086,0.3024,2-1,H,0.489
-558283,sa,2027-05-16,36,Como 1907,Atalanta BC,1.55,1.08,0.4808,0.2525,0.2667,1-1,H,0.4808
+558283,sa,2027-05-16,36,Como 1907,Atalanta BC,1.55,1.08,0.4807,0.2525,0.2667,1-1,H,0.4807
 558279,sa,2027-05-16,36,SSC Napoli,Genoa CFC,1.55,0.72,0.5731,0.2534,0.1735,1-0,H,0.5731
 558280,sa,2027-05-16,36,US Lecce,ACF Fiorentina,0.95,1.39,0.2589,0.271,0.4701,0-1,A,0.4701
 558276,sa,2027-05-23,37,ACF Fiorentina,AC Monza,1.84,1.24,0.5148,0.2269,0.2582,1-1,H,0.5148
