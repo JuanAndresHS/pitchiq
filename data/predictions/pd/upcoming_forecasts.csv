@@ -13,21 +13,21 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 564809,pd,2027-01-08,19,Elche CF,Getafe CF,1.17,0.77,0.4448,0.3191,0.2361,1-0,H,0.4448
 564810,pd,2027-01-09,19,Real Madrid CF,Levante UD,2.86,0.73,0.8049,0.1301,0.065,2-0,H,0.8049
 564817,pd,2027-01-09,19,Valencia CF,Málaga CF,2.04,0.86,0.643,0.2136,0.1433,2-0,H,0.643
-564813,pd,2027-01-09,19,Club Atlético de Madrid,Real Racing Club de Santander,3.01,0.96,0.7809,0.1342,0.085,3-0,H,0.7809
+564813,pd,2027-01-09,19,Club Atlético de Madrid,Real Racing Club de Santander,3.01,0.96,0.7809,0.1341,0.0849,3-0,H,0.7809
 564812,pd,2027-01-09,19,RC Deportivo La Coruña,Rayo Vallecano de Madrid,1.28,1.03,0.4143,0.2951,0.2906,1-1,H,0.4143
 564814,pd,2027-01-10,19,Deportivo Alavés,Real Sociedad de Fútbol,1.63,1.21,0.466,0.257,0.277,1-1,H,0.466
 564816,pd,2027-01-10,19,RCD Espanyol de Barcelona,Real Betis Balompié,1.22,1.22,0.357,0.288,0.355,1-1,H,0.357
 564808,pd,2027-01-10,19,Athletic Club,Villarreal CF,1.47,1.33,0.3988,0.2655,0.3356,1-1,H,0.3988
-564811,pd,2027-01-10,19,CA Osasuna,FC Barcelona,1.02,2.58,0.1239,0.171,0.7051,1-2,A,0.7051
+564811,pd,2027-01-10,19,CA Osasuna,FC Barcelona,1.02,2.58,0.1238,0.171,0.7051,1-2,A,0.7051
 564815,pd,2027-01-11,19,Sevilla FC,RC Celta de Vigo,1.49,1.11,0.4506,0.2721,0.2773,1-1,H,0.4506
 564825,pd,2027-01-17,20,Rayo Vallecano de Madrid,Sevilla FC,1.32,1.17,0.394,0.2844,0.3217,1-1,H,0.394
-564827,pd,2027-01-17,20,Club Atlético de Madrid,Real Sociedad de Fútbol,2.35,1.01,0.666,0.1907,0.1432,2-1,H,0.666
+564827,pd,2027-01-17,20,Club Atlético de Madrid,Real Sociedad de Fútbol,2.35,1.01,0.6661,0.1907,0.1432,2-1,H,0.6661
 564826,pd,2027-01-17,20,Real Betis Balompié,RC Deportivo La Coruña,1.89,0.93,0.5925,0.2319,0.1756,1-1,H,0.5925
 564823,pd,2027-01-17,20,RC Celta de Vigo,Valencia CF,1.41,0.93,0.4735,0.2846,0.242,1-1,H,0.4735
 564824,pd,2027-01-17,20,Getafe CF,Athletic Club,0.84,1.03,0.2813,0.3345,0.3842,0-0,A,0.3842
 564821,pd,2027-01-17,20,Real Racing Club de Santander,CA Osasuna,1.66,1.45,0.422,0.2483,0.3297,1-1,H,0.422
 564822,pd,2027-01-17,20,Levante UD,RCD Espanyol de Barcelona,1.32,1.14,0.4017,0.285,0.3134,1-1,H,0.4017
-564820,pd,2027-01-17,20,Villarreal CF,Deportivo Alavés,1.99,1.01,0.596,0.2241,0.1799,1-1,H,0.596
+564820,pd,2027-01-17,20,Villarreal CF,Deportivo Alavés,1.99,1.01,0.596,0.2241,0.1798,1-1,H,0.596
 564819,pd,2027-01-17,20,FC Barcelona,Elche CF,3.4,0.79,0.8548,0.0971,0.0481,3-0,H,0.8548
 564818,pd,2027-01-17,20,Málaga CF,Real Madrid CF,0.78,2.84,0.0713,0.1348,0.7939,0-2,A,0.7939
 564836,pd,2027-01-24,21,RCD Espanyol de Barcelona,Villarreal CF,1.19,1.39,0.3149,0.2772,0.4079,1-1,A,0.4079
@@ -43,7 +43,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 564846,pd,2027-01-31,22,CA Osasuna,RC Deportivo La Coruña,1.41,1.06,0.4444,0.2804,0.2752,1-1,H,0.4444
 564847,pd,2027-01-31,22,Málaga CF,Deportivo Alavés,1.14,1.68,0.2511,0.2539,0.495,1-1,A,0.495
 564845,pd,2027-01-31,22,Sevilla FC,Athletic Club,1.38,1.23,0.3959,0.2762,0.3279,1-1,H,0.3959
-564844,pd,2027-01-31,22,FC Barcelona,Valencia CF,3.13,0.76,0.8311,0.1127,0.0562,3-0,H,0.8311
+564844,pd,2027-01-31,22,FC Barcelona,Valencia CF,3.13,0.76,0.8311,0.1127,0.0561,3-0,H,0.8311
 564843,pd,2027-01-31,22,Levante UD,Real Sociedad de Fútbol,1.64,1.45,0.4178,0.2495,0.3326,1-1,H,0.4178
 564838,pd,2027-01-31,22,Real Betis Balompié,Elche CF,1.9,0.97,0.5844,0.2321,0.1836,1-1,H,0.5844
 564840,pd,2027-01-31,22,Club Atlético de Madrid,RCD Espanyol de Barcelona,1.89,0.8,0.6261,0.2277,0.1462,1-0,H,0.6261
@@ -167,7 +167,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 564962,pd,2027-05-02,34,Rayo Vallecano de Madrid,Villarreal CF,1.18,1.49,0.2939,0.2696,0.4365,1-1,A,0.4365
 564959,pd,2027-05-02,34,RC Celta de Vigo,Sevilla FC,1.48,1.12,0.4473,0.2726,0.2801,1-1,H,0.4473
 564958,pd,2027-05-02,34,RC Deportivo La Coruña,Real Racing Club de Santander,1.89,1.24,0.5208,0.2352,0.2439,1-1,H,0.5208
-564961,pd,2027-05-02,34,FC Barcelona,CA Osasuna,3.42,0.77,0.8596,0.0947,0.0456,3-0,H,0.8596
+564961,pd,2027-05-02,34,FC Barcelona,CA Osasuna,3.42,0.77,0.8597,0.0947,0.0456,3-0,H,0.8597
 564976,pd,2027-05-09,35,Getafe CF,Elche CF,1.03,0.88,0.3734,0.3306,0.296,0-0,H,0.3734
 564975,pd,2027-05-09,35,Real Madrid CF,FC Barcelona,1.87,1.61,0.4376,0.232,0.3304,1-1,H,0.4376
 564974,pd,2027-05-09,35,Real Betis Balompié,RCD Espanyol de Barcelona,1.62,0.92,0.5307,0.2613,0.2079,1-1,H,0.5307
@@ -176,8 +176,8 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 564971,pd,2027-05-09,35,Athletic Club,Málaga CF,2.45,0.76,0.7421,0.1665,0.0915,2-0,H,0.7421
 564970,pd,2027-05-09,35,Deportivo Alavés,Levante UD,1.69,1.07,0.5124,0.2533,0.2344,1-1,H,0.5124
 564969,pd,2027-05-09,35,CA Osasuna,Real Sociedad de Fútbol,1.5,1.33,0.4078,0.2633,0.3289,1-1,H,0.4078
-564968,pd,2027-05-09,35,Valencia CF,Club Atlético de Madrid,1.08,1.54,0.2611,0.2682,0.4707,1-1,A,0.4707
-564972,pd,2027-05-09,35,Real Racing Club de Santander,Sevilla FC,1.59,1.73,0.3519,0.2397,0.4085,1-1,A,0.4085
+564968,pd,2027-05-09,35,Valencia CF,Club Atlético de Madrid,1.08,1.54,0.261,0.2682,0.4707,1-1,A,0.4707
+564972,pd,2027-05-09,35,Real Racing Club de Santander,Sevilla FC,1.59,1.73,0.3519,0.2397,0.4084,1-1,A,0.4084
 564986,pd,2027-05-16,36,Real Madrid CF,Real Racing Club de Santander,3.53,0.78,0.8672,0.0895,0.0433,3-0,H,0.8672
 564987,pd,2027-05-16,36,CA Osasuna,Real Betis Balompié,1.26,1.44,0.3234,0.2706,0.406,1-1,A,0.406
 564984,pd,2027-05-16,36,Levante UD,Getafe CF,1.25,0.85,0.4489,0.3058,0.2453,1-0,H,0.4489
@@ -206,5 +206,5 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 564998,pd,2027-05-30,38,Levante UD,RC Celta de Vigo,1.36,1.27,0.3846,0.2754,0.34,1-1,H,0.3846
 565006,pd,2027-05-30,38,Getafe CF,FC Barcelona,0.74,2.06,0.1177,0.2055,0.6768,0-2,A,0.6768
 565005,pd,2027-05-30,38,RCD Espanyol de Barcelona,Deportivo Alavés,1.27,0.99,0.4191,0.2979,0.283,1-1,H,0.4191
-564999,pd,2027-05-30,38,Real Madrid CF,RC Deportivo La Coruña,2.59,0.66,0.7851,0.1464,0.0686,2-0,H,0.7851
+564999,pd,2027-05-30,38,Real Madrid CF,RC Deportivo La Coruña,2.59,0.66,0.7851,0.1463,0.0686,2-0,H,0.7851
 565007,pd,2027-05-30,38,CA Osasuna,Valencia CF,1.3,1.07,0.4122,0.2903,0.2974,1-1,H,0.4122
