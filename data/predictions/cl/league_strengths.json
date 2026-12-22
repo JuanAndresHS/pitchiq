@@ -3,9 +3,9 @@
   "reference": "pl",
   "reference_name": "Premier League",
   "matches_fitted": 574,
-  "home_advantage": 1.6094,
-  "home_advantage_log": 0.4759,
-  "rho": 0.0658,
+  "home_advantage": 1.6072,
+  "home_advantage_log": 0.4745,
+  "rho": 0.0672,
   "bootstrap_draws": 300,
   "strengths": [
     {
@@ -20,66 +20,66 @@
     {
       "league": "fl1",
       "name": "Ligue 1",
-      "strength": -0.1493,
-      "goal_ratio": 0.8613,
-      "ci_low": -0.2851,
-      "ci_high": 0.0038,
+      "strength": -0.1482,
+      "goal_ratio": 0.8622,
+      "ci_low": -0.2843,
+      "ci_high": 0.0041,
       "pooled": false
     },
     {
       "league": "pd",
       "name": "LaLiga",
-      "strength": -0.1912,
-      "goal_ratio": 0.826,
-      "ci_low": -0.2911,
-      "ci_high": -0.0817,
+      "strength": -0.1906,
+      "goal_ratio": 0.8265,
+      "ci_low": -0.2904,
+      "ci_high": -0.0815,
       "pooled": false
     },
     {
       "league": "bl1",
       "name": "Bundesliga",
-      "strength": -0.2369,
-      "goal_ratio": 0.7891,
-      "ci_low": -0.352,
-      "ci_high": -0.1321,
+      "strength": -0.236,
+      "goal_ratio": 0.7898,
+      "ci_low": -0.3509,
+      "ci_high": -0.1311,
       "pooled": false
     },
     {
       "league": "sa",
       "name": "Serie A",
-      "strength": -0.303,
-      "goal_ratio": 0.7386,
-      "ci_low": -0.4143,
-      "ci_high": -0.1911,
+      "strength": -0.3022,
+      "goal_ratio": 0.7392,
+      "ci_low": -0.4133,
+      "ci_high": -0.1902,
       "pooled": false
     },
     {
       "league": "rest",
       "name": "Rest of Europe",
-      "strength": -0.3618,
-      "goal_ratio": 0.6965,
+      "strength": -0.361,
+      "goal_ratio": 0.697,
       "ci_low": -0.4563,
-      "ci_high": -0.2509,
+      "ci_high": -0.25,
       "pooled": true
     },
     {
       "league": "ppl",
       "name": "Primeira Liga",
-      "strength": -0.4953,
-      "goal_ratio": 0.6094,
-      "ci_low": -0.6266,
-      "ci_high": -0.3564,
+      "strength": -0.4922,
+      "goal_ratio": 0.6113,
+      "ci_low": -0.6235,
+      "ci_high": -0.3537,
       "pooled": false
     },
     {
       "league": "ded",
       "name": "Eredivisie",
-      "strength": -0.5778,
-      "goal_ratio": 0.5611,
+      "strength": -0.5774,
+      "goal_ratio": 0.5614,
       "ci_low": -0.7418,
-      "ci_high": -0.385,
+      "ci_high": -0.3845,
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-21T11:13:15+00:00"
+  "fitted_at": "2026-12-22T04:22:33+00:00"
 }
