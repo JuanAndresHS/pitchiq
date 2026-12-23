@@ -11,11 +11,11 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 564803,pd,2027-01-04,18,Real Betis Balompié,Deportivo Alavés,1.74,1.04,0.532,0.2489,0.2191,1-1,H,0.532
 564809,pd,2027-01-08,19,Elche CF,Getafe CF,1.17,0.77,0.445,0.3191,0.2359,1-0,H,0.445
 564810,pd,2027-01-09,19,Real Madrid CF,Levante UD,2.86,0.73,0.805,0.1301,0.0649,2-0,H,0.805
-564817,pd,2027-01-09,19,Valencia CF,Málaga CF,2.04,0.86,0.6431,0.2136,0.1433,2-0,H,0.6431
 564813,pd,2027-01-09,19,Club Atlético de Madrid,Real Racing Club de Santander,3.01,0.96,0.7811,0.1341,0.0848,3-0,H,0.7811
 564812,pd,2027-01-09,19,RC Deportivo La Coruña,Rayo Vallecano de Madrid,1.28,1.02,0.4146,0.2951,0.2904,1-1,H,0.4146
 564814,pd,2027-01-10,19,Deportivo Alavés,Real Sociedad de Fútbol,1.63,1.21,0.4663,0.257,0.2767,1-1,H,0.4663
 564816,pd,2027-01-10,19,RCD Espanyol de Barcelona,Real Betis Balompié,1.23,1.22,0.36,0.2876,0.3524,1-1,H,0.36
+564817,pd,2027-01-10,19,Valencia CF,Málaga CF,2.04,0.86,0.6431,0.2136,0.1433,2-0,H,0.6431
 564808,pd,2027-01-10,19,Athletic Club,Villarreal CF,1.48,1.32,0.4021,0.265,0.3329,1-1,H,0.4021
 564811,pd,2027-01-10,19,CA Osasuna,FC Barcelona,1.02,2.57,0.1241,0.1712,0.7047,1-2,A,0.7047
 564815,pd,2027-01-11,19,Sevilla FC,RC Celta de Vigo,1.49,1.11,0.4508,0.2721,0.2771,1-1,H,0.4508
