@@ -1,6 +1,6 @@
 match_id,league,date,matchday,stage,home_team,away_team,home_league,away_league,xg_home,xg_away,p_home_win,p_draw,p_away_win,most_likely_score,prediction,confidence,pooled_side
 575292,cl,2027-01-19,7.0,LEAGUE_STAGE,FK Bodø/Glimt,Club Atlético de Madrid,rest,pd,1.1,1.71,0.2522,0.2242,0.5236,0-1,A,0.5236,True
-575318,cl,2027-01-19,7.0,LEAGUE_STAGE,Galatasaray SK,Feyenoord Rotterdam,rest,ded,1.77,1.25,0.5014,0.2192,0.2794,1-1,H,0.5014,True
+575318,cl,2027-01-19,7.0,LEAGUE_STAGE,Galatasaray SK,Feyenoord Rotterdam,rest,ded,1.77,1.25,0.5015,0.2192,0.2793,1-1,H,0.5015,True
 575282,cl,2027-01-19,7.0,LEAGUE_STAGE,Real Madrid CF,LASK Linz,pd,rest,3.22,0.56,0.8807,0.081,0.0384,3-0,H,0.8807,True
 575285,cl,2027-01-19,7.0,LEAGUE_STAGE,FC Internazionale Milano,Liverpool FC,sa,pl,2.0,1.5,0.4997,0.2039,0.2964,2-1,H,0.4997,False
 575303,cl,2027-01-19,7.0,LEAGUE_STAGE,Aston Villa FC,Borussia Dortmund,pl,bl1,1.76,0.95,0.5711,0.2193,0.2096,1-0,H,0.5711,False
@@ -17,7 +17,7 @@ match_id,league,date,matchday,stage,home_team,away_team,home_league,away_league,
 575320,cl,2027-01-20,7.0,LEAGUE_STAGE,Sabah FK,SSC Napoli,rest,sa,1.09,1.27,0.3261,0.2607,0.4132,0-1,A,0.4132,True
 575314,cl,2027-01-20,7.0,LEAGUE_STAGE,Fenerbahçe SK,Villarreal CF,rest,pd,1.24,1.67,0.2918,0.2261,0.4821,1-1,A,0.4821,True
 575284,cl,2027-01-20,7.0,LEAGUE_STAGE,Racing Club de Lens,Manchester City FC,fl1,pl,1.32,1.51,0.3404,0.2343,0.4253,1-1,A,0.4253,False
-575311,cl,2027-01-27,8.0,LEAGUE_STAGE,PSV,VfB Stuttgart,ded,bl1,2.18,1.34,0.5712,0.1925,0.2362,2-1,H,0.5712,False
+575311,cl,2027-01-27,8.0,LEAGUE_STAGE,PSV,VfB Stuttgart,ded,bl1,2.18,1.34,0.5713,0.1925,0.2362,2-1,H,0.5713,False
 575310,cl,2027-01-27,8.0,LEAGUE_STAGE,Villarreal CF,Manchester United FC,pd,pl,2.02,1.27,0.5529,0.2022,0.2449,2-1,H,0.5529,False
 575309,cl,2027-01-27,8.0,LEAGUE_STAGE,LASK Linz,FC Porto,rest,ppl,1.12,1.44,0.3015,0.2459,0.4526,0-1,A,0.4526,True
 575306,cl,2027-01-27,8.0,LEAGUE_STAGE,AS Roma,Lille OSC,sa,fl1,1.58,0.87,0.5486,0.2367,0.2147,1-0,H,0.5486,False

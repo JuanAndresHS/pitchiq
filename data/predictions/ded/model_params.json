@@ -3,7 +3,7 @@
   "league_name": "Eredivisie",
   "home_advantage": 1.2289,
   "home_advantage_log": 0.2061,
-  "rho": -0.0763,
+  "rho": -0.0764,
   "xi": 0.002,
   "alpha": 3.0,
   "teams": 24,
@@ -13,5 +13,5 @@
   "home_win_rate": 0.4303,
   "draw_rate": 0.2544,
   "away_win_rate": 0.3152,
-  "fitted_at": "2026-12-24T03:45:14+00:00"
+  "fitted_at": "2026-12-24T10:56:22+00:00"
 }
