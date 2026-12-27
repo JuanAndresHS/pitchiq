@@ -165,7 +165,7 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 560708,pl,Premier League,2026,17,2026-12-26 15:00:00+00:00,FINISHED,REGULAR_SEASON,Fulham FC,63,Brighton & Hove Albion FC,397,0.0,4.0,0.0,1.0,AWAY_TEAM,,2026-12-26,A,4.0,-4.0
 560711,pl,Premier League,2026,17,2026-12-26 15:00:00+00:00,FINISHED,REGULAR_SEASON,Ipswich Town FC,349,Brentford FC,402,0.0,0.0,0.0,0.0,DRAW,,2026-12-26,D,0.0,0.0
 560710,pl,Premier League,2026,17,2026-12-26 17:30:00+00:00,FINISHED,REGULAR_SEASON,Hull City AFC,322,Liverpool FC,64,1.0,1.0,0.0,1.0,DRAW,,2026-12-26,D,2.0,0.0
-560707,pl,Premier League,2026,17,2026-12-26 20:00:00+00:00,IN_PLAY,REGULAR_SEASON,Newcastle United FC,67,Manchester City FC,65,1.0,2.0,1.0,2.0,AWAY_TEAM,,2026-12-26,A,3.0,-1.0
+560707,pl,Premier League,2026,17,2026-12-26 20:00:00+00:00,FINISHED,REGULAR_SEASON,Newcastle United FC,67,Manchester City FC,65,1.0,2.0,1.0,2.0,AWAY_TEAM,,2026-12-26,A,3.0,-1.0
 560706,pl,Premier League,2026,17,2026-12-27 14:00:00+00:00,TIMED,REGULAR_SEASON,Coventry City FC,1076,Chelsea FC,61,,,,,,,2026-12-27,,,
 560703,pl,Premier League,2026,17,2026-12-27 16:30:00+00:00,TIMED,REGULAR_SEASON,Manchester United FC,66,Nottingham Forest FC,351,,,,,,,2026-12-27,,,
 560704,pl,Premier League,2026,17,2026-12-27 19:00:00+00:00,TIMED,REGULAR_SEASON,Crystal Palace FC,354,Arsenal FC,57,,,,,,,2026-12-27,,,
