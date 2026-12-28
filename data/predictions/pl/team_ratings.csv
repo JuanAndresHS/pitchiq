@@ -1,28 +1,28 @@
 team,attack,defense,overall,matches
-Arsenal FC,0.3334,0.3673,0.7007,130
-Manchester City FC,0.4099,0.1081,0.5181,131
-Liverpool FC,0.2832,0.009,0.2922,131
-Brighton & Hove Albion FC,0.2255,0.0644,0.2899,131
-Hull City AFC,0.0017,0.1634,0.1651,17
-Aston Villa FC,0.2345,-0.1017,0.1328,131
-Brentford FC,0.1942,-0.0625,0.1316,131
-Newcastle United FC,0.1915,-0.1272,0.0643,131
-Chelsea FC,0.2506,-0.1909,0.0597,130
-Leeds United FC,-0.0041,0.0617,0.0576,55
-AFC Bournemouth,0.093,-0.1055,-0.0125,131
-Nottingham Forest FC,-0.0082,-0.0805,-0.0888,130
-Manchester United FC,0.1434,-0.2509,-0.1075,130
-Tottenham Hotspur FC,-0.0015,-0.1351,-0.1366,131
-Everton FC,-0.1237,-0.0776,-0.2013,131
-Sunderland AFC,-0.1776,-0.0733,-0.2508,55
-Fulham FC,-0.1053,-0.1516,-0.257,131
-Crystal Palace FC,0.0029,-0.305,-0.3021,130
-West Ham United FC,-0.0292,-0.2862,-0.3154,114
-Luton Town FC,-0.0589,-0.3697,-0.4286,38
-Wolverhampton Wanderers FC,-0.2473,-0.3136,-0.5609,114
-Coventry City FC,-0.1616,-0.4657,-0.6273,16
-Burnley FC,-0.2132,-0.4145,-0.6278,76
-Ipswich Town FC,-0.2266,-0.4881,-0.7147,55
-Leicester City FC,-0.338,-0.398,-0.736,38
-Sheffield United FC,-0.2392,-0.5118,-0.751,38
-Southampton FC,-0.4294,-0.4704,-0.8998,38
+Arsenal FC,0.3246,0.3668,0.6914,131
+Manchester City FC,0.4106,0.1095,0.5201,131
+Liverpool FC,0.2848,0.0105,0.2954,131
+Brighton & Hove Albion FC,0.2261,0.0654,0.2915,131
+Hull City AFC,0.0015,0.1639,0.1654,17
+Aston Villa FC,0.2352,-0.1002,0.135,131
+Brentford FC,0.1956,-0.0613,0.1343,131
+Chelsea FC,0.2626,-0.1868,0.0757,131
+Newcastle United FC,0.1922,-0.1258,0.0664,131
+Leeds United FC,-0.0033,0.0628,0.0595,55
+AFC Bournemouth,0.0935,-0.1045,-0.011,131
+Manchester United FC,0.1488,-0.2339,-0.0851,131
+Nottingham Forest FC,-0.0267,-0.0846,-0.1113,131
+Tottenham Hotspur FC,-0.0009,-0.1337,-0.1346,131
+Everton FC,-0.1229,-0.0761,-0.199,131
+Sunderland AFC,-0.1769,-0.0718,-0.2487,55
+Fulham FC,-0.1044,-0.1499,-0.2543,131
+Crystal Palace FC,0.0055,-0.2934,-0.2878,131
+West Ham United FC,-0.0278,-0.2847,-0.3125,114
+Luton Town FC,-0.0577,-0.3686,-0.4263,38
+Wolverhampton Wanderers FC,-0.2459,-0.3121,-0.558,114
+Burnley FC,-0.2121,-0.4134,-0.6255,76
+Coventry City FC,-0.1732,-0.491,-0.6641,17
+Ipswich Town FC,-0.2265,-0.4872,-0.7137,55
+Leicester City FC,-0.3368,-0.3967,-0.7335,38
+Sheffield United FC,-0.238,-0.5104,-0.7484,38
+Southampton FC,-0.428,-0.4691,-0.897,38
