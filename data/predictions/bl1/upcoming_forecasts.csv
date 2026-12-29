@@ -33,7 +33,7 @@ match_id,league,date,matchday,home_team,away_team,xg_home,xg_away,p_home_win,p_d
 565931,bl1,2027-01-23,18,SC Paderborn 07,1. FSV Mainz 05,1.59,1.26,0.4442,0.2615,0.2942,1-1,H,0.4442
 565932,bl1,2027-01-23,18,FC Schalke 04,FC Augsburg,1.15,1.28,0.3222,0.2909,0.3869,1-1,A,0.3869
 565936,bl1,2027-01-24,18,Eintracht Frankfurt,1. FC Union Berlin,2.24,1.04,0.6386,0.2037,0.1577,2-1,H,0.6386
-565937,bl1,2027-01-24,18,Bayer 04 Leverkusen,SV 07 Elversberg,2.83,1.26,0.6958,0.1642,0.1401,2-1,H,0.6958
+565937,bl1,2027-01-24,18,Bayer 04 Leverkusen,SV 07 Elversberg,2.83,1.26,0.6958,0.1642,0.14,2-1,H,0.6958
 565933,bl1,2027-01-24,18,TSG 1899 Hoffenheim,1. FC Köln,2.02,1.27,0.5401,0.2277,0.2322,1-1,H,0.5401
 565939,bl1,2027-01-29,19,FC Augsburg,Eintracht Frankfurt,1.96,1.54,0.4706,0.23,0.2994,1-1,H,0.4706
 565946,bl1,2027-01-30,19,FC Bayern München,FC Schalke 04,3.11,0.57,0.8635,0.0998,0.0367,3-0,H,0.8635

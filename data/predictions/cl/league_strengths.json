@@ -66,9 +66,9 @@
       "league": "ppl",
       "name": "Primeira Liga",
       "strength": -0.4888,
-      "goal_ratio": 0.6134,
-      "ci_low": -0.6193,
-      "ci_high": -0.3502,
+      "goal_ratio": 0.6133,
+      "ci_low": -0.6194,
+      "ci_high": -0.3503,
       "pooled": false
     },
     {
@@ -81,5 +81,5 @@
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-29T05:00:56+00:00"
+  "fitted_at": "2026-12-29T11:40:43+00:00"
 }
