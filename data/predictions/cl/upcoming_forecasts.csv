@@ -1,37 +1,37 @@
 match_id,league,date,matchday,stage,home_team,away_team,home_league,away_league,xg_home,xg_away,p_home_win,p_draw,p_away_win,most_likely_score,prediction,confidence,pooled_side
-575292,cl,2027-01-19,7.0,LEAGUE_STAGE,FK Bodø/Glimt,Club Atlético de Madrid,rest,pd,1.1,1.71,0.2525,0.2243,0.5232,0-1,A,0.5232,True
-575318,cl,2027-01-19,7.0,LEAGUE_STAGE,Galatasaray SK,Feyenoord Rotterdam,rest,ded,1.77,1.25,0.502,0.2191,0.2789,1-1,H,0.502,True
-575282,cl,2027-01-19,7.0,LEAGUE_STAGE,Real Madrid CF,LASK Linz,pd,rest,3.22,0.56,0.8805,0.081,0.0384,3-0,H,0.8805,True
+575292,cl,2027-01-19,7.0,LEAGUE_STAGE,FK Bodø/Glimt,Club Atlético de Madrid,rest,pd,1.1,1.71,0.2524,0.2242,0.5234,0-1,A,0.5234,True
+575318,cl,2027-01-19,7.0,LEAGUE_STAGE,Galatasaray SK,Feyenoord Rotterdam,rest,ded,1.77,1.25,0.5019,0.2191,0.279,1-1,H,0.5019,True
+575282,cl,2027-01-19,7.0,LEAGUE_STAGE,Real Madrid CF,LASK Linz,pd,rest,3.22,0.56,0.8805,0.081,0.0385,3-0,H,0.8805,True
 575285,cl,2027-01-19,7.0,LEAGUE_STAGE,FC Internazionale Milano,Liverpool FC,sa,pl,2.01,1.5,0.5005,0.2036,0.2959,2-1,H,0.5005,False
-575303,cl,2027-01-19,7.0,LEAGUE_STAGE,Aston Villa FC,Borussia Dortmund,pl,bl1,1.77,0.94,0.5764,0.218,0.2056,1-0,H,0.5764,False
+575303,cl,2027-01-19,7.0,LEAGUE_STAGE,Aston Villa FC,Borussia Dortmund,pl,bl1,1.77,0.94,0.5763,0.218,0.2057,1-0,H,0.5763,False
 575302,cl,2027-01-19,7.0,LEAGUE_STAGE,VfB Stuttgart,Club Brugge KV,bl1,rest,2.34,0.82,0.7187,0.1613,0.12,2-0,H,0.7187,True
-575308,cl,2027-01-19,7.0,LEAGUE_STAGE,FC Porto,SK Slavia Praha,ppl,rest,2.3,0.69,0.7424,0.157,0.1006,2-0,H,0.7424,True
-575321,cl,2027-01-19,7.0,LEAGUE_STAGE,Lille OSC,ŠK Slovan Bratislava,fl1,rest,2.04,0.6,0.7182,0.1775,0.1043,1-0,H,0.7182,True
-575307,cl,2027-01-19,7.0,LEAGUE_STAGE,PAE AEK,AS Roma,rest,sa,1.1,1.63,0.2648,0.2308,0.5043,0-1,A,0.5043,True
-575313,cl,2027-01-20,7.0,LEAGUE_STAGE,RB Leipzig,FK Shakhtar Donetsk,bl1,rest,2.56,0.8,0.757,0.1428,0.1003,2-0,H,0.757,True
-575300,cl,2027-01-20,7.0,LEAGUE_STAGE,Manchester United FC,FC Bayern München,pl,bl1,1.64,1.64,0.3914,0.2171,0.3914,1-1,H,0.3914,False
-575288,cl,2027-01-20,7.0,LEAGUE_STAGE,Sporting Clube de Portugal,FC Barcelona,ppl,pd,1.75,2.07,0.3378,0.1993,0.4628,1-2,A,0.4628,False
-575312,cl,2027-01-20,7.0,LEAGUE_STAGE,Viking FK,PSV,rest,ded,1.48,1.64,0.3528,0.2224,0.4248,1-1,A,0.4248,True
+575308,cl,2027-01-19,7.0,LEAGUE_STAGE,FC Porto,SK Slavia Praha,ppl,rest,2.32,0.7,0.7435,0.1558,0.1007,2-0,H,0.7435,True
+575321,cl,2027-01-19,7.0,LEAGUE_STAGE,Lille OSC,ŠK Slovan Bratislava,fl1,rest,2.04,0.6,0.7181,0.1775,0.1044,1-0,H,0.7181,True
+575307,cl,2027-01-19,7.0,LEAGUE_STAGE,PAE AEK,AS Roma,rest,sa,1.1,1.63,0.2647,0.2308,0.5045,0-1,A,0.5045,True
+575313,cl,2027-01-20,7.0,LEAGUE_STAGE,RB Leipzig,FK Shakhtar Donetsk,bl1,rest,2.55,0.8,0.757,0.1428,0.1003,2-0,H,0.757,True
+575300,cl,2027-01-20,7.0,LEAGUE_STAGE,Manchester United FC,FC Bayern München,pl,bl1,1.64,1.64,0.3913,0.2171,0.3916,1-1,A,0.3916,False
+575288,cl,2027-01-20,7.0,LEAGUE_STAGE,Sporting Clube de Portugal,FC Barcelona,ppl,pd,1.75,2.07,0.3374,0.1992,0.4634,1-2,A,0.4634,False
+575312,cl,2027-01-20,7.0,LEAGUE_STAGE,Viking FK,PSV,rest,ded,1.48,1.64,0.3528,0.2224,0.4249,1-1,A,0.4249,True
 575297,cl,2027-01-20,7.0,LEAGUE_STAGE,Real Betis Balompié,Arsenal FC,pd,pl,0.96,1.57,0.2382,0.2367,0.5251,0-1,A,0.5251,False
 575294,cl,2027-01-20,7.0,LEAGUE_STAGE,Como 1907,Paris Saint-Germain FC,sa,fl1,1.24,1.32,0.3556,0.2489,0.3955,1-1,A,0.3955,False
-575320,cl,2027-01-20,7.0,LEAGUE_STAGE,Sabah FK,SSC Napoli,rest,sa,1.09,1.27,0.3264,0.2607,0.413,0-1,A,0.413,True
-575314,cl,2027-01-20,7.0,LEAGUE_STAGE,Fenerbahçe SK,Villarreal CF,rest,pd,1.24,1.67,0.2922,0.2261,0.4817,1-1,A,0.4817,True
-575284,cl,2027-01-20,7.0,LEAGUE_STAGE,Racing Club de Lens,Manchester City FC,fl1,pl,1.32,1.51,0.339,0.2339,0.4271,1-1,A,0.4271,False
-575311,cl,2027-01-27,8.0,LEAGUE_STAGE,PSV,VfB Stuttgart,ded,bl1,2.18,1.34,0.5711,0.1925,0.2364,2-1,H,0.5711,False
-575310,cl,2027-01-27,8.0,LEAGUE_STAGE,Villarreal CF,Manchester United FC,pd,pl,2.0,1.28,0.5474,0.2035,0.2492,2-1,H,0.5474,False
-575309,cl,2027-01-27,8.0,LEAGUE_STAGE,LASK Linz,FC Porto,rest,ppl,1.11,1.43,0.3019,0.2462,0.452,0-1,A,0.452,True
+575320,cl,2027-01-20,7.0,LEAGUE_STAGE,Sabah FK,SSC Napoli,rest,sa,1.09,1.27,0.3262,0.2606,0.4131,0-1,A,0.4131,True
+575314,cl,2027-01-20,7.0,LEAGUE_STAGE,Fenerbahçe SK,Villarreal CF,rest,pd,1.24,1.67,0.2921,0.2261,0.4819,1-1,A,0.4819,True
+575284,cl,2027-01-20,7.0,LEAGUE_STAGE,Racing Club de Lens,Manchester City FC,fl1,pl,1.32,1.51,0.3389,0.2339,0.4271,1-1,A,0.4271,False
+575311,cl,2027-01-27,8.0,LEAGUE_STAGE,PSV,VfB Stuttgart,ded,bl1,2.18,1.34,0.5709,0.1925,0.2365,2-1,H,0.5709,False
+575310,cl,2027-01-27,8.0,LEAGUE_STAGE,Villarreal CF,Manchester United FC,pd,pl,2.0,1.28,0.5474,0.2034,0.2492,2-1,H,0.5474,False
+575309,cl,2027-01-27,8.0,LEAGUE_STAGE,LASK Linz,FC Porto,rest,ppl,1.13,1.45,0.3033,0.2447,0.452,0-1,A,0.452,True
 575306,cl,2027-01-27,8.0,LEAGUE_STAGE,AS Roma,Lille OSC,sa,fl1,1.58,0.87,0.5489,0.2366,0.2145,1-0,H,0.5489,False
-575305,cl,2027-01-27,8.0,LEAGUE_STAGE,SK Slavia Praha,Aston Villa FC,rest,pl,1.05,1.81,0.2252,0.2155,0.5593,0-1,A,0.5593,True
-575304,cl,2027-01-27,8.0,LEAGUE_STAGE,Borussia Dortmund,PAE AEK,bl1,rest,2.32,0.61,0.764,0.1504,0.0856,2-0,H,0.764,True
+575305,cl,2027-01-27,8.0,LEAGUE_STAGE,SK Slavia Praha,Aston Villa FC,rest,pl,1.05,1.81,0.2252,0.2155,0.5594,0-1,A,0.5594,True
+575304,cl,2027-01-27,8.0,LEAGUE_STAGE,Borussia Dortmund,PAE AEK,bl1,rest,2.31,0.61,0.7639,0.1504,0.0856,2-0,H,0.7639,True
 575301,cl,2027-01-27,8.0,LEAGUE_STAGE,Club Brugge KV,FK Bodø/Glimt,rest,rest,1.61,1.0,0.5233,0.2333,0.2434,1-0,H,0.5233,True
-575296,cl,2027-01-27,8.0,LEAGUE_STAGE,Liverpool FC,Racing Club de Lens,pl,fl1,2.15,0.91,0.6642,0.1823,0.1535,2-0,H,0.6642,False
+575296,cl,2027-01-27,8.0,LEAGUE_STAGE,Liverpool FC,Racing Club de Lens,pl,fl1,2.15,0.91,0.6641,0.1823,0.1536,2-0,H,0.6641,False
 575291,cl,2027-01-27,8.0,LEAGUE_STAGE,Club Atlético de Madrid,Fenerbahçe SK,pd,rest,2.74,0.68,0.8079,0.1205,0.0716,2-0,H,0.8079,True
-575289,cl,2027-01-27,8.0,LEAGUE_STAGE,FC Barcelona,Como 1907,pd,sa,2.71,0.88,0.7623,0.1362,0.1014,2-0,H,0.7623,False
-575287,cl,2027-01-27,8.0,LEAGUE_STAGE,ŠK Slovan Bratislava,FC Internazionale Milano,rest,sa,1.27,2.14,0.2278,0.1939,0.5783,1-2,A,0.5783,True
-575283,cl,2027-01-27,8.0,LEAGUE_STAGE,Manchester City FC,Sporting Clube de Portugal,pl,ppl,2.74,0.9,0.7632,0.1352,0.1016,2-0,H,0.7632,False
-575281,cl,2027-01-27,8.0,LEAGUE_STAGE,FK Shakhtar Donetsk,Real Madrid CF,rest,pd,0.9,2.0,0.1675,0.1949,0.6376,0-1,A,0.6376,True
-575316,cl,2027-01-27,8.0,LEAGUE_STAGE,Feyenoord Rotterdam,RB Leipzig,ded,bl1,1.62,1.75,0.3661,0.2142,0.4197,1-1,A,0.4197,False
-575293,cl,2027-01-27,8.0,LEAGUE_STAGE,Paris Saint-Germain FC,Galatasaray SK,fl1,rest,3.3,0.56,0.8876,0.0765,0.0359,3-0,H,0.8876,True
-575299,cl,2027-01-27,8.0,LEAGUE_STAGE,FC Bayern München,Real Betis Balompié,bl1,pd,2.82,0.9,0.7748,0.1294,0.0959,2-0,H,0.7748,False
-575298,cl,2027-01-27,8.0,LEAGUE_STAGE,Arsenal FC,Sabah FK,pl,rest,3.18,0.41,0.9011,0.0722,0.0268,3-0,H,0.9011,True
+575289,cl,2027-01-27,8.0,LEAGUE_STAGE,FC Barcelona,Como 1907,pd,sa,2.71,0.88,0.7622,0.1363,0.1015,2-0,H,0.7622,False
+575287,cl,2027-01-27,8.0,LEAGUE_STAGE,ŠK Slovan Bratislava,FC Internazionale Milano,rest,sa,1.27,2.14,0.2277,0.1938,0.5785,1-2,A,0.5785,True
+575283,cl,2027-01-27,8.0,LEAGUE_STAGE,Manchester City FC,Sporting Clube de Portugal,pl,ppl,2.74,0.9,0.7636,0.1349,0.1015,2-0,H,0.7636,False
+575281,cl,2027-01-27,8.0,LEAGUE_STAGE,FK Shakhtar Donetsk,Real Madrid CF,rest,pd,0.9,2.0,0.1675,0.1948,0.6377,0-1,A,0.6377,True
+575316,cl,2027-01-27,8.0,LEAGUE_STAGE,Feyenoord Rotterdam,RB Leipzig,ded,bl1,1.62,1.75,0.366,0.2141,0.4199,1-1,A,0.4199,False
+575293,cl,2027-01-27,8.0,LEAGUE_STAGE,Paris Saint-Germain FC,Galatasaray SK,fl1,rest,3.3,0.56,0.8875,0.0766,0.0359,3-0,H,0.8875,True
+575299,cl,2027-01-27,8.0,LEAGUE_STAGE,FC Bayern München,Real Betis Balompié,bl1,pd,2.82,0.9,0.7747,0.1294,0.0959,2-0,H,0.7747,False
+575298,cl,2027-01-27,8.0,LEAGUE_STAGE,Arsenal FC,Sabah FK,pl,rest,3.18,0.41,0.901,0.0722,0.0268,3-0,H,0.901,True
 575319,cl,2027-01-27,8.0,LEAGUE_STAGE,SSC Napoli,Viking FK,sa,rest,2.04,0.68,0.6986,0.1822,0.1192,1-0,H,0.6986,True
