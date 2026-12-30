@@ -169,9 +169,9 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 560706,pl,Premier League,2026,17,2026-12-27 14:00:00+00:00,FINISHED,REGULAR_SEASON,Coventry City FC,1076,Chelsea FC,61,1.0,3.0,0.0,1.0,AWAY_TEAM,,2026-12-27,A,4.0,-2.0
 560703,pl,Premier League,2026,17,2026-12-27 16:30:00+00:00,FINISHED,REGULAR_SEASON,Manchester United FC,66,Nottingham Forest FC,351,2.0,0.0,0.0,0.0,HOME_TEAM,,2026-12-27,H,2.0,2.0
 560704,pl,Premier League,2026,17,2026-12-27 19:00:00+00:00,FINISHED,REGULAR_SEASON,Crystal Palace FC,354,Arsenal FC,57,1.0,1.0,0.0,0.0,DRAW,,2026-12-27,D,2.0,0.0
-560716,pl,Premier League,2026,18,2026-12-29 19:30:00+00:00,TIMED,REGULAR_SEASON,Hull City AFC,322,Leeds United FC,341,,,,,,,2026-12-29,,,
-560719,pl,Premier League,2026,18,2026-12-29 19:30:00+00:00,TIMED,REGULAR_SEASON,Tottenham Hotspur FC,73,Brighton & Hove Albion FC,397,,,,,,,2026-12-29,,,
-560720,pl,Premier League,2026,18,2026-12-29 20:15:00+00:00,TIMED,REGULAR_SEASON,Everton FC,62,Manchester City FC,65,,,,,,,2026-12-29,,,
+560716,pl,Premier League,2026,18,2026-12-29 19:30:00+00:00,FINISHED,REGULAR_SEASON,Hull City AFC,322,Leeds United FC,341,0.0,5.0,0.0,3.0,AWAY_TEAM,,2026-12-29,A,5.0,-5.0
+560719,pl,Premier League,2026,18,2026-12-29 19:30:00+00:00,FINISHED,REGULAR_SEASON,Tottenham Hotspur FC,73,Brighton & Hove Albion FC,397,1.0,1.0,1.0,1.0,DRAW,,2026-12-29,D,2.0,0.0
+560720,pl,Premier League,2026,18,2026-12-29 20:15:00+00:00,FINISHED,REGULAR_SEASON,Everton FC,62,Manchester City FC,65,0.0,0.0,0.0,0.0,DRAW,,2026-12-29,D,0.0,0.0
 560717,pl,Premier League,2026,18,2026-12-30 19:30:00+00:00,TIMED,REGULAR_SEASON,Manchester United FC,66,Sunderland AFC,71,,,,,,,2026-12-30,,,
 560715,pl,Premier League,2026,18,2026-12-30 19:30:00+00:00,TIMED,REGULAR_SEASON,Newcastle United FC,67,Nottingham Forest FC,351,,,,,,,2026-12-30,,,
 560721,pl,Premier League,2026,18,2026-12-30 19:30:00+00:00,TIMED,REGULAR_SEASON,Crystal Palace FC,354,AFC Bournemouth,1044,,,,,,,2026-12-30,,,

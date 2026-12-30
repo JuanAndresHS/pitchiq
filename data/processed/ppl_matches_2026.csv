@@ -137,8 +137,8 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 567399,ppl,Primeira Liga,2026,16,2026-12-28 18:00:00+00:00,FINISHED,REGULAR_SEASON,CS Marítimo,5575,Sporting Clube de Braga,5613,0.0,2.0,0.0,0.0,AWAY_TEAM,,2026-12-28,A,2.0,-2.0
 567398,ppl,Primeira Liga,2026,16,2026-12-28 18:45:00+00:00,FINISHED,REGULAR_SEASON,Gil Vicente FC,5533,FC Arouca,712,1.0,1.0,1.0,1.0,DRAW,,2026-12-28,D,2.0,0.0
 567394,ppl,Primeira Liga,2026,16,2026-12-28 20:45:00+00:00,FINISHED,REGULAR_SEASON,FC Porto,503,CD Nacional,5529,3.0,1.0,2.0,1.0,HOME_TEAM,,2026-12-28,H,4.0,2.0
-567393,ppl,Primeira Liga,2026,16,2026-12-29 18:45:00+00:00,TIMED,REGULAR_SEASON,Casa Pia AC,6618,FC Famalicão,5531,,,,,,,2026-12-29,,,
-567397,ppl,Primeira Liga,2026,16,2026-12-29 20:45:00+00:00,TIMED,REGULAR_SEASON,Sport Lisboa e Benfica,1903,Sporting Clube de Portugal,498,,,,,,,2026-12-29,,,
+567393,ppl,Primeira Liga,2026,16,2026-12-29 18:45:00+00:00,FINISHED,REGULAR_SEASON,Casa Pia AC,6618,FC Famalicão,5531,2.0,2.0,1.0,1.0,DRAW,,2026-12-29,D,4.0,0.0
+567397,ppl,Primeira Liga,2026,16,2026-12-29 20:45:00+00:00,FINISHED,REGULAR_SEASON,Sport Lisboa e Benfica,1903,Sporting Clube de Portugal,498,3.0,1.0,2.0,1.0,HOME_TEAM,,2026-12-29,H,4.0,2.0
 567400,ppl,Primeira Liga,2026,16,2026-12-30 20:15:00+00:00,TIMED,REGULAR_SEASON,GD Estoril Praia,582,FC Alverca,7822,,,,,,,2026-12-30,,,
 567409,ppl,Primeira Liga,2026,17,2027-01-02 20:30:00+00:00,TIMED,REGULAR_SEASON,Sporting Clube de Portugal,498,CD Santa Clara,5530,,,,,,,2027-01-02,,,
 567396,ppl,Primeira Liga,2026,16,2027-01-03 15:30:00+00:00,TIMED,REGULAR_SEASON,Moreirense FC,583,Académico de Viseu FC,5527,,,,,,,2027-01-03,,,
