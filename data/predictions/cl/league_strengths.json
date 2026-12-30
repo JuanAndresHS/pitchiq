@@ -22,7 +22,7 @@
       "name": "Ligue 1",
       "strength": -0.1446,
       "goal_ratio": 0.8654,
-      "ci_low": -0.2816,
+      "ci_low": -0.2817,
       "ci_high": 0.0074,
       "pooled": false
     },
@@ -30,7 +30,7 @@
       "league": "pd",
       "name": "LaLiga",
       "strength": -0.1864,
-      "goal_ratio": 0.83,
+      "goal_ratio": 0.8299,
       "ci_low": -0.2862,
       "ci_high": -0.0775,
       "pooled": false
@@ -47,7 +47,7 @@
     {
       "league": "sa",
       "name": "Serie A",
-      "strength": -0.2982,
+      "strength": -0.2983,
       "goal_ratio": 0.7421,
       "ci_low": -0.4095,
       "ci_high": -0.1863,
@@ -81,5 +81,5 @@
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-30T03:48:21+00:00"
+  "fitted_at": "2026-12-30T11:16:31+00:00"
 }
