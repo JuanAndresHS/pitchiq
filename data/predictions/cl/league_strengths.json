@@ -3,7 +3,7 @@
   "reference": "pl",
   "reference_name": "Premier League",
   "matches_fitted": 574,
-  "home_advantage": 1.6063,
+  "home_advantage": 1.6062,
   "home_advantage_log": 0.4739,
   "rho": 0.0682,
   "bootstrap_draws": 300,
@@ -81,5 +81,5 @@
       "pooled": false
     }
   ],
-  "fitted_at": "2026-12-31T03:56:20+00:00"
+  "fitted_at": "2026-12-31T11:35:51+00:00"
 }
