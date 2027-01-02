@@ -179,7 +179,7 @@ match_id,league,league_name,season,matchday,utc_date,status,stage,home_team,home
 560713,pl,Premier League,2026,18,2026-12-30 19:30:00+00:00,FINISHED,REGULAR_SEASON,Coventry City FC,1076,Brentford FC,402,1.0,3.0,1.0,2.0,AWAY_TEAM,,2026-12-30,A,4.0,-2.0
 560714,pl,Premier League,2026,18,2026-12-30 20:15:00+00:00,FINISHED,REGULAR_SEASON,Aston Villa FC,58,Liverpool FC,64,2.0,5.0,2.0,1.0,AWAY_TEAM,,2026-12-30,A,7.0,-3.0
 560718,pl,Premier League,2026,18,2026-12-30 20:15:00+00:00,FINISHED,REGULAR_SEASON,Ipswich Town FC,349,Chelsea FC,61,0.0,4.0,0.0,1.0,AWAY_TEAM,,2026-12-30,A,4.0,-4.0
-560724,pl,Premier League,2026,19,2027-01-01 20:00:00+00:00,TIMED,REGULAR_SEASON,Leeds United FC,341,Everton FC,62,,,,,,,2027-01-01,,,
+560724,pl,Premier League,2026,19,2027-01-01 20:00:00+00:00,FINISHED,REGULAR_SEASON,Leeds United FC,341,Everton FC,62,3.0,1.0,3.0,0.0,HOME_TEAM,,2027-01-01,H,4.0,2.0
 560730,pl,Premier League,2026,19,2027-01-02 12:30:00+00:00,TIMED,REGULAR_SEASON,Brighton & Hove Albion FC,397,Manchester United FC,66,,,,,,,2027-01-02,,,
 560723,pl,Premier League,2026,19,2027-01-02 15:00:00+00:00,TIMED,REGULAR_SEASON,Brentford FC,402,Crystal Palace FC,354,,,,,,,2027-01-02,,,
 560725,pl,Premier League,2026,19,2027-01-02 15:00:00+00:00,TIMED,REGULAR_SEASON,Arsenal FC,57,Ipswich Town FC,349,,,,,,,2027-01-02,,,
